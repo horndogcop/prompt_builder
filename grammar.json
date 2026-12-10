@@ -3103,6 +3103,14 @@
     {
       "pattern": "<MEDIUM_INTRO> <CURATED_ARTIFACT_ITEM> beside {DECADE_ERA_ARTIFACTS} in {MICRO_SETTING}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP>.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6493,6 +6501,14 @@
     {
       "pattern": "<TWO_CHARACTER_ENCOUNTER> near {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.12
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP>. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP>. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.12
     }
   ],
   "PROMPT_LONG": [
@@ -9699,6 +9715,14 @@
     {
       "pattern": "<TWO_CHARACTER_ENCOUNTER> in <UNIFIED_ENVIRONMENT>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {POP_CULTURE_ICON_NOUN}. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.14
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12625,6 +12649,10 @@
     {
       "pattern": "<MEDIUM_INTRO> <TWO_CHARACTER_ENCOUNTER> inside <UNIFIED_ENVIRONMENT> during {TIME_OF_DAY}, {CHARACTER_REACTION}. Around them, <CURATED_ARTIFACT_ITEM> and {POP_CULTURE_ICON_NOUN} sit beside {GASTRONOMY_AND_FEAST}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <CELESTIAL_WEATHER_PANORAMA> <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.18
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}. Around the assembly, <CURATED_ARTIFACT_ITEM> and {DECADE_ERA_ARTIFACTS} sit beside {GASTRONOMY_AND_FEAST}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <CELESTIAL_WEATHER_PANORAMA> <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.16
     }
   ],
   "SUBJECT_GROUP": [
@@ -16474,6 +16502,98 @@
     },
     {
       "pattern": "{PRINT_AND_FILM_PROCESS.cap}, capturing {LIGHTING_SIGNATURE} and <DUAL_COLOR_HARMONY>.",
+      "weight": 0.33
+    }
+  ],
+  "GROUP_SIZE_FRAMING": [
+    {
+      "pattern": "{GROUP_SIZE_DUO}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{GROUP_SIZE_TRIO}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{GROUP_SIZE_QUARTET_QUINTET}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE}",
+      "weight": 0.25
+    }
+  ],
+  "FRANCHISE_ENSEMBLE_CAST": [
+    {
+      "pattern": "{GROUP_WONDERLAND_CAST}",
+      "weight": 0.084
+    },
+    {
+      "pattern": "{GROUP_OZ_CAST}",
+      "weight": 0.084
+    },
+    {
+      "pattern": "{GROUP_NEVERLAND_CAST}",
+      "weight": 0.084
+    },
+    {
+      "pattern": "{GROUP_NARNIA_CAST}",
+      "weight": 0.084
+    },
+    {
+      "pattern": "{GROUP_SHERLOCK_CAST}",
+      "weight": 0.084
+    },
+    {
+      "pattern": "{GROUP_DC_HEROES_CAST}",
+      "weight": 0.084
+    },
+    {
+      "pattern": "{GROUP_MARVEL_HEROES_CAST}",
+      "weight": 0.084
+    },
+    {
+      "pattern": "{GROUP_ANIME_LEGENDS_CAST}",
+      "weight": 0.084
+    },
+    {
+      "pattern": "{GROUP_SCIFI_CREW_CAST}",
+      "weight": 0.082
+    },
+    {
+      "pattern": "{GROUP_NINETIES_CARTOON_CAST}",
+      "weight": 0.082
+    },
+    {
+      "pattern": "{GROUP_OLYMPUS_GODS_CAST}",
+      "weight": 0.082
+    },
+    {
+      "pattern": "{GROUP_NORSE_ASGARD_CAST}",
+      "weight": 0.082
+    }
+  ],
+  "FRANCHISE_SAME_UNIVERSE_GROUP": [
+    {
+      "pattern": "<GROUP_SIZE_FRAMING> <FRANCHISE_ENSEMBLE_CAST>, {CHARACTER_REACTION}, gathered inside <UNIFIED_ENVIRONMENT>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<GROUP_SIZE_FRAMING> <FRANCHISE_ENSEMBLE_CAST> {DIALOGUE_ACTION} beside {GASTRONOMY_AND_FEAST} in {SETTING.article}",
+      "weight": 0.5
+    }
+  ],
+  "CROSS_FRANCHISE_MASHUP_GROUP": [
+    {
+      "pattern": "{GROUP_SIZE_TRIO} <CAST_AND_ARCHETYPE>, <CAST_AND_ARCHETYPE>, and <CAST_AND_ARCHETYPE> teaming up inside <UNIFIED_ENVIRONMENT>, {CHARACTER_REACTION}",
+      "weight": 0.34
+    },
+    {
+      "pattern": "{GROUP_SIZE_QUARTET_QUINTET} <CAST_AND_ARCHETYPE>, <CAST_AND_ARCHETYPE>, <CAST_AND_ARCHETYPE>, and <CAST_AND_ARCHETYPE> sharing {GASTRONOMY_AND_FEAST} inside {MICRO_SETTING}",
+      "weight": 0.33
+    },
+    {
+      "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE} <FRANCHISE_ENSEMBLE_CAST> alongside <CAST_AND_ARCHETYPE> and <CAST_AND_ARCHETYPE>, {DIALOGUE_ACTION} in <UNIFIED_ENVIRONMENT>",
       "weight": 0.33
     }
   ]

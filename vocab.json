@@ -265024,5 +265024,665 @@
         "sky"
       ]
     }
+  ],
+  "GROUP_WONDERLAND_CAST": [
+    {
+      "value": "Alice Liddell, The White Rabbit, and The Mad Hatter",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "The Mad Hatter, The March Hare, The Dormouse, and Alice Liddell",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "The Cheshire Cat, The Queen of Hearts, The White Rabbit, Tweedledum, and Tweedledee",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Alice Liddell, The White Queen, The Red Queen, The Gryphon, and The Mock Turtle",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "cozy"
+      ]
+    }
+  ],
+  "GROUP_OZ_CAST": [
+    {
+      "value": "Dorothy Gale, Toto, and The Scarecrow of Oz",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "Dorothy Gale, The Scarecrow of Oz, The Tin Woodman, and The Cowardly Lion",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "Princess Ozma, Glinda the Good Witch, Dorothy Gale, Jack Pumpkinhead, and Tik-Tok of Oz",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "The Wizard of Oz, Dorothy Gale, The Tin Woodman, The Cowardly Lion, and Billina",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "pastoral"
+      ]
+    }
+  ],
+  "GROUP_NEVERLAND_CAST": [
+    {
+      "value": "Peter Pan, Tinker Bell, and Wendy Darling",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "sky",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Peter Pan, Wendy Darling, John Darling, Michael Darling, and Tinker Bell",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "sky",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Captain James Hook, Mr. Smee, Peter Pan, and Tiger Lily",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "sky",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Peter Pan, The Lost Boys (Tootles, Nibs, Slightly, and Curly), and Tinker Bell",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "sky",
+        "cozy"
+      ]
+    }
+  ],
+  "GROUP_NARNIA_CAST": [
+    {
+      "value": "Lucy Pevensie, Edmund Pevensie, Susan Pevensie, and Peter Pevensie",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "whimsical",
+        "arctic"
+      ]
+    },
+    {
+      "value": "Aslan, Lucy Pevensie, Mr. Tumnus, and Reepicheep",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "whimsical",
+        "arctic"
+      ]
+    },
+    {
+      "value": "Prince Caspian, Reepicheep, Puddleglum, Edmund Pevensie, and Lucy Pevensie",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "whimsical",
+        "arctic"
+      ]
+    },
+    {
+      "value": "Mr. Beaver, Mrs. Beaver, Lucy Pevensie, Peter Pevensie, and Aslan",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "whimsical",
+        "arctic"
+      ]
+    }
+  ],
+  "GROUP_SHERLOCK_CAST": [
+    {
+      "value": "Sherlock Holmes and Dr. John Watson",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Sherlock Holmes, Dr. John Watson, and Inspector Lestrade",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Sherlock Holmes, Dr. John Watson, Irene Adler, and Mycroft Holmes",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Sherlock Holmes, Dr. John Watson, Mrs. Hudson, and Professor James Moriarty",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "cozy"
+      ]
+    }
+  ],
+  "GROUP_DC_HEROES_CAST": [
+    {
+      "value": "Superman, Batman, and Wonder Woman",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Batman, Nightwing, Batgirl, and Robin",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Superman, Batman, Wonder Woman, The Flash, Green Lantern, and Aquaman",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "John Constantine, Zatanna, Swamp Thing, and Dream of the Endless",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    }
+  ],
+  "GROUP_MARVEL_HEROES_CAST": [
+    {
+      "value": "Spider-Man, Daredevil, and Luke Cage",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Iron Man, Captain America, Thor Odinson, and The Incredible Hulk",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Wolverine, Storm, Cyclops, Jean Grey, Nightcrawler, and Rogue",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Doctor Strange, Scarlet Witch, Vision, Black Panther, and Silver Surfer",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    }
+  ],
+  "GROUP_ANIME_LEGENDS_CAST": [
+    {
+      "value": "Spike Spiegel, Faye Valentine, Jet Black, and Edward Wong",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Edward Elric, Alphonse Elric, and Roy Mustang",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Monkey D. Luffy, Roronoa Zoro, Nami, Sanji, and Tony Tony Chopper",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Chihiro Ogino, Haku, Totoro, Kiki, and Howl Pendragon",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "retro"
+      ]
+    }
+  ],
+  "GROUP_SCIFI_CREW_CAST": [
+    {
+      "value": "Captain James T. Kirk, Spock, and Dr. Leonard McCoy",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Luke Skywalker, Princess Leia Organa, Han Solo, Chewbacca, R2-D2, and C-3PO",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Captain Jean-Luc Picard, Data, Worf, and Geordi La Forge",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Malcolm Reynolds, Kaylee Frye, River Tam, and Jayne Cobb",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    }
+  ],
+  "GROUP_NINETIES_CARTOON_CAST": [
+    {
+      "value": "Tommy Pickles, Chuckie Finster, Phil and Lil DeVille, and Angelica Pickles",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    },
+    {
+      "value": "Blossom, Bubbles, Buttercup, and Professor Utonium",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    },
+    {
+      "value": "Goliath, Elisa Maza, Brooklyn, Lexington, Broadway, and Hudson",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    },
+    {
+      "value": "Ash Ketchum, Misty, Brock, Pikachu, and Meowth",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    }
+  ],
+  "GROUP_OLYMPUS_GODS_CAST": [
+    {
+      "value": "Zeus, Hera, Athena, and Apollo",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Athena, Artemis, Hermes, and Hephaestus",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Poseidon, Hades, Persephone, and Demeter",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Zeus, Athena, Apollo, Artemis, Hermes, Dionysus, and Aphrodite",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    }
+  ],
+  "GROUP_NORSE_ASGARD_CAST": [
+    {
+      "value": "Odin Allfather, Thor, and Loki Laufeyson",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Freyja, Thor, Heimdall, and Valkyrie Brynhildr",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Odin Allfather, Freyja, Tyr, Baldur, and Sif",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Thor, Loki Laufeyson, Heimdall, Skadi, and Mimir",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    }
+  ],
+  "GROUP_SIZE_DUO": [
+    {
+      "value": "an intimate two-person duo portrait of",
+      "weight": 1.2,
+      "tags": [
+        "portrait",
+        "cinematic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a side-by-side pair composition featuring",
+      "weight": 1.2,
+      "tags": [
+        "portrait",
+        "cinematic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a dramatic two-character face-to-face framing of",
+      "weight": 1.2,
+      "tags": [
+        "portrait",
+        "cinematic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a candid two-figure camaraderie shot of",
+      "weight": 1.2,
+      "tags": [
+        "portrait",
+        "cinematic",
+        "cozy"
+      ]
+    }
+  ],
+  "GROUP_SIZE_TRIO": [
+    {
+      "value": "a balanced three-character triangular composition of",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "painterly",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a lively trio ensemble portrait featuring",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "painterly",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a classic three-hero adventuring party shot of",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "painterly",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a three-person conversational vignette with",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "painterly",
+        "whimsical"
+      ]
+    }
+  ],
+  "GROUP_SIZE_QUARTET_QUINTET": [
+    {
+      "value": "a dynamic four-to-five character group portrait of",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "pulp",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tight-knit five-member ensemble lineup featuring",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "pulp",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a multi-tiered four-character dramatic tableau of",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "pulp",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bustling five-person gathering centered around",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "pulp",
+        "cozy"
+      ]
+    }
+  ],
+  "GROUP_SIZE_GRAND_ENSEMBLE": [
+    {
+      "value": "a sweeping panoramic grand ensemble cast portrait of",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "ornate",
+        "painterly",
+        "pulp"
+      ]
+    },
+    {
+      "value": "a sprawling multi-character theatrical group tableau featuring",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "ornate",
+        "painterly",
+        "pulp"
+      ]
+    },
+    {
+      "value": "a crowded celebratory banquet lineup uniting",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "ornate",
+        "painterly",
+        "pulp"
+      ]
+    },
+    {
+      "value": "an epic wide-screen cast assembly bringing together",
+      "weight": 1.2,
+      "tags": [
+        "cinematic",
+        "ornate",
+        "painterly",
+        "pulp"
+      ]
+    }
   ]
 }
