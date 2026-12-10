@@ -133695,5 +133695,126 @@
         }
       ]
     }
+  },
+  "museum_artifact_inspection": {
+    "tag_multipliers": {
+      "macro": 8.0,
+      "ancient": 6.5,
+      "ornate": 6.0,
+      "realistic": 5.0,
+      "photo": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_INSPECTION_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<ARTIFACT_INSPECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "alchemist_workbench_study": {
+    "tag_multipliers": {
+      "witchcraft": 7.5,
+      "macro": 7.0,
+      "steampunk": 6.0,
+      "cozy": 5.5,
+      "botanical": 5.0,
+      "ornate": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_INSPECTION_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<ARTIFACT_INSPECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "cyberpunk_relic_forensics": {
+    "tag_multipliers": {
+      "cyberpunk": 8.0,
+      "macro": 7.0,
+      "scifi": 6.5,
+      "neon": 6.0,
+      "modern": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_INSPECTION_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<ARTIFACT_INSPECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "antiquarian_manuscript_closeup": {
+    "tag_multipliers": {
+      "macro": 7.5,
+      "medieval": 6.5,
+      "traditional": 6.0,
+      "cozy": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "modern",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_INSPECTION_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<ARTIFACT_INSPECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }

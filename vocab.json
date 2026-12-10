@@ -218740,5 +218740,243 @@
         "architecture"
       ]
     }
+  ],
+  "INSPECTION_SURFACE": [
+    {
+      "value": "a velvet-lined museum curator's examination tray",
+      "weight": 1.35,
+      "tags": [
+        "ornate",
+        "ancient",
+        "macro"
+      ]
+    },
+    {
+      "value": "a gouged and oil-stained oak watchmaker's workbench",
+      "weight": 1.35,
+      "tags": [
+        "steampunk",
+        "cozy",
+        "retro",
+        "macro"
+      ]
+    },
+    {
+      "value": "a backlit frosted-glass forensic analysis slab",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon",
+        "modern"
+      ]
+    },
+    {
+      "value": "an unfolded indigo silk cloth laid across a low cedar table",
+      "weight": 1.3,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "cozy",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a carved sandstone temple altar dusted with ancient silt",
+      "weight": 1.25,
+      "tags": [
+        "egypt",
+        "ancient",
+        "desert"
+      ]
+    },
+    {
+      "value": "a candle-dripped apothecary counter crowded with dried herbs",
+      "weight": 1.3,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "cozy",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a brass-cornered field expedition trunk opened beneath canvas",
+      "weight": 1.25,
+      "tags": [
+        "western",
+        "steampunk",
+        "dieselpunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "a sunlit marble restoration table in a quiet conservatory",
+      "weight": 1.2,
+      "tags": [
+        "mediterranean",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a linen-draped pastry and botanical pressing board",
+      "weight": 1.2,
+      "tags": [
+        "pastoral",
+        "pastel",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a salt-crusted ship's chart table bolted beside a brass compass",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "steampunk",
+        "dieselpunk"
+      ]
+    },
+    {
+      "value": "a black obsidian scrying slab reflecting flickering starlight",
+      "weight": 1.15,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "fantasy",
+        "dark"
+      ]
+    },
+    {
+      "value": "a stainless-steel bio-containment tray glowing with UV sterilizers",
+      "weight": 1.15,
+      "tags": [
+        "biopunk",
+        "scifi",
+        "modern",
+        "neon"
+      ]
+    }
+  ],
+  "INSPECTION_TOOL": [
+    {
+      "value": "a twin-lens brass jeweler's loupe",
+      "weight": 1.35,
+      "tags": [
+        "steampunk",
+        "ornate",
+        "macro",
+        "retro"
+      ]
+    },
+    {
+      "value": "an ivory-handled magnifying glass",
+      "weight": 1.35,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "traditional"
+      ]
+    },
+    {
+      "value": "precision vernier steel calipers and fine tweezers",
+      "weight": 1.3,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "scifi",
+        "macro"
+      ]
+    },
+    {
+      "value": "a handheld holographic micro-scanner projecting wireframe grids",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon",
+        "3d"
+      ]
+    },
+    {
+      "value": "a soft badger-hair archaeological dusting brush",
+      "weight": 1.3,
+      "tags": [
+        "ancient",
+        "egypt",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a carved bamboo tea scoop and silk inspection cloth",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a silver-rimmed monocle and quill-nibbed pointer",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "witchcraft",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a miniature gooseneck task lamp casting a tight spotlight",
+      "weight": 1.3,
+      "tags": [
+        "noir",
+        "cozy",
+        "modern",
+        "macro"
+      ]
+    },
+    {
+      "value": "a brass-and-crystal divining pendulum",
+      "weight": 1.15,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a pair of white cotton archival curator gloves",
+      "weight": 1.3,
+      "tags": [
+        "realistic",
+        "photo",
+        "traditional",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a laser-etched micrometer gauge with glowing amber dials",
+      "weight": 1.15,
+      "tags": [
+        "dieselpunk",
+        "scifi",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a folding pocket botanical lens",
+      "weight": 1.25,
+      "tags": [
+        "botanical",
+        "pastoral",
+        "nature",
+        "macro"
+      ]
+    }
   ]
 }

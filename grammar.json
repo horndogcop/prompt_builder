@@ -3015,6 +3015,10 @@
     {
       "pattern": "{FOREGROUND_FRAME.cap}, <CINEMATIC_CHARACTER_STUDY> in <DUAL_COLOR_HARMONY>.",
       "weight": 0.04
+    },
+    {
+      "pattern": "Close-up study on {INSPECTION_SURFACE}: <SUBJECT_GROUP> uses {INSPECTION_TOOL} to inspect {INSTRUMENT_OR_ARTIFACT.article}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6325,6 +6329,10 @@
     {
       "pattern": "<ARC_CUTAWAY_ESTABLISHING> <ARC_CUTAWAY_LEVELS> <OPTICAL_HARMONY>",
       "weight": 0.08
+    },
+    {
+      "pattern": "<ARC_INSPECTION_ESTABLISHING> <ARC_INSPECTION_SUBJECT_FOCUS> <OPTICAL_HARMONY>",
+      "weight": 0.1
     }
   ],
   "PROMPT_LONG": [
@@ -9455,6 +9463,10 @@
     {
       "pattern": "<CUTAWAY_SECTION_STORY>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<ARTIFACT_INSPECTION_STORY>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12312,6 +12324,10 @@
     },
     {
       "pattern": "<CUTAWAY_SECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<ARTIFACT_INSPECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
       "weight": 0.16
     }
   ],
@@ -15612,6 +15628,58 @@
     },
     {
       "pattern": "<ARC_CUTAWAY_ESTABLISHING> <ARC_CUTAWAY_INTERIOR_LIFE> <ARC_CUTAWAY_LEVELS> <TACTILE_SURFACE_STORY> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    }
+  ],
+  "ARC_INSPECTION_ESTABLISHING": [
+    {
+      "pattern": "<MEDIUM_INTRO> an intimate macro-focus study set upon {INSPECTION_SURFACE} inside {SETTING.article}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "Centered on {INSPECTION_SURFACE}, {INSTRUMENT_OR_ARTIFACT.article} and {CERAMIC_OR_VESSEL} lie ready for close examination.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> a tightly framed tabletop study showcases {OBJECT.article} resting atop {INSPECTION_SURFACE}.",
+      "weight": 0.33
+    }
+  ],
+  "ARC_INSPECTION_SUBJECT_FOCUS": [
+    {
+      "pattern": "Leaning over the table, <SUBJECT_GROUP> {GAZE_OR_EXPRESSION} while using {INSPECTION_TOOL} to examine {BOOK_OR_DOCUMENT} and {TIMEPIECE_OR_GAUGE}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "With steady hands, <SUBJECT_GROUP> holds {INSPECTION_TOOL} above {JEWELRY_OR_TALISMAN} and {MASK_OR_DISGUISE}, dressed in {TEXTILE_DETAIL}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "Beside {MAP_OR_CHART}, <SUBJECT_GROUP> delicately turns {INSTRUMENT_OR_ARTIFACT.article} with {INSPECTION_TOOL}, clad in {HEADWEAR_OR_ACCESSORY.article}.",
+      "weight": 0.33
+    }
+  ],
+  "ARC_INSPECTION_MACRO_DETAIL": [
+    {
+      "pattern": "Up close, every hairline engraving, {SURFACE_PATINA}, and {BOTANICAL_DETAIL} stands out in razor-sharp relief.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "Raking light from {LIGHT_SOURCE} reveals microscopic tool marks across {SURFACE_PATINA}, igniting {LIGHT_ACCENT}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "Shallow depth of field isolates the intricate joinery of {OBJECT} and {CERAMIC_OR_VESSEL} against {TEXTILE_DETAIL}.",
+      "weight": 0.33
+    }
+  ],
+  "ARTIFACT_INSPECTION_STORY": [
+    {
+      "pattern": "<ARC_INSPECTION_ESTABLISHING> <ARC_INSPECTION_SUBJECT_FOCUS> <ARC_INSPECTION_MACRO_DETAIL> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARC_INSPECTION_ESTABLISHING> <ARC_INSPECTION_MACRO_DETAIL> <ARC_INSPECTION_SUBJECT_FOCUS> <ARC_ATMOSPHERE_OPTICS>",
       "weight": 0.5
     }
   ]
