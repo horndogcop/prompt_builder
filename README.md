@@ -2,11 +2,11 @@
 
 **A fast, creative image prompt builder and interactive terminal playground.**
 
-PromptGen generates detailed, natural-language prompts for AI image models (Midjourney, Flux, Stable Diffusion, DALL-E) by combining recursive sentence grammars, **20,750+ descriptive phrases** across **190+ categories**, and **7,335+ curated themes**.
+PromptGen generates detailed, natural-language prompts for AI image models (Midjourney, Flux, Stable Diffusion, DALL-E) by combining recursive sentence grammars, **15,640 descriptive phrases** across **192 categories**, and **7,339 curated themes**.
 
 * **Interactive Playground (`promptgen tui`):** Live terminal workspace to roll prompts, lock favorite phrases, browse alternatives, and blend two themes with a ratio slider.
 * **Multi-Core CLI (`promptgen generate`):** Generate single prompts to your clipboard or export tens of thousands of unique prompts in seconds.
-* **Zero-Config Standalone Binary:** All grammars, vocabulary pools, and 7,335+ themes are compressed directly inside the `promptgen` executable.
+* **Zero-Config Standalone Binary:** All grammars, vocabulary pools, and 7,339 themes are compressed directly inside the `promptgen` executable.
 
 ---
 
@@ -54,7 +54,7 @@ promptgen tui --theme cyberpunk --secondary-theme feudal_japan --ratio 0.75 --le
 # Mash up two random themes at maximum detail
 promptgen generate --theme random:2 --length max --color on
 
-# Search all 7,335+ themes
+# Search all 7,339 themes
 promptgen generate --list-themes | grep -i "witch"
 
 # Constrain prompt length to a specific word-count window
@@ -68,7 +68,7 @@ promptgen generate --theme random:2 --length long --count 5000 --output prompts.
 
 ## Themes & Visual Modes
 
-PromptGen includes **7,335+ themes** that can be used solo or blended together with custom weights (e.g. `--theme "pastoral:0.6+steampunk:0.4"`).
+PromptGen includes **7,339 themes** that can be used solo or blended together with custom weights (e.g. `--theme "pastoral:0.6+steampunk:0.4"`).
 
 ### Book Covers & Iconic Illustrators
 Includes **22 physical book formats** (1940s pulp magazines, creased 1970s paperbacks, gold-stamped Victorian hardcovers, manga volumes) and **34 genres**, paired with **46 illustrators**:
