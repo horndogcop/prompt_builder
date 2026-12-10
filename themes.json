@@ -169947,5 +169947,711 @@
         }
       ]
     }
+  },
+  "arch_moroccan_zellij_riad_kodachrome_64": {
+    "tag_multipliers": {
+      "mediterranean": 8.5,
+      "ornate": 8.0,
+      "architecture": 7.5,
+      "analog_photo": 6.5,
+      "retro": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_moroccan_zellij_riad_wet_plate_tintype": {
+    "tag_multipliers": {
+      "mediterranean": 8.5,
+      "ornate": 8.0,
+      "architecture": 7.5,
+      "analog_photo": 6.5,
+      "gothic": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_moroccan_zellij_riad_risograph_print": {
+    "tag_multipliers": {
+      "mediterranean": 8.5,
+      "ornate": 8.0,
+      "architecture": 7.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_moroccan_zellij_riad_cyanotype_blueprint": {
+    "tag_multipliers": {
+      "mediterranean": 8.5,
+      "ornate": 8.0,
+      "architecture": 7.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_moroccan_zellij_riad_technicolor_cinema": {
+    "tag_multipliers": {
+      "mediterranean": 8.5,
+      "ornate": 8.0,
+      "architecture": 7.5,
+      "cinematic": 6.5,
+      "painterly": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_kyoto_machiya_and_hanok_kodachrome_64": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "traditional": 8.0,
+      "cozy": 7.5,
+      "architecture": 7.0,
+      "analog_photo": 6.5,
+      "retro": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_kyoto_machiya_and_hanok_wet_plate_tintype": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "traditional": 8.0,
+      "cozy": 7.5,
+      "architecture": 7.0,
+      "analog_photo": 6.5,
+      "gothic": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_kyoto_machiya_and_hanok_risograph_print": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "traditional": 8.0,
+      "cozy": 7.5,
+      "architecture": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_kyoto_machiya_and_hanok_cyanotype_blueprint": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "traditional": 8.0,
+      "cozy": 7.5,
+      "architecture": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_kyoto_machiya_and_hanok_technicolor_cinema": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "traditional": 8.0,
+      "cozy": 7.5,
+      "architecture": 7.0,
+      "cinematic": 6.5,
+      "painterly": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_swiss_alpine_chalet_kodachrome_64": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "architecture": 7.0,
+      "nature": 6.5,
+      "analog_photo": 6.5,
+      "retro": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "underwater"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_swiss_alpine_chalet_wet_plate_tintype": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "architecture": 7.0,
+      "nature": 6.5,
+      "analog_photo": 6.5,
+      "gothic": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "underwater"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_swiss_alpine_chalet_risograph_print": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "architecture": 7.0,
+      "nature": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "underwater"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_swiss_alpine_chalet_cyanotype_blueprint": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "architecture": 7.0,
+      "nature": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "underwater"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_swiss_alpine_chalet_technicolor_cinema": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "architecture": 7.0,
+      "nature": 6.5,
+      "cinematic": 6.5,
+      "painterly": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "underwater"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_venetian_gothic_canal_kodachrome_64": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "gothic": 8.0,
+      "architecture": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "retro": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_venetian_gothic_canal_wet_plate_tintype": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "gothic": 8.0,
+      "architecture": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_venetian_gothic_canal_risograph_print": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "gothic": 8.0,
+      "architecture": 7.5,
+      "ornate": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_venetian_gothic_canal_cyanotype_blueprint": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "gothic": 8.0,
+      "architecture": 7.5,
+      "ornate": 7.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_venetian_gothic_canal_technicolor_cinema": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "gothic": 8.0,
+      "architecture": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "painterly": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_brutalist_monolith_atrium_kodachrome_64": {
+    "tag_multipliers": {
+      "modern": 8.5,
+      "architecture": 8.5,
+      "minimalist": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "retro": 6.0
+    },
+    "exclude_tags": [
+      "medieval",
+      "pastoral",
+      "whimsical",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_brutalist_monolith_atrium_wet_plate_tintype": {
+    "tag_multipliers": {
+      "modern": 8.5,
+      "architecture": 8.5,
+      "minimalist": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "gothic": 5.5
+    },
+    "exclude_tags": [
+      "medieval",
+      "pastoral",
+      "whimsical",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_brutalist_monolith_atrium_risograph_print": {
+    "tag_multipliers": {
+      "modern": 8.5,
+      "architecture": 8.5,
+      "minimalist": 7.5,
+      "cinematic": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "medieval",
+      "pastoral",
+      "whimsical",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_brutalist_monolith_atrium_cyanotype_blueprint": {
+    "tag_multipliers": {
+      "modern": 8.5,
+      "architecture": 8.5,
+      "minimalist": 7.5,
+      "cinematic": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "medieval",
+      "pastoral",
+      "whimsical",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_brutalist_monolith_atrium_technicolor_cinema": {
+    "tag_multipliers": {
+      "modern": 8.5,
+      "architecture": 8.5,
+      "minimalist": 7.5,
+      "cinematic": 6.5,
+      "painterly": 5.5
+    },
+    "exclude_tags": [
+      "medieval",
+      "pastoral",
+      "whimsical",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_solarpunk_vertical_forest_kodachrome_64": {
+    "tag_multipliers": {
+      "solarpunk": 9.0,
+      "botanical": 8.5,
+      "architecture": 8.0,
+      "sky": 6.5,
+      "analog_photo": 6.5,
+      "retro": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_solarpunk_vertical_forest_wet_plate_tintype": {
+    "tag_multipliers": {
+      "solarpunk": 9.0,
+      "botanical": 8.5,
+      "architecture": 8.0,
+      "sky": 6.5,
+      "analog_photo": 6.5,
+      "gothic": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_solarpunk_vertical_forest_risograph_print": {
+    "tag_multipliers": {
+      "solarpunk": 9.0,
+      "botanical": 8.5,
+      "architecture": 8.0,
+      "sky": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_solarpunk_vertical_forest_cyanotype_blueprint": {
+    "tag_multipliers": {
+      "solarpunk": 9.0,
+      "botanical": 8.5,
+      "architecture": 8.0,
+      "sky": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "arch_solarpunk_vertical_forest_technicolor_cinema": {
+    "tag_multipliers": {
+      "solarpunk": 9.0,
+      "botanical": 8.5,
+      "architecture": 8.0,
+      "sky": 6.5,
+      "cinematic": 6.5,
+      "painterly": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }

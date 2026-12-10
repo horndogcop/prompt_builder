@@ -262940,5 +262940,353 @@
         "stylized"
       ]
     }
+  ],
+  "REGIONAL_ARCHITECTURE": [
+    {
+      "value": "a Moroccan zellij-tiled riad courtyard with a carved cedar fountain",
+      "weight": 1.25,
+      "tags": [
+        "mediterranean",
+        "ornate",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a traditional Korean hanok wooden pavilion with curved clay-tiled eaves",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a Swiss timber-framed alpine chalet with carved balconies and flower boxes",
+      "weight": 1.25,
+      "tags": [
+        "alpine",
+        "cozy",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a Venetian Gothic palazzo facade reflected in emerald canal water",
+      "weight": 1.25,
+      "tags": [
+        "mediterranean",
+        "gothic",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a Parisian Art Nouveau wrought-iron and glass Metro entrance canopy",
+      "weight": 1.25,
+      "tags": [
+        "art_nouveau",
+        "botanical",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a monumental Brutalist poured-concrete megastructure pierced by dramatic light shafts",
+      "weight": 1.25,
+      "tags": [
+        "modern",
+        "architecture",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a Rajasthani red-sandstone haveli palace with carved jharokha lattice windows",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a whitewashed Santorini cliffside chapel crowned by a cobalt-blue dome",
+      "weight": 1.25,
+      "tags": [
+        "mediterranean",
+        "pastel",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a Kyoto cedar machiya townhouse glowing behind warm paper shoji screens",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "cozy",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a Norwegian stave church with tiered dragon-head shingle gables",
+      "weight": 1.25,
+      "tags": [
+        "norse",
+        "medieval",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a New Orleans French Quarter townhouse draped in wrought-iron lace balconies",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "botanical",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a towering solarpunk vertical forest skyscraper draped in cascading terraces",
+      "weight": 1.25,
+      "tags": [
+        "solarpunk",
+        "botanical",
+        "architecture"
+      ]
+    },
+    {
+      "value": "an ancient Nabataean rose-red sandstone facade carved directly into a cliff",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "desert",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a Dutch canal-side stepped-gable brick guildhouse illuminated at dusk",
+      "weight": 1.25,
+      "tags": [
+        "cozy",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a futuristic Tokyo-style capsule tower studded with glowing circular windows",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "architecture"
+      ]
+    },
+    {
+      "value": "an English Cotswold honey-limestone cottage roofed in thick thatched reeds",
+      "weight": 1.25,
+      "tags": [
+        "pastoral",
+        "cozy",
+        "architecture"
+      ]
+    }
+  ],
+  "MICRO_SETTING": [
+    {
+      "value": "a cluttered clockmaker's attic lit by a single green-shaded banker's lamp",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "a rain-streaked overnight sleeper-train dining car glowing with brass table lamps",
+      "weight": 1.25,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a floating wooden sky-dock tethered to a moored dirigible above cloud banks",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "sky",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a steam-filled midnight ramen stall tucked beneath elevated railway tracks",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "culinary",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sun-drenched rooftop greenhouse overflowing with terracotta herb pots",
+      "weight": 1.25,
+      "tags": [
+        "botanical",
+        "solarpunk",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a velvet-curtained antique magic shop crammed with brass cages and curios",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a cramped orbital space-station cupola overlooking city lights on nightside Earth",
+      "weight": 1.25,
+      "tags": [
+        "space",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a driftwood-built coastal lighthouse watchroom during a howling winter gale",
+      "weight": 1.25,
+      "tags": [
+        "norse",
+        "moody",
+        "arctic"
+      ]
+    },
+    {
+      "value": "a sunlit Parisian second-hand bookshop with teetering stacks of paperbacks",
+      "weight": 1.25,
+      "tags": [
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "an underground neon-lit cyber-clinic hummed over by cooling fans",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "neon"
+      ]
+    },
+    {
+      "value": "a mossy woodland treehouse bakery connected by rope bridges",
+      "weight": 1.25,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a quiet museum conservation lab with high-intensity archival spotlights",
+      "weight": 1.25,
+      "tags": [
+        "macro",
+        "realistic",
+        "modern"
+      ]
+    }
+  ],
+  "PRINT_AND_FILM_PROCESS": [
+    {
+      "value": "shot on 1970s Kodachrome 64 slide film with rich warm reds and deep shadows",
+      "weight": 1.25,
+      "tags": [
+        "analog_photo",
+        "retro",
+        "photo"
+      ]
+    },
+    {
+      "value": "captured as a nineteenth-century wet-plate collodion silver-on-glass tintype",
+      "weight": 1.25,
+      "tags": [
+        "analog_photo",
+        "retro",
+        "gothic"
+      ]
+    },
+    {
+      "value": "printed as a vibrant two-tone fluorescent pink and teal risograph zine plate",
+      "weight": 1.25,
+      "tags": [
+        "stylized",
+        "retro",
+        "pastel"
+      ]
+    },
+    {
+      "value": "developed as a deep Prussian-blue nineteenth-century cyanotype architectural blueprint",
+      "weight": 1.25,
+      "tags": [
+        "architecture",
+        "traditional",
+        "retro"
+      ]
+    },
+    {
+      "value": "filmed in saturated three-strip 1950s Technicolor celluloid cinema stock",
+      "weight": 1.25,
+      "tags": [
+        "cinematic",
+        "retro",
+        "painterly"
+      ]
+    },
+    {
+      "value": "printed as a crisp Japanese shin-hanga woodblock print with hand-rubbed baren texture",
+      "weight": 1.25,
+      "tags": [
+        "linocut",
+        "feudal_japan",
+        "traditional"
+      ]
+    },
+    {
+      "value": "captured on expired 1990s Fujifilm Superia 400 with subtle green-magenta shadow tint",
+      "weight": 1.25,
+      "tags": [
+        "analog_photo",
+        "retro",
+        "modern"
+      ]
+    },
+    {
+      "value": "rendered as a fine-grained copperplate intaglio etching on deckle-edged rag paper",
+      "weight": 1.25,
+      "tags": [
+        "traditional",
+        "gothic",
+        "linocut"
+      ]
+    },
+    {
+      "value": "shot on large-format 8x10 Polaroid instant film with creamy tonal transitions",
+      "weight": 1.25,
+      "tags": [
+        "analog_photo",
+        "photo",
+        "portrait"
+      ]
+    },
+    {
+      "value": "lithographed as a 1920s Art Deco French travel poster with bold flat ink registration",
+      "weight": 1.25,
+      "tags": [
+        "art_deco",
+        "retro",
+        "painterly"
+      ]
+    }
   ]
 }

@@ -3087,6 +3087,10 @@
     {
       "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap}: <CAST_AND_ARCHETYPE>, {CHARACTER_REACTION}.",
       "weight": 0.1
+    },
+    {
+      "pattern": "{REGIONAL_ARCHITECTURE.cap} at {TIME_OF_DAY}, {PRINT_AND_FILM_PROCESS}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6461,6 +6465,10 @@
     {
       "pattern": "<REACTION_AND_CAMERA_BEAT> <OPTICAL_LIGHT_SIGNATURE>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<ARCHITECTURAL_MICRO_SCENE>",
+      "weight": 0.14
     }
   ],
   "PROMPT_LONG": [
@@ -9651,6 +9659,10 @@
     {
       "pattern": "<REACTION_AND_CAMERA_BEAT> <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
       "weight": 0.16
+    },
+    {
+      "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
+      "weight": 0.16
     }
   ],
   "PROMPT_MAX": [
@@ -12564,6 +12576,10 @@
     },
     {
       "pattern": "<REACTION_AND_CAMERA_BEAT> <POP_AND_CLASSIC_STILL_LIFE.cap>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <CELESTIAL_WEATHER_PANORAMA> <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.18
+    },
+    {
+      "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.18
     }
   ],
@@ -16332,6 +16348,16 @@
     },
     {
       "pattern": "Framed in a {CAMERA_ANGLE_AND_FRAMING}, <CAST_AND_ARCHETYPE> stands {DYNAMIC_POSE}, {CHARACTER_REACTION}.",
+      "weight": 0.5
+    }
+  ],
+  "ARCHITECTURAL_MICRO_SCENE": [
+    {
+      "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap} of {REGIONAL_ARCHITECTURE}, stepping inside {MICRO_SETTING} where <CAST_AND_ARCHETYPE> is {CHARACTER_REACTION}. <FESTIVAL_AND_EFFECT_BEAT> Finished as {PRINT_AND_FILM_PROCESS}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Inside {MICRO_SETTING} tucked within {REGIONAL_ARCHITECTURE}, <CAST_AND_ARCHETYPE> examines <CURATED_ARTIFACT_ITEM>, {CHARACTER_REACTION}. {PRINT_AND_FILM_PROCESS.cap}.",
       "weight": 0.5
     }
   ]
