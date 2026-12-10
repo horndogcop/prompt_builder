@@ -3007,6 +3007,14 @@
     {
       "pattern": "<MEDIUM_INTRO> <FOREGROUND_TO_HORIZON> <GARDEN_AND_CROSSING>, <EXTENDED_MODULE_008>.",
       "weight": 0.02
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <FRAMED_VIGNETTE>, <THEMATIC_COLOR_WASH>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <CINEMATIC_CHARACTER_STUDY> in <DUAL_COLOR_HARMONY>.",
+      "weight": 0.04
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6305,6 +6313,14 @@
     {
       "pattern": "<NARRATIVE_HOOK> <THRESHOLD_AND_GROUND> <FRAMED_VIGNETTE> <PERSONA_AND_TALISMAN> <GARDEN_AND_CROSSING>. <LIGHT_AND_PATINA> It is <EXTENDED_MODULE_062> and <EXTENDED_MODULE_081>.",
       "weight": 0.02
+    },
+    {
+      "pattern": "<FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. The scene is <THEMATIC_COLOR_WASH>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>, <THEMATIC_COLOR_WASH>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
     }
   ],
   "PROMPT_LONG": [
@@ -9411,6 +9427,14 @@
     {
       "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <THRESHOLD_AND_GROUND> <FRAMED_VIGNETTE> <PERSONA_AND_TALISMAN> <GARDEN_AND_CROSSING>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP> Every corner is <EXTENDED_MODULE_026>, <EXTENDED_MODULE_045>.",
       "weight": 0.02
+    },
+    {
+      "pattern": "<MULTI_LAYER_DEPTH> <LIVELY_CROWD_VIGNETTE>. The entire composition is <THEMATIC_COLOR_WASH>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <FRAMED_VIGNETTE> <BOTANICAL_SANCTUARY>. Rendered in <DUAL_COLOR_HARMONY>. <ATMOSPHERIC_CLOSE>",
+      "weight": 0.04
     }
   ],
   "PROMPT_MAX": [
@@ -12245,6 +12269,14 @@
     {
       "pattern": "<SCALE_PERSPECTIVE> <THRESHOLD_AND_GROUND> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <FOREGROUND_TO_HORIZON> <PERSONA_AND_TALISMAN> <GARDEN_AND_CROSSING> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS> The composition is <EXTENDED_MODULE_114> while remaining <EXTENDED_MODULE_133>.",
       "weight": 0.02
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MULTI_LAYER_DEPTH> <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. The palette weaves <DUAL_COLOR_HARMONY> throughout <TACTILE_SURFACE_STORY> <OPTICAL_TECH_CLAUSE> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. Every plane glows with <THEMATIC_COLOR_WASH>. <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
+      "weight": 0.04
     }
   ],
   "SUBJECT_GROUP": [
@@ -15348,6 +15380,64 @@
     },
     {
       "pattern": "accented by {TROPICAL_FEATURE} alongside {ALPINE_MOTIF}",
+      "weight": 0.5
+    }
+  ],
+  "COLOR_ACCENT": [
+    {
+      "pattern": "{COLOR_WARM_EARTH}",
+      "weight": 0.14
+    },
+    {
+      "pattern": "{COLOR_COOL_AQUATIC}",
+      "weight": 0.14
+    },
+    {
+      "pattern": "{COLOR_BOTANICAL_ORGANIC}",
+      "weight": 0.14
+    },
+    {
+      "pattern": "{COLOR_PASTEL_DREAM}",
+      "weight": 0.13
+    },
+    {
+      "pattern": "{COLOR_NEON_SYNTH}",
+      "weight": 0.12
+    },
+    {
+      "pattern": "{COLOR_METALLIC_GEM}",
+      "weight": 0.13
+    },
+    {
+      "pattern": "{COLOR_GOTHIC_NOIR}",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{COLOR_HISTORIC_PIGMENT}",
+      "weight": 0.1
+    }
+  ],
+  "DUAL_COLOR_HARMONY": [
+    {
+      "pattern": "contrasting tones of <COLOR_ACCENT> and <COLOR_ACCENT>",
+      "weight": 0.34
+    },
+    {
+      "pattern": "layered hues of {COLOR_METALLIC_GEM} against <COLOR_ACCENT>",
+      "weight": 0.33
+    },
+    {
+      "pattern": "rich interplay between <COLOR_ACCENT>, {COLOR_HISTORIC_PIGMENT}, and {COLOR_PASTEL_DREAM}",
+      "weight": 0.33
+    }
+  ],
+  "THEMATIC_COLOR_WASH": [
+    {
+      "pattern": "bathed in <DUAL_COLOR_HARMONY>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "accented with <COLOR_ACCENT> highlights and {COLOR_METALLIC_GEM} glints",
       "weight": 0.5
     }
   ]

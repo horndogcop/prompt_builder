@@ -387,6 +387,7 @@ impl PromptEngine {
         &self,
         length: &str,
         grammar: &GrammarMap,
+        max_depth: usize,
         rng: &mut R,
     ) -> Result<String> {
         let start_rule = match length.to_lowercase().as_str() {
@@ -427,7 +428,7 @@ impl PromptEngine {
                 *count += 1;
 
                 let self_ref = format!("<{}>", rule_name);
-                let pool: Vec<&GrammarBranch> = if *count >= 4 {
+                let pool: Vec<&GrammarBranch> = if *count >= max_depth {
                     let base: Vec<&GrammarBranch> = candidates
                         .iter()
                         .filter(|c| !c.pattern.contains(&self_ref))
@@ -548,6 +549,7 @@ impl PromptEngine {
         extra_excludes: &HashSet<String>,
         exclude_artists: bool,
         group_only: bool,
+        max_depth: usize,
         seed: u64,
         rng: &mut R,
     ) -> Result<GeneratedPrompt> {
@@ -558,7 +560,7 @@ impl PromptEngine {
 
         let template = match locked_template {
             Some(t) => t.to_string(),
-            None => self.build_template(length, &grammar, rng)?,
+            None => self.build_template(length, &grammar, max_depth, rng)?,
         };
 
         let prefer_long = length.eq_ignore_ascii_case("max");

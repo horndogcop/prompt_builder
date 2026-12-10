@@ -307293,5 +307293,2901 @@
         "vaporwave"
       ]
     }
+  ],
+  "COLOR_WARM_EARTH": [
+    {
+      "value": "crimson",
+      "weight": 1.55,
+      "tags": [
+        "gothic",
+        "ornate",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "amber",
+      "weight": 1.55,
+      "tags": [
+        "cozy",
+        "pastoral",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "terracotta",
+      "weight": 1.5,
+      "tags": [
+        "mediterranean",
+        "pastoral",
+        "culinary"
+      ]
+    },
+    {
+      "value": "ochre",
+      "weight": 1.45,
+      "tags": [
+        "ancient",
+        "desert",
+        "western"
+      ]
+    },
+    {
+      "value": "sienna",
+      "weight": 1.45,
+      "tags": [
+        "pastoral",
+        "painterly",
+        "western"
+      ]
+    },
+    {
+      "value": "burnt umber",
+      "weight": 1.4,
+      "tags": [
+        "painterly",
+        "realistic",
+        "moody"
+      ]
+    },
+    {
+      "value": "rust",
+      "weight": 1.45,
+      "tags": [
+        "industrial",
+        "dieselpunk",
+        "apocalyptic"
+      ]
+    },
+    {
+      "value": "scarlet",
+      "weight": 1.5,
+      "tags": [
+        "ornate",
+        "fashion",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "vermilion",
+      "weight": 1.4,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "burgundy",
+      "weight": 1.5,
+      "tags": [
+        "gothic",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "mahogany",
+      "weight": 1.45,
+      "tags": [
+        "cozy",
+        "steampunk",
+        "traditional"
+      ]
+    },
+    {
+      "value": "chestnut",
+      "weight": 1.45,
+      "tags": [
+        "pastoral",
+        "cozy",
+        "nature"
+      ]
+    },
+    {
+      "value": "saffron",
+      "weight": 1.35,
+      "tags": [
+        "culinary",
+        "egypt",
+        "ornate"
+      ]
+    },
+    {
+      "value": "marigold",
+      "weight": 1.35,
+      "tags": [
+        "botanical",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "cinnamon",
+      "weight": 1.4,
+      "tags": [
+        "culinary",
+        "cozy",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "copper",
+      "weight": 1.5,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "mediterranean"
+      ]
+    },
+    {
+      "value": "russet",
+      "weight": 1.3,
+      "tags": [
+        "pastoral",
+        "nature",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "coral",
+      "weight": 1.4,
+      "tags": [
+        "mediterranean",
+        "underwater",
+        "pastel"
+      ]
+    },
+    {
+      "value": "salmon",
+      "weight": 1.3,
+      "tags": [
+        "pastel",
+        "culinary",
+        "retro"
+      ]
+    },
+    {
+      "value": "apricot",
+      "weight": 1.3,
+      "tags": [
+        "pastel",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "honey gold",
+      "weight": 1.45,
+      "tags": [
+        "pastoral",
+        "cozy",
+        "culinary"
+      ]
+    },
+    {
+      "value": "sandstone",
+      "weight": 1.4,
+      "tags": [
+        "desert",
+        "egypt",
+        "architecture"
+      ]
+    },
+    {
+      "value": "raw sienna",
+      "weight": 1.25,
+      "tags": [
+        "painterly",
+        "desert",
+        "western"
+      ]
+    },
+    {
+      "value": "carmine",
+      "weight": 1.2,
+      "tags": [
+        "painterly",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "garnet",
+      "weight": 1.3,
+      "tags": [
+        "gothic",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "paprika",
+      "weight": 1.2,
+      "tags": [
+        "culinary",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "ochre yellow",
+      "weight": 1.3,
+      "tags": [
+        "ancient",
+        "desert",
+        "traditional"
+      ]
+    },
+    {
+      "value": "clay red",
+      "weight": 1.3,
+      "tags": [
+        "mediterranean",
+        "ancient",
+        "organic"
+      ]
+    },
+    {
+      "value": "warm taupe",
+      "weight": 1.35,
+      "tags": [
+        "minimalist",
+        "cozy",
+        "modern"
+      ]
+    },
+    {
+      "value": "caramel",
+      "weight": 1.4,
+      "tags": [
+        "culinary",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "burnt orange",
+      "weight": 1.4,
+      "tags": [
+        "retro",
+        "pastoral",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "brick red",
+      "weight": 1.4,
+      "tags": [
+        "architecture",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "madder lake",
+      "weight": 0.85,
+      "tags": [
+        "painterly",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "dragon's blood",
+      "weight": 0.75,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "ancient"
+      ]
+    },
+    {
+      "value": "sinopia",
+      "weight": 0.7,
+      "tags": [
+        "painterly",
+        "ancient",
+        "mediterranean"
+      ]
+    },
+    {
+      "value": "caput mortuum",
+      "weight": 0.65,
+      "tags": [
+        "gothic",
+        "painterly",
+        "dark"
+      ]
+    },
+    {
+      "value": "bole red",
+      "weight": 0.7,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "persimmon",
+      "weight": 1.15,
+      "tags": [
+        "feudal_japan",
+        "culinary",
+        "botanical"
+      ]
+    },
+    {
+      "value": "sepia",
+      "weight": 1.4,
+      "tags": [
+        "analog_photo",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "henna",
+      "weight": 1.1,
+      "tags": [
+        "desert",
+        "egypt",
+        "traditional"
+      ]
+    }
+  ],
+  "COLOR_COOL_AQUATIC": [
+    {
+      "value": "cobalt blue",
+      "weight": 1.55,
+      "tags": [
+        "mediterranean",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "indigo",
+      "weight": 1.55,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "moody"
+      ]
+    },
+    {
+      "value": "turquoise",
+      "weight": 1.5,
+      "tags": [
+        "mediterranean",
+        "underwater",
+        "egypt"
+      ]
+    },
+    {
+      "value": "teal",
+      "weight": 1.5,
+      "tags": [
+        "cinematic",
+        "underwater",
+        "modern"
+      ]
+    },
+    {
+      "value": "cerulean",
+      "weight": 1.45,
+      "tags": [
+        "sky",
+        "mediterranean",
+        "painterly"
+      ]
+    },
+    {
+      "value": "sapphire",
+      "weight": 1.45,
+      "tags": [
+        "ornate",
+        "fantasy",
+        "sky"
+      ]
+    },
+    {
+      "value": "navy blue",
+      "weight": 1.55,
+      "tags": [
+        "norse",
+        "traditional",
+        "fashion"
+      ]
+    },
+    {
+      "value": "ultramarine",
+      "weight": 1.4,
+      "tags": [
+        "painterly",
+        "ornate",
+        "mediterranean"
+      ]
+    },
+    {
+      "value": "cyan",
+      "weight": 1.45,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "underwater"
+      ]
+    },
+    {
+      "value": "aquamarine",
+      "weight": 1.4,
+      "tags": [
+        "underwater",
+        "pastel",
+        "nature"
+      ]
+    },
+    {
+      "value": "slate blue",
+      "weight": 1.45,
+      "tags": [
+        "norse",
+        "moody",
+        "alpine"
+      ]
+    },
+    {
+      "value": "glacier blue",
+      "weight": 1.35,
+      "tags": [
+        "arctic",
+        "alpine",
+        "nature"
+      ]
+    },
+    {
+      "value": "seafoam",
+      "weight": 1.35,
+      "tags": [
+        "underwater",
+        "pastel",
+        "mediterranean"
+      ]
+    },
+    {
+      "value": "prussian blue",
+      "weight": 1.35,
+      "tags": [
+        "feudal_japan",
+        "painterly",
+        "linocut"
+      ]
+    },
+    {
+      "value": "midnight blue",
+      "weight": 1.5,
+      "tags": [
+        "dark",
+        "sky",
+        "space"
+      ]
+    },
+    {
+      "value": "azure",
+      "weight": 1.4,
+      "tags": [
+        "sky",
+        "mediterranean",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "peacock blue",
+      "weight": 1.3,
+      "tags": [
+        "art_nouveau",
+        "ornate",
+        "fashion"
+      ]
+    },
+    {
+      "value": "steel blue",
+      "weight": 1.4,
+      "tags": [
+        "industrial",
+        "dieselpunk",
+        "arctic"
+      ]
+    },
+    {
+      "value": "ice blue",
+      "weight": 1.4,
+      "tags": [
+        "arctic",
+        "alpine",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "storm blue",
+      "weight": 1.35,
+      "tags": [
+        "norse",
+        "moody",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "aegean blue",
+      "weight": 1.3,
+      "tags": [
+        "mediterranean",
+        "architecture",
+        "nature"
+      ]
+    },
+    {
+      "value": "lagoon blue",
+      "weight": 1.3,
+      "tags": [
+        "underwater",
+        "jungle",
+        "nature"
+      ]
+    },
+    {
+      "value": "cornflower blue",
+      "weight": 1.3,
+      "tags": [
+        "pastoral",
+        "botanical",
+        "pastel"
+      ]
+    },
+    {
+      "value": "periwinkle",
+      "weight": 1.3,
+      "tags": [
+        "pastel",
+        "whimsical",
+        "botanical"
+      ]
+    },
+    {
+      "value": "denim blue",
+      "weight": 1.35,
+      "tags": [
+        "retro",
+        "modern",
+        "western"
+      ]
+    },
+    {
+      "value": "kingfisher blue",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "feudal_japan",
+        "organic"
+      ]
+    },
+    {
+      "value": "abyssal blue",
+      "weight": 1.25,
+      "tags": [
+        "underwater",
+        "dark",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "duck egg blue",
+      "weight": 1.25,
+      "tags": [
+        "pastoral",
+        "cozy",
+        "pastel"
+      ]
+    },
+    {
+      "value": "baltic blue",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "arctic",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "petrol blue",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "delft blue",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "pastoral",
+        "ornate"
+      ]
+    },
+    {
+      "value": "woad blue",
+      "weight": 0.85,
+      "tags": [
+        "medieval",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "smalt",
+      "weight": 0.7,
+      "tags": [
+        "painterly",
+        "medieval",
+        "ancient"
+      ]
+    },
+    {
+      "value": "egyptian blue",
+      "weight": 0.9,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "maya blue",
+      "weight": 0.8,
+      "tags": [
+        "ancient",
+        "jungle",
+        "traditional"
+      ]
+    },
+    {
+      "value": "han blue",
+      "weight": 0.7,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "verdigris",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "underwater",
+        "ancient"
+      ]
+    },
+    {
+      "value": "fjord blue",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "arctic",
+        "nature"
+      ]
+    },
+    {
+      "value": "celeste",
+      "weight": 1.1,
+      "tags": [
+        "sky",
+        "pastel",
+        "retro"
+      ]
+    },
+    {
+      "value": "tardis blue",
+      "weight": 0.95,
+      "tags": [
+        "retro",
+        "scifi",
+        "modern"
+      ]
+    }
+  ],
+  "COLOR_BOTANICAL_ORGANIC": [
+    {
+      "value": "emerald green",
+      "weight": 1.55,
+      "tags": [
+        "botanical",
+        "jungle",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "forest green",
+      "weight": 1.55,
+      "tags": [
+        "nature",
+        "botanical",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "sage green",
+      "weight": 1.55,
+      "tags": [
+        "botanical",
+        "cozy",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "olive green",
+      "weight": 1.5,
+      "tags": [
+        "mediterranean",
+        "pastoral",
+        "botanical"
+      ]
+    },
+    {
+      "value": "moss green",
+      "weight": 1.5,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "organic"
+      ]
+    },
+    {
+      "value": "jade",
+      "weight": 1.45,
+      "tags": [
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "mint green",
+      "weight": 1.4,
+      "tags": [
+        "pastel",
+        "retro",
+        "culinary"
+      ]
+    },
+    {
+      "value": "fern green",
+      "weight": 1.35,
+      "tags": [
+        "botanical",
+        "jungle",
+        "nature"
+      ]
+    },
+    {
+      "value": "pine green",
+      "weight": 1.4,
+      "tags": [
+        "alpine",
+        "arctic",
+        "nature"
+      ]
+    },
+    {
+      "value": "celadon",
+      "weight": 1.35,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "chartreuse",
+      "weight": 1.25,
+      "tags": [
+        "botanical",
+        "biopunk",
+        "stylized"
+      ]
+    },
+    {
+      "value": "lime green",
+      "weight": 1.3,
+      "tags": [
+        "jungle",
+        "culinary",
+        "modern"
+      ]
+    },
+    {
+      "value": "hunter green",
+      "weight": 1.4,
+      "tags": [
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "eucalyptus",
+      "weight": 1.35,
+      "tags": [
+        "botanical",
+        "pastel",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "pistachio",
+      "weight": 1.3,
+      "tags": [
+        "pastel",
+        "culinary",
+        "mediterranean"
+      ]
+    },
+    {
+      "value": "kelp green",
+      "weight": 1.25,
+      "tags": [
+        "underwater",
+        "organic",
+        "nature"
+      ]
+    },
+    {
+      "value": "ivy green",
+      "weight": 1.35,
+      "tags": [
+        "botanical",
+        "gothic",
+        "solarpunk"
+      ]
+    },
+    {
+      "value": "clover green",
+      "weight": 1.3,
+      "tags": [
+        "pastoral",
+        "nature",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "avocado green",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "culinary",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "cypress green",
+      "weight": 1.25,
+      "tags": [
+        "mediterranean",
+        "botanical",
+        "painterly"
+      ]
+    },
+    {
+      "value": "lichen green",
+      "weight": 1.2,
+      "tags": [
+        "alpine",
+        "norse",
+        "organic"
+      ]
+    },
+    {
+      "value": "bamboo green",
+      "weight": 1.3,
+      "tags": [
+        "feudal_japan",
+        "botanical",
+        "solarpunk"
+      ]
+    },
+    {
+      "value": "apple green",
+      "weight": 1.3,
+      "tags": [
+        "pastoral",
+        "culinary",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "seaweed green",
+      "weight": 1.2,
+      "tags": [
+        "underwater",
+        "norse",
+        "organic"
+      ]
+    },
+    {
+      "value": "malachite",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "egypt",
+        "ancient"
+      ]
+    },
+    {
+      "value": "laurel green",
+      "weight": 1.2,
+      "tags": [
+        "mediterranean",
+        "ancient",
+        "botanical"
+      ]
+    },
+    {
+      "value": "artichoke green",
+      "weight": 1.15,
+      "tags": [
+        "culinary",
+        "botanical",
+        "mediterranean"
+      ]
+    },
+    {
+      "value": "willow green",
+      "weight": 1.25,
+      "tags": [
+        "pastoral",
+        "botanical",
+        "painterly"
+      ]
+    },
+    {
+      "value": "meadow green",
+      "weight": 1.4,
+      "tags": [
+        "pastoral",
+        "nature",
+        "botanical"
+      ]
+    },
+    {
+      "value": "jungle canopy green",
+      "weight": 1.3,
+      "tags": [
+        "jungle",
+        "nature",
+        "organic"
+      ]
+    },
+    {
+      "value": "absinthe green",
+      "weight": 1.15,
+      "tags": [
+        "art_nouveau",
+        "gothic",
+        "retro"
+      ]
+    },
+    {
+      "value": "viridian",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "botanical",
+        "underwater"
+      ]
+    },
+    {
+      "value": "sap green",
+      "weight": 1.1,
+      "tags": [
+        "painterly",
+        "botanical",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "terre verte",
+      "weight": 0.75,
+      "tags": [
+        "painterly",
+        "mediterranean",
+        "ancient"
+      ]
+    },
+    {
+      "value": "paris green",
+      "weight": 0.75,
+      "tags": [
+        "gothic",
+        "steampunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "scheele's green",
+      "weight": 0.65,
+      "tags": [
+        "gothic",
+        "horror",
+        "retro"
+      ]
+    },
+    {
+      "value": "lincoln green",
+      "weight": 0.85,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "hooker's green",
+      "weight": 0.8,
+      "tags": [
+        "painterly",
+        "botanical",
+        "nature"
+      ]
+    },
+    {
+      "value": "brunswick green",
+      "weight": 0.85,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "retro"
+      ]
+    },
+    {
+      "value": "spruce green",
+      "weight": 1.3,
+      "tags": [
+        "alpine",
+        "arctic",
+        "norse"
+      ]
+    }
+  ],
+  "COLOR_PASTEL_DREAM": [
+    {
+      "value": "blush pink",
+      "weight": 1.55,
+      "tags": [
+        "pastel",
+        "cozy",
+        "fashion"
+      ]
+    },
+    {
+      "value": "lavender",
+      "weight": 1.55,
+      "tags": [
+        "pastel",
+        "botanical",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "lilac",
+      "weight": 1.5,
+      "tags": [
+        "pastel",
+        "whimsical",
+        "botanical"
+      ]
+    },
+    {
+      "value": "peach",
+      "weight": 1.5,
+      "tags": [
+        "pastel",
+        "cozy",
+        "culinary"
+      ]
+    },
+    {
+      "value": "buttercream",
+      "weight": 1.45,
+      "tags": [
+        "pastel",
+        "culinary",
+        "cozy"
+      ]
+    },
+    {
+      "value": "baby blue",
+      "weight": 1.45,
+      "tags": [
+        "pastel",
+        "sky",
+        "retro"
+      ]
+    },
+    {
+      "value": "rose quartz",
+      "weight": 1.4,
+      "tags": [
+        "pastel",
+        "ornate",
+        "fashion"
+      ]
+    },
+    {
+      "value": "powder blue",
+      "weight": 1.4,
+      "tags": [
+        "pastel",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "sakura pink",
+      "weight": 1.45,
+      "tags": [
+        "feudal_japan",
+        "pastel",
+        "anime"
+      ]
+    },
+    {
+      "value": "soft mauve",
+      "weight": 1.4,
+      "tags": [
+        "pastel",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "champagne",
+      "weight": 1.45,
+      "tags": [
+        "art_deco",
+        "fashion",
+        "ornate"
+      ]
+    },
+    {
+      "value": "ivory",
+      "weight": 1.55,
+      "tags": [
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "cream",
+      "weight": 1.55,
+      "tags": [
+        "cozy",
+        "pastoral",
+        "culinary"
+      ]
+    },
+    {
+      "value": "wisteria",
+      "weight": 1.35,
+      "tags": [
+        "feudal_japan",
+        "botanical",
+        "pastel"
+      ]
+    },
+    {
+      "value": "cotton candy pink",
+      "weight": 1.3,
+      "tags": [
+        "pastel",
+        "vaporwave",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "pastel lemon",
+      "weight": 1.3,
+      "tags": [
+        "pastel",
+        "culinary",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "opal white",
+      "weight": 1.35,
+      "tags": [
+        "fantasy",
+        "pastel",
+        "ornate"
+      ]
+    },
+    {
+      "value": "pearl",
+      "weight": 1.45,
+      "tags": [
+        "ornate",
+        "fashion",
+        "underwater"
+      ]
+    },
+    {
+      "value": "dusty rose",
+      "weight": 1.45,
+      "tags": [
+        "pastel",
+        "analog_photo",
+        "cozy"
+      ]
+    },
+    {
+      "value": "misty grey",
+      "weight": 1.4,
+      "tags": [
+        "minimalist",
+        "moody",
+        "pastel"
+      ]
+    },
+    {
+      "value": "vanilla",
+      "weight": 1.4,
+      "tags": [
+        "culinary",
+        "cozy",
+        "pastel"
+      ]
+    },
+    {
+      "value": "hydrangea blue",
+      "weight": 1.25,
+      "tags": [
+        "botanical",
+        "pastel",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "flamingo pink",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "vaporwave",
+        "pastel"
+      ]
+    },
+    {
+      "value": "pale celadon",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "pastel",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "honeysuckle",
+      "weight": 1.2,
+      "tags": [
+        "botanical",
+        "pastel",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "alabaster",
+      "weight": 1.35,
+      "tags": [
+        "ancient",
+        "minimalist",
+        "architecture"
+      ]
+    },
+    {
+      "value": "chalk white",
+      "weight": 1.35,
+      "tags": [
+        "mediterranean",
+        "minimalist",
+        "pastel"
+      ]
+    },
+    {
+      "value": "whisper pink",
+      "weight": 1.2,
+      "tags": [
+        "pastel",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "orchid tint",
+      "weight": 1.2,
+      "tags": [
+        "pastel",
+        "botanical",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "frosted mint",
+      "weight": 1.25,
+      "tags": [
+        "pastel",
+        "arctic",
+        "culinary"
+      ]
+    },
+    {
+      "value": "cloud white",
+      "weight": 1.45,
+      "tags": [
+        "sky",
+        "minimalist",
+        "pastel"
+      ]
+    },
+    {
+      "value": "marshmallow",
+      "weight": 1.2,
+      "tags": [
+        "pastel",
+        "culinary",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "sherbet orange",
+      "weight": 1.2,
+      "tags": [
+        "pastel",
+        "retro",
+        "culinary"
+      ]
+    },
+    {
+      "value": "pale iris",
+      "weight": 1.15,
+      "tags": [
+        "art_nouveau",
+        "botanical",
+        "pastel"
+      ]
+    },
+    {
+      "value": "moonstone",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "witchcraft",
+        "pastel"
+      ]
+    },
+    {
+      "value": "gossamer",
+      "weight": 1.05,
+      "tags": [
+        "pastel",
+        "whimsical",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "biscuit beige",
+      "weight": 1.25,
+      "tags": [
+        "cozy",
+        "culinary",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "oatmeal",
+      "weight": 1.35,
+      "tags": [
+        "cozy",
+        "pastoral",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "dove grey",
+      "weight": 1.35,
+      "tags": [
+        "minimalist",
+        "pastel",
+        "architecture"
+      ]
+    },
+    {
+      "value": "porcelain white",
+      "weight": 1.4,
+      "tags": [
+        "feudal_japan",
+        "ornate",
+        "pastel"
+      ]
+    }
+  ],
+  "COLOR_NEON_SYNTH": [
+    {
+      "value": "electric cyan",
+      "weight": 1.55,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "hot magenta",
+      "weight": 1.55,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "neon pink",
+      "weight": 1.55,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "laser violet",
+      "weight": 1.45,
+      "tags": [
+        "synthwave",
+        "neon",
+        "scifi"
+      ]
+    },
+    {
+      "value": "acid green",
+      "weight": 1.4,
+      "tags": [
+        "cyberpunk",
+        "biopunk",
+        "neon"
+      ]
+    },
+    {
+      "value": "electric blue",
+      "weight": 1.5,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "modern"
+      ]
+    },
+    {
+      "value": "ultraviolet",
+      "weight": 1.45,
+      "tags": [
+        "neon",
+        "synthwave",
+        "surreal"
+      ]
+    },
+    {
+      "value": "hyper orange",
+      "weight": 1.35,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "modern"
+      ]
+    },
+    {
+      "value": "neon yellow",
+      "weight": 1.35,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "modern"
+      ]
+    },
+    {
+      "value": "plasma purple",
+      "weight": 1.35,
+      "tags": [
+        "scifi",
+        "space",
+        "neon"
+      ]
+    },
+    {
+      "value": "radioactive lime",
+      "weight": 1.25,
+      "tags": [
+        "biopunk",
+        "cyberpunk",
+        "neon"
+      ]
+    },
+    {
+      "value": "cyber crimson",
+      "weight": 1.35,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "dark"
+      ]
+    },
+    {
+      "value": "synthwave sunset",
+      "weight": 1.3,
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon"
+      ]
+    },
+    {
+      "value": "holographic teal",
+      "weight": 1.35,
+      "tags": [
+        "vaporwave",
+        "cyberpunk",
+        "3d"
+      ]
+    },
+    {
+      "value": "fluorescent chartreuse",
+      "weight": 1.1,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "neon coral",
+      "weight": 1.25,
+      "tags": [
+        "vaporwave",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "value": "arc-welder white",
+      "weight": 1.2,
+      "tags": [
+        "industrial",
+        "cyberpunk",
+        "scifi"
+      ]
+    },
+    {
+      "value": "cherenkov blue",
+      "weight": 1.1,
+      "tags": [
+        "scifi",
+        "underwater",
+        "neon"
+      ]
+    },
+    {
+      "value": "bioluminescent cyan",
+      "weight": 1.3,
+      "tags": [
+        "biopunk",
+        "underwater",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "phosphor green",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "cyberpunk",
+        "scifi"
+      ]
+    },
+    {
+      "value": "neon indigo",
+      "weight": 1.35,
+      "tags": [
+        "synthwave",
+        "neon",
+        "dark"
+      ]
+    },
+    {
+      "value": "vaporwave magenta",
+      "weight": 1.3,
+      "tags": [
+        "vaporwave",
+        "neon",
+        "retro"
+      ]
+    },
+    {
+      "value": "ion blue",
+      "weight": 1.25,
+      "tags": [
+        "space",
+        "scifi",
+        "neon"
+      ]
+    },
+    {
+      "value": "strobe amber",
+      "weight": 1.2,
+      "tags": [
+        "cyberpunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "electric lime",
+      "weight": 1.3,
+      "tags": [
+        "neon",
+        "cyberpunk",
+        "modern"
+      ]
+    },
+    {
+      "value": "neon turquoise",
+      "weight": 1.35,
+      "tags": [
+        "vaporwave",
+        "neon",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "laser red",
+      "weight": 1.35,
+      "tags": [
+        "scifi",
+        "cyberpunk",
+        "dark"
+      ]
+    },
+    {
+      "value": "blacklight purple",
+      "weight": 1.25,
+      "tags": [
+        "neon",
+        "surreal",
+        "retro"
+      ]
+    },
+    {
+      "value": "neon tangerine",
+      "weight": 1.2,
+      "tags": [
+        "neon",
+        "synthwave",
+        "modern"
+      ]
+    },
+    {
+      "value": "iridescent prism",
+      "weight": 1.3,
+      "tags": [
+        "3d",
+        "vaporwave",
+        "surreal"
+      ]
+    },
+    {
+      "value": "digital cobalt",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "3d",
+        "modern"
+      ]
+    },
+    {
+      "value": "glitch magenta",
+      "weight": 1.2,
+      "tags": [
+        "cyberpunk",
+        "vaporwave",
+        "stylized"
+      ]
+    },
+    {
+      "value": "tritium green",
+      "weight": 1.05,
+      "tags": [
+        "scifi",
+        "dieselpunk",
+        "dark"
+      ]
+    },
+    {
+      "value": "sodium-vapor orange",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "modern",
+        "liminal"
+      ]
+    },
+    {
+      "value": "mercury-vapor blue",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "liminal",
+        "modern"
+      ]
+    },
+    {
+      "value": "xenon white",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "modern",
+        "industrial"
+      ]
+    },
+    {
+      "value": "arcade gold",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "pixel",
+        "neon"
+      ]
+    },
+    {
+      "value": "led scarlet",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "modern"
+      ]
+    },
+    {
+      "value": "quantum violet",
+      "weight": 1.2,
+      "tags": [
+        "space",
+        "scifi",
+        "3d"
+      ]
+    },
+    {
+      "value": "electroluminescent aqua",
+      "weight": 1.15,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon"
+      ]
+    }
+  ],
+  "COLOR_METALLIC_GEM": [
+    {
+      "value": "burnished gold",
+      "weight": 1.55,
+      "tags": [
+        "ornate",
+        "ancient",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "antique brass",
+      "weight": 1.55,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial"
+      ]
+    },
+    {
+      "value": "sterling silver",
+      "weight": 1.55,
+      "tags": [
+        "gothic",
+        "ornate",
+        "arctic"
+      ]
+    },
+    {
+      "value": "bronze",
+      "weight": 1.5,
+      "tags": [
+        "ancient",
+        "steampunk",
+        "traditional"
+      ]
+    },
+    {
+      "value": "rose gold",
+      "weight": 1.45,
+      "tags": [
+        "art_deco",
+        "fashion",
+        "pastel"
+      ]
+    },
+    {
+      "value": "platinum",
+      "weight": 1.4,
+      "tags": [
+        "art_deco",
+        "scifi",
+        "fashion"
+      ]
+    },
+    {
+      "value": "pewter",
+      "weight": 1.4,
+      "tags": [
+        "medieval",
+        "norse",
+        "moody"
+      ]
+    },
+    {
+      "value": "amethyst",
+      "weight": 1.45,
+      "tags": [
+        "ornate",
+        "witchcraft",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "ruby",
+      "weight": 1.45,
+      "tags": [
+        "ornate",
+        "gothic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "topaz",
+      "weight": 1.35,
+      "tags": [
+        "ornate",
+        "egypt",
+        "cozy"
+      ]
+    },
+    {
+      "value": "garnet red",
+      "weight": 1.35,
+      "tags": [
+        "gothic",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "obsidian",
+      "weight": 1.5,
+      "tags": [
+        "volcanic",
+        "dark",
+        "ancient"
+      ]
+    },
+    {
+      "value": "onyx",
+      "weight": 1.45,
+      "tags": [
+        "art_deco",
+        "dark",
+        "gothic"
+      ]
+    },
+    {
+      "value": "lapis lazuli",
+      "weight": 1.4,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "carnelian",
+      "weight": 1.25,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "amber resin",
+      "weight": 1.35,
+      "tags": [
+        "organic",
+        "steampunk",
+        "cozy"
+      ]
+    },
+    {
+      "value": "turquoise matrix",
+      "weight": 1.3,
+      "tags": [
+        "western",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "opalescent pearl",
+      "weight": 1.3,
+      "tags": [
+        "underwater",
+        "ornate",
+        "pastel"
+      ]
+    },
+    {
+      "value": "gunmetal",
+      "weight": 1.45,
+      "tags": [
+        "industrial",
+        "dieselpunk",
+        "noir"
+      ]
+    },
+    {
+      "value": "liquid chrome",
+      "weight": 1.4,
+      "tags": [
+        "scifi",
+        "cyberpunk",
+        "3d"
+      ]
+    },
+    {
+      "value": "tarnished copper",
+      "weight": 1.4,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "underwater"
+      ]
+    },
+    {
+      "value": "gilded leaf",
+      "weight": 1.35,
+      "tags": [
+        "ornate",
+        "medieval",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "titanium",
+      "weight": 1.35,
+      "tags": [
+        "scifi",
+        "space",
+        "industrial"
+      ]
+    },
+    {
+      "value": "citrine",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "witchcraft",
+        "cozy"
+      ]
+    },
+    {
+      "value": "peridot",
+      "weight": 1.2,
+      "tags": [
+        "ornate",
+        "botanical",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "tourmaline",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "fantasy",
+        "organic"
+      ]
+    },
+    {
+      "value": "moonstone blue",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "sky"
+      ]
+    },
+    {
+      "value": "labradorite",
+      "weight": 1.2,
+      "tags": [
+        "witchcraft",
+        "norse",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "pyrite gold",
+      "weight": 1.2,
+      "tags": [
+        "industrial",
+        "ancient",
+        "organic"
+      ]
+    },
+    {
+      "value": "quicksilver",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "witchcraft",
+        "surreal"
+      ]
+    },
+    {
+      "value": "wrought iron",
+      "weight": 1.45,
+      "tags": [
+        "gothic",
+        "medieval",
+        "industrial"
+      ]
+    },
+    {
+      "value": "brushed steel",
+      "weight": 1.45,
+      "tags": [
+        "industrial",
+        "modern",
+        "scifi"
+      ]
+    },
+    {
+      "value": "hammered tin",
+      "weight": 1.2,
+      "tags": [
+        "pastoral",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "electrum",
+      "weight": 0.9,
+      "tags": [
+        "ancient",
+        "egypt",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "orichalcum",
+      "weight": 0.8,
+      "tags": [
+        "ancient",
+        "fantasy",
+        "underwater"
+      ]
+    },
+    {
+      "value": "mithril silver",
+      "weight": 0.9,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "damascus steel",
+      "weight": 1.15,
+      "tags": [
+        "feudal_japan",
+        "medieval",
+        "industrial"
+      ]
+    },
+    {
+      "value": "mother-of-pearl",
+      "weight": 1.3,
+      "tags": [
+        "feudal_japan",
+        "art_deco",
+        "underwater"
+      ]
+    },
+    {
+      "value": "jasper",
+      "weight": 1.15,
+      "tags": [
+        "desert",
+        "ancient",
+        "organic"
+      ]
+    },
+    {
+      "value": "aventurine",
+      "weight": 1.05,
+      "tags": [
+        "botanical",
+        "ornate",
+        "fantasy"
+      ]
+    }
+  ],
+  "COLOR_GOTHIC_NOIR": [
+    {
+      "value": "charcoal",
+      "weight": 1.55,
+      "tags": [
+        "noir",
+        "moody",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "jet black",
+      "weight": 1.55,
+      "tags": [
+        "gothic",
+        "noir",
+        "dark"
+      ]
+    },
+    {
+      "value": "ash grey",
+      "weight": 1.5,
+      "tags": [
+        "apocalyptic",
+        "volcanic",
+        "moody"
+      ]
+    },
+    {
+      "value": "raven black",
+      "weight": 1.45,
+      "tags": [
+        "gothic",
+        "witchcraft",
+        "dark"
+      ]
+    },
+    {
+      "value": "blood red",
+      "weight": 1.45,
+      "tags": [
+        "gothic",
+        "horror",
+        "dark"
+      ]
+    },
+    {
+      "value": "shadow violet",
+      "weight": 1.4,
+      "tags": [
+        "gothic",
+        "moody",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "smoke grey",
+      "weight": 1.45,
+      "tags": [
+        "noir",
+        "moody",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "soot black",
+      "weight": 1.4,
+      "tags": [
+        "industrial",
+        "volcanic",
+        "dieselpunk"
+      ]
+    },
+    {
+      "value": "bruised plum",
+      "weight": 1.3,
+      "tags": [
+        "gothic",
+        "moody",
+        "dark"
+      ]
+    },
+    {
+      "value": "oxblood",
+      "weight": 1.35,
+      "tags": [
+        "gothic",
+        "fashion",
+        "retro"
+      ]
+    },
+    {
+      "value": "pitch black",
+      "weight": 1.45,
+      "tags": [
+        "dark",
+        "horror",
+        "space"
+      ]
+    },
+    {
+      "value": "fog grey",
+      "weight": 1.4,
+      "tags": [
+        "moody",
+        "liminal",
+        "norse"
+      ]
+    },
+    {
+      "value": "bone white",
+      "weight": 1.45,
+      "tags": [
+        "gothic",
+        "horror",
+        "ancient"
+      ]
+    },
+    {
+      "value": "parchment",
+      "weight": 1.45,
+      "tags": [
+        "medieval",
+        "witchcraft",
+        "cozy"
+      ]
+    },
+    {
+      "value": "dried blood",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark"
+      ]
+    },
+    {
+      "value": "slate grey",
+      "weight": 1.45,
+      "tags": [
+        "norse",
+        "architecture",
+        "moody"
+      ]
+    },
+    {
+      "value": "ink black",
+      "weight": 1.5,
+      "tags": [
+        "feudal_japan",
+        "linocut",
+        "noir"
+      ]
+    },
+    {
+      "value": "storm cloud",
+      "weight": 1.35,
+      "tags": [
+        "moody",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "void black",
+      "weight": 1.35,
+      "tags": [
+        "space",
+        "dark",
+        "surreal"
+      ]
+    },
+    {
+      "value": "iron grey",
+      "weight": 1.4,
+      "tags": [
+        "industrial",
+        "medieval",
+        "dieselpunk"
+      ]
+    },
+    {
+      "value": "cinder grey",
+      "weight": 1.3,
+      "tags": [
+        "volcanic",
+        "apocalyptic",
+        "dark"
+      ]
+    },
+    {
+      "value": "dusky mauve",
+      "weight": 1.25,
+      "tags": [
+        "gothic",
+        "moody",
+        "retro"
+      ]
+    },
+    {
+      "value": "corpse pale",
+      "weight": 1.05,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark"
+      ]
+    },
+    {
+      "value": "midnight plum",
+      "weight": 1.3,
+      "tags": [
+        "gothic",
+        "noir",
+        "dark"
+      ]
+    },
+    {
+      "value": "graphite",
+      "weight": 1.4,
+      "tags": [
+        "minimalist",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "weathered lead",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "medieval",
+        "moody"
+      ]
+    },
+    {
+      "value": "tar black",
+      "weight": 1.25,
+      "tags": [
+        "industrial",
+        "apocalyptic",
+        "dark"
+      ]
+    },
+    {
+      "value": "phantom grey",
+      "weight": 1.2,
+      "tags": [
+        "liminal",
+        "moody",
+        "horror"
+      ]
+    },
+    {
+      "value": "dead leaf brown",
+      "weight": 1.25,
+      "tags": [
+        "pastoral",
+        "moody",
+        "horror"
+      ]
+    },
+    {
+      "value": "swamp green",
+      "weight": 1.2,
+      "tags": [
+        "witchcraft",
+        "horror",
+        "organic"
+      ]
+    },
+    {
+      "value": "bruised indigo",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "moody",
+        "dark"
+      ]
+    },
+    {
+      "value": "smoked glass",
+      "weight": 1.25,
+      "tags": [
+        "noir",
+        "modern",
+        "architecture"
+      ]
+    },
+    {
+      "value": "abyssal black",
+      "weight": 1.3,
+      "tags": [
+        "underwater",
+        "dark",
+        "horror"
+      ]
+    },
+    {
+      "value": "charred oak",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "volcanic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "cobweb grey",
+      "weight": 1.15,
+      "tags": [
+        "gothic",
+        "horror",
+        "liminal"
+      ]
+    },
+    {
+      "value": "lampblack",
+      "weight": 1.0,
+      "tags": [
+        "painterly",
+        "linocut",
+        "dark"
+      ]
+    },
+    {
+      "value": "mummy brown",
+      "weight": 0.7,
+      "tags": [
+        "gothic",
+        "painterly",
+        "ancient"
+      ]
+    },
+    {
+      "value": "payne's grey",
+      "weight": 1.05,
+      "tags": [
+        "painterly",
+        "moody",
+        "norse"
+      ]
+    },
+    {
+      "value": "vanta black",
+      "weight": 0.9,
+      "tags": [
+        "scifi",
+        "minimalist",
+        "dark"
+      ]
+    },
+    {
+      "value": "tallow white",
+      "weight": 1.1,
+      "tags": [
+        "gothic",
+        "medieval",
+        "witchcraft"
+      ]
+    }
+  ],
+  "COLOR_HISTORIC_PIGMENT": [
+    {
+      "value": "tyrian purple",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate"
+      ]
+    },
+    {
+      "value": "verdigris patina",
+      "weight": 1.3,
+      "tags": [
+        "ancient",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "cadmium yellow",
+      "weight": 1.35,
+      "tags": [
+        "painterly",
+        "modern",
+        "retro"
+      ]
+    },
+    {
+      "value": "cobalt violet",
+      "weight": 1.2,
+      "tags": [
+        "painterly",
+        "art_nouveau",
+        "pastel"
+      ]
+    },
+    {
+      "value": "raw umber",
+      "weight": 1.35,
+      "tags": [
+        "painterly",
+        "ancient",
+        "realistic"
+      ]
+    },
+    {
+      "value": "venetian red",
+      "weight": 1.25,
+      "tags": [
+        "mediterranean",
+        "painterly",
+        "ancient"
+      ]
+    },
+    {
+      "value": "naples yellow",
+      "weight": 1.25,
+      "tags": [
+        "mediterranean",
+        "painterly",
+        "pastel"
+      ]
+    },
+    {
+      "value": "quinacridone magenta",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "modern",
+        "botanical"
+      ]
+    },
+    {
+      "value": "phthalo blue",
+      "weight": 1.2,
+      "tags": [
+        "painterly",
+        "underwater",
+        "sky"
+      ]
+    },
+    {
+      "value": "phthalo green",
+      "weight": 1.2,
+      "tags": [
+        "painterly",
+        "botanical",
+        "jungle"
+      ]
+    },
+    {
+      "value": "indian yellow",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "ornate",
+        "culinary"
+      ]
+    },
+    {
+      "value": "gamboge",
+      "weight": 0.85,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ancient"
+      ]
+    },
+    {
+      "value": "orpiment",
+      "weight": 0.75,
+      "tags": [
+        "ancient",
+        "egypt",
+        "painterly"
+      ]
+    },
+    {
+      "value": "realgar orange",
+      "weight": 0.7,
+      "tags": [
+        "ancient",
+        "painterly",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "cinnabar",
+      "weight": 1.15,
+      "tags": [
+        "feudal_japan",
+        "ancient",
+        "traditional"
+      ]
+    },
+    {
+      "value": "azurite",
+      "weight": 0.95,
+      "tags": [
+        "medieval",
+        "ancient",
+        "painterly"
+      ]
+    },
+    {
+      "value": "cochineal crimson",
+      "weight": 0.95,
+      "tags": [
+        "traditional",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "kermes red",
+      "weight": 0.75,
+      "tags": [
+        "medieval",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "weld yellow",
+      "weight": 0.75,
+      "tags": [
+        "medieval",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "logwood purple",
+      "weight": 0.75,
+      "tags": [
+        "traditional",
+        "gothic",
+        "retro"
+      ]
+    },
+    {
+      "value": "sumi ink",
+      "weight": 1.35,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "linocut"
+      ]
+    },
+    {
+      "value": "beni red",
+      "weight": 0.95,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fashion"
+      ]
+    },
+    {
+      "value": "aizome indigo",
+      "weight": 1.1,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fashion"
+      ]
+    },
+    {
+      "value": "ukon turmeric",
+      "weight": 0.9,
+      "tags": [
+        "feudal_japan",
+        "culinary",
+        "traditional"
+      ]
+    },
+    {
+      "value": "kohl black",
+      "weight": 1.05,
+      "tags": [
+        "egypt",
+        "ancient",
+        "fashion"
+      ]
+    },
+    {
+      "value": "ochre earth",
+      "weight": 1.3,
+      "tags": [
+        "ancient",
+        "desert",
+        "traditional"
+      ]
+    },
+    {
+      "value": "chalk pastel",
+      "weight": 1.25,
+      "tags": [
+        "pastel",
+        "painterly",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "charcoal vine",
+      "weight": 1.2,
+      "tags": [
+        "painterly",
+        "traditional",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "red lead",
+      "weight": 0.8,
+      "tags": [
+        "medieval",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "lead white",
+      "weight": 0.85,
+      "tags": [
+        "painterly",
+        "ancient",
+        "traditional"
+      ]
+    },
+    {
+      "value": "bone black",
+      "weight": 0.95,
+      "tags": [
+        "painterly",
+        "ancient",
+        "dark"
+      ]
+    },
+    {
+      "value": "ivory black",
+      "weight": 1.1,
+      "tags": [
+        "painterly",
+        "traditional",
+        "dark"
+      ]
+    },
+    {
+      "value": "burnt sienna",
+      "weight": 1.4,
+      "tags": [
+        "painterly",
+        "pastoral",
+        "western"
+      ]
+    },
+    {
+      "value": "yellow ochre",
+      "weight": 1.4,
+      "tags": [
+        "painterly",
+        "ancient",
+        "desert"
+      ]
+    },
+    {
+      "value": "chromium oxide",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "painterly",
+        "retro"
+      ]
+    },
+    {
+      "value": "cerulean pigment",
+      "weight": 1.2,
+      "tags": [
+        "painterly",
+        "sky",
+        "mediterranean"
+      ]
+    },
+    {
+      "value": "rose madder",
+      "weight": 1.05,
+      "tags": [
+        "painterly",
+        "pastel",
+        "botanical"
+      ]
+    },
+    {
+      "value": "mauveine",
+      "weight": 0.8,
+      "tags": [
+        "retro",
+        "fashion",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "cobalt turquoise",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "mediterranean",
+        "underwater"
+      ]
+    },
+    {
+      "value": "quinacridone gold",
+      "weight": 1.05,
+      "tags": [
+        "painterly",
+        "cozy",
+        "pastoral"
+      ]
+    }
   ]
 }

@@ -680,6 +680,7 @@ mod tests {
                 &excludes,
                 false,
                 false,
+                4,
                 12345,
                 &mut rng1,
             )
@@ -692,6 +693,7 @@ mod tests {
                 &excludes,
                 false,
                 false,
+                4,
                 12345,
                 &mut rng2,
             )

@@ -215,7 +215,7 @@ impl<'a> TuiApp<'a> {
             self.group_only,
         );
         let len = self.lengths[self.length_idx];
-        match self.engine.build_template(len, &applied.0, &mut self.rng) {
+        match self.engine.build_template(len, &applied.0, 4, &mut self.rng) {
             Ok(tpl) => {
                 self.template = tpl;
                 self.reroll_unlocked_with(weighted);

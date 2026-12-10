@@ -491,6 +491,7 @@ class PromptBuilder:
       extra_exclude_tags: Optional[Set[str]] = None,
       exclude_artists: bool = False,
       group_only: bool = False,
+      max_recursion_depth: int = 4,
   ) -> Dict[str, Any]:
     """Generates a prompt from scratch or rerolls vocabulary on an existing template."""
     weighted_themes = self.resolve_themes(theme)
@@ -503,6 +504,7 @@ class PromptBuilder:
             extra_exclude_tags=extra_exclude_tags,
             exclude_artists=exclude_artists,
             group_only=group_only,
+            max_recursion_depth=max_recursion_depth,
         )
     )
     prefer_long = length.lower() == "max"
@@ -806,6 +808,7 @@ def main():
           extra_exclude_tags=extra_excludes,
           exclude_artists=args.exclude_artists,
           group_only=args.group_only,
+          max_recursion_depth=args.max_depth,
       )
       wc = candidate["word_count"]
       if args.min_words is not None and wc < args.min_words:

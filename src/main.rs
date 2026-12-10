@@ -60,6 +60,8 @@ enum Commands {
         exclude_artists: bool,
         #[arg(long, default_value_t = 0.55)]
         tag_balance: f64,
+        #[arg(long, default_value_t = 4)]
+        max_depth: usize,
         #[arg(long)]
         min_words: Option<usize>,
         #[arg(long)]
@@ -177,6 +179,7 @@ fn main() -> Result<()> {
         exclude: None,
         exclude_artists: false,
         tag_balance: 0.55,
+        max_depth: 4,
         min_words: None,
         max_words: None,
         count: 1,
@@ -261,6 +264,7 @@ fn main() -> Result<()> {
             exclude,
             exclude_artists,
             tag_balance,
+            max_depth,
             min_words,
             max_words,
             count,
@@ -328,6 +332,7 @@ fn main() -> Result<()> {
                             &extra_excludes,
                             exclude_artists,
                             group_only,
+                            max_depth,
                             actual_seed,
                             &mut local_rng,
                         )?;
