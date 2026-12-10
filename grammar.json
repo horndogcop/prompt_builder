@@ -9435,6 +9435,18 @@
     {
       "pattern": "<ARTIST_VISION_LEAD> <FRAMED_VIGNETTE> <BOTANICAL_SANCTUARY>. Rendered in <DUAL_COLOR_HARMONY>. <ATMOSPHERIC_CLOSE>",
       "weight": 0.04
+    },
+    {
+      "pattern": "<ARC_ESTABLISHING> <ARC_FOCAL_ACTION> <ARC_ENSEMBLE_DEPTH> <ARC_MATERIAL_LIGHT> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.45
+    },
+    {
+      "pattern": "<ARC_ESTABLISHING> <ARC_FOCAL_ACTION> <ARC_MATERIAL_LIGHT> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.35
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <ARC_FOCAL_ACTION> <ARC_ENSEMBLE_DEPTH> <ARC_MATERIAL_LIGHT> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.35
     }
   ],
   "PROMPT_MAX": [
@@ -12277,6 +12289,18 @@
     {
       "pattern": "<RENDER_AND_CRAFT_LEAD> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. Every plane glows with <THEMATIC_COLOR_WASH>. <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
       "weight": 0.04
+    },
+    {
+      "pattern": "<ARC_ESTABLISHING> <ARC_FOCAL_ACTION> <ARC_ENSEMBLE_DEPTH> <ARC_MATERIAL_LIGHT> <MULTI_GROUP_PANORAMA> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.55
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <ARC_ESTABLISHING> <ARC_FOCAL_ACTION> <ARC_ENSEMBLE_DEPTH> <ARC_MATERIAL_LIGHT> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <ARC_FOCAL_ACTION> <ARC_ENSEMBLE_DEPTH> <ARC_MATERIAL_LIGHT> <TACTILE_SURFACE_STORY> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
     }
   ],
   "SUBJECT_GROUP": [
@@ -15439,6 +15463,92 @@
     {
       "pattern": "accented with <COLOR_ACCENT> highlights and {COLOR_METALLIC_GEM} glints",
       "weight": 0.5
+    }
+  ],
+  "ARC_ESTABLISHING": [
+    {
+      "pattern": "<MEDIUM_INTRO> {SETTING.article} during {TIME_OF_DAY}, {FOREGROUND_FRAME}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <ARTIST_VISION_LEAD> a sweeping vista of {SETTING.article} unfolds.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Set within {SETTING.article} at {TIME_OF_DAY}, the scene opens under {SIGNAGE_OR_BANNER} and {LANTERN_OR_LAMP}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> a richly layered tableau takes shape across {FLOOR_OR_GROUND} inside {SETTING.article}.",
+      "weight": 0.25
+    }
+  ],
+  "ARC_FOCAL_ACTION": [
+    {
+      "pattern": "At the center of the composition, <SUBJECT_GROUP> stands {DYNAMIC_POSE}, clad in {TEXTILE_DETAIL} and {FOOTWEAR_OR_ATTIRE_DETAIL}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "In the midground, <SUBJECT_GROUP> {GAZE_OR_EXPRESSION} while {ACTION}, wearing {JEWELRY_OR_TALISMAN} and {HEADWEAR_OR_ACCESSORY.article}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Near the focal point, <SUBJECT_GROUP> pauses beside {BRIDGE_OR_PASSAGE}, examining {BOOK_OR_DOCUMENT} alongside {TIMEPIECE_OR_GAUGE}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Foregrounded against {WINDOW_OR_OPENING}, <SUBJECT_GROUP> is {ACTION} while holding {INSTRUMENT_OR_ARTIFACT.article} and {CERAMIC_OR_VESSEL}.",
+      "weight": 0.25
+    }
+  ],
+  "ARC_ENSEMBLE_DEPTH": [
+    {
+      "pattern": "Nearby, {CROWD_OR_GROUP.article} is {CROWD_ACTIVITY} around {GARDEN_FEATURE}, adding lively movement to the space.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Just beyond them, {SECONDARY_SUBJECT.article} gestures near {MUSIC_INSTRUMENT.article} while {CROWD_OR_GROUP.article} gathers {CROWD_ACTIVITY}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Along the adjacent walkway, {VEHICLE_OR_VESSEL.article} rests beside {ARCHITECTURE_ELEMENT} as {CROWD_OR_GROUP.article} continues {CROWD_ACTIVITY}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "In the deeper background, {ARCHITECTURAL_ROOF_OR_SKYLINE} rises beneath {CELESTIAL_SKY} as {WEATHER_NUANCE} drifts across the horizon.",
+      "weight": 0.25
+    }
+  ],
+  "ARC_MATERIAL_LIGHT": [
+    {
+      "pattern": "Every surface reveals tactile contrast, pairing {SURFACE_PATINA} with {BOTANICAL_DETAIL} and {FLORA}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{LIGHT_SOURCE.cap} pours across the scene, igniting {LIGHT_ACCENT} and {LIGHT_BEHAVIOR}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Warm pools of {LIGHTING} catch the edges of {SURFACE_PATINA}, weaving <DUAL_COLOR_HARMONY> through {TEXTILE_DETAIL}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Framed by {BOTANICAL_DETAIL}, {LIGHT_SOURCE} glances off {CERAMIC_OR_VESSEL} and {MASK_OR_DISGUISE}, casting {LIGHT_ACCENT}.",
+      "weight": 0.25
+    }
+  ],
+  "ARC_ATMOSPHERE_OPTICS": [
+    {
+      "pattern": "The atmosphere blends {SCENT_OR_ATMOSPHERE} with {SOUND_OR_AMBIENCE}, captured via {CAMERA_LENS} in {COLOR_PALETTE}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "Thick with {SCENT_OR_ATMOSPHERE} and echoing with {SOUND_OR_AMBIENCE}, the frame is <THEMATIC_COLOR_WASH> with {COMPOSITION_STYLE}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "Photographed on {FILM_STOCK_OR_PROCESS} with {CAMERA_LENS}, the scene balances <DUAL_COLOR_HARMONY> against {WEATHER_NUANCE}.",
+      "weight": 0.33
     }
   ]
 }
