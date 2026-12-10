@@ -16024,43 +16024,63 @@
   "CAST_AND_ARCHETYPE": [
     {
       "pattern": "{CHILDRENS_STORY_CHARACTER}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{CLASSIC_LITERATURE_FIGURE}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{COMIC_AND_PULP_HERO}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{HISTORICAL_POLITICAL_ARCHETYPE}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{MYTHOLOGY_AND_DEITY_FIGURE}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{SCIENTIST_AND_INVENTOR}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{EXPLORER_AND_ADVENTURER}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{FOLKLORE_AND_LEGEND_HERO}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{ARTIST_AND_COMPOSER_PERSONA}",
-      "weight": 0.1
+      "weight": 0.0667
     },
     {
       "pattern": "{VIDEO_GAME_AND_FANTASY_HERO}",
-      "weight": 0.1
+      "weight": 0.0667
+    },
+    {
+      "pattern": "{MONSTERS_AND_CRYPTIDS}",
+      "weight": 0.0667
+    },
+    {
+      "pattern": "{PIRATES_AND_OUTLAWS}",
+      "weight": 0.0667
+    },
+    {
+      "pattern": "{DETECTIVES_AND_SPIES}",
+      "weight": 0.0667
+    },
+    {
+      "pattern": "{ARCHITECTS_AND_ENGINEERS}",
+      "weight": 0.0667
+    },
+    {
+      "pattern": "{ASTRONAUTS_AND_COSMONAUTS}",
+      "weight": 0.0667
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [

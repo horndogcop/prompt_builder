@@ -246821,5 +246821,5015 @@
         "cinematic"
       ]
     }
+  ],
+  "MONSTERS_AND_CRYPTIDS": [
+    {
+      "value": "Godzilla, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Mothra, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "King Ghidorah, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Rodan, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Mechagodzilla, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Gamera, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "King Kong, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Destoroyah, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Biollante, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Gigan, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "SpaceGodzilla, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Anguirus, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Jet Jaguar, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Hedorah, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Baragon, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Megalon, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "King Caesar, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Titanosaurus, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Battra, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Zilla, a colossal tokusatsu kaiju titan",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "apocalyptic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Count Orlok, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Wolf Man, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Mummy Imhotep, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Gill-man of the Black Lagoon, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Bride of Frankenstein, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Invisible Man, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Phantom of the Opera, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Dr. Moreau's Beast Folk, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Countess Carmilla, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Lord Ruthven, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Varney the Vampire, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Spring-Heeled Jack, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Headless Horseman, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Jack O'Lantern, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Pied Piper, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Cthulhu, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Nyarlathotep, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Azathoth, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Yog-Sothoth, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Shub-Niggurath, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Hastur the King in Yellow, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Dagon, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Deep One Priest, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Shoggoth, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Mi-Go, a classic gothic horror or cosmic Lovecraftian entity",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Medusa, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Minotaur, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Cerberus, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Chimera, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Hydra, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Sphinx of Thebes, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Typhon, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Echidna, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Polyphemus the Cyclops, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Scylla, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Charybdis, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Nemean Lion, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Pegasus, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Centaur Chiron, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Satyr Marsyas, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Grendel, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Grendel's Mother, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Fafnir the Dragon, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Jormungandr the World Serpent, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Fenrir the Great Wolf, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Nidhogg, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Kraken, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Leviathan, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Behemoth, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Basilisk, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Cockatrice, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Manticore, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Griffin, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Phoenix, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Roc, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Kitsune Nine-Tailed Fox, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Tengu, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Oni, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Kappa, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Yamata no Orochi, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Yuki-onna, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Tanuki, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Gashadokuro, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Nurarihyon, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Kuchisake-onna, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Mothman, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Jersey Devil, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Sasquatch, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Yeti, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Loch Ness Monster, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Chupacabra, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Wendigo, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Thunderbird, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Ogopogo, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "Champ of Lake Champlain, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Bunyip, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Yowie, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Mongolian Death Worm, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Flatwoods Monster, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "value": "The Dover Demon, a legendary mythical creature or world cryptid",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "horror",
+        "ancient",
+        "nature"
+      ]
+    }
+  ],
+  "PIRATES_AND_OUTLAWS": [
+    {
+      "value": "Edward Teach (Blackbeard), a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Anne Bonny, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Mary Read, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Calico Jack Rackham, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Bartholomew Roberts (Black Bart), a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Captain William Kidd, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Henry Morgan, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ching Shih, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Grace O'Malley, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Stede Bonnet, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Charles Vane, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Benjamin Hornigold, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Edward England, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sam Bellamy (Black Sam), a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Olivier Levasseur (La Buse), a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Francois l'Olonnais, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Henry Every, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Thomas Tew, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Woodes Rogers, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "William Dampier, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Jean Lafitte, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Pierre Lafitte, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Gasparilla, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Black Caesar, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Rachel Wall, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sadie the Goat, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sayyida al Hurra, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Jeanne de Clisson, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Hayreddin Barbarossa, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Oruc Reis, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Dragut, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Murat Reis, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Koxinga, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Limahong, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Cheung Po Tsai, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Pier Gerlofs Donia, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Klaus Stortebeker, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Eustace the Monk, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sir Francis Drake, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sir John Hawkins, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sir Walter Raleigh, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Martin Frobisher, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Piet Pieterszoon Hein, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Surcouf, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Roberto Cofresi, a legendary Golden Age pirate, corsair, or privateer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "retro",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Jesse James, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Frank James, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Billy the Kid, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Butch Cassidy, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "The Sundance Kid, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Belle Starr, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Pearl Hart, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Black Bart the Poet, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sam Bass, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "John Wesley Hardin, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Joaquin Murrieta, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Tiburcio Vasquez, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Elfego Baca, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Bass Reeves, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Wyatt Earp, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Doc Holliday, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Bat Masterson, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Wild Bill Hickok, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Calamity Jane, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Annie Oakley, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ned Kelly, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ben Hall, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Captain Moonlite, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Mad Dan Morgan, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Dick Turpin, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Claude Duval, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Jack Sheppard, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Jonathan Wild, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Rob Roy MacGregor, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "William Wallace, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Hereward the Wake, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Robin Hood, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Maid Marian, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Little John, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Fra Diavolo, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Salvatore Giuliano, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "StenKa Razin, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Yemelyan Pugachev, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Juraj Janosik, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Cartouche, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Louis Mandrin, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Schinderhannes, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Pancho Villa, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Emiliano Zapata, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Lampiao, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Maria Bonita, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ishikawa Goemon, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Nezumi Kozo, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Song Jiang, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Wu Song, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Lin Chong, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Lu Zhishen, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Li Kui, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Shi Jin, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Hua Rong, a famous folk outlaw, highwayman, or frontier legend",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "desert",
+        "retro",
+        "traditional"
+      ]
+    }
+  ],
+  "DETECTIVES_AND_SPIES": [
+    {
+      "value": "Sherlock Holmes, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Dr. John Watson, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Hercule Poirot, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Miss Jane Marple, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "C. Auguste Dupin, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Father Brown, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Lord Peter Wimsey, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Harriet Vane, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Philip Marlowe, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Sam Spade, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Nick Charles, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Nora Charles, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Nero Wolfe, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Archie Goodwin, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Ellery Queen, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Perry Mason, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Della Street, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Charlie Chan, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Mr. Moto, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Inspector Maigret, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Inspector Clouseau, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Lieutenant Columbo, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Jessica Fletcher, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Miss Phryne Fisher, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Maisie Dobbs, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Kinsey Millhone, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "V.I. Warshawski, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Easy Rawlins, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Spenser, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Hawk, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Travis McGee, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Lew Archer, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Mike Hammer, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Continental Op, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Mma Precious Ramotswe, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Kurt Wallander, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Lisbeth Salander, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Mikael Blomkvist, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Harry Hole, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Inspector Morse, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Endeavour Morse, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Reginald Wexford, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Adam Dalgliesh, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Cordelia Gray, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Brother Cadfael, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Judge Dee, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Detective Kogoro Akechi, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Kosuke Kindaichi, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Conan Edogawa, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "L Lawliet, a classic literary or screen detective",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Nancy Drew, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Bess Marvin, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "George Fayne, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Frank Hardy, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Joe Hardy, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Encyclopedia Brown, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Harriet the Spy, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Cam Jansen, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Nate the Great, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Basil of Baker Street, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Inspector Gadget, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Penny, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Carmen Sandiego, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Arsene Lupin, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "A.J. Raffles, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Simon Templar (The Saint), a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Bulldog Drummond, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Richard Hannay, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "George Smiley, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Alec Leamas, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Harry Palmer, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Modesty Blaise, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Willie Garvin, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Emma Peel, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "John Steed, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Napoleon Solo, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Illya Kuryakin, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Maxwell Smart, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Agent 99, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Austin Powers, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Mata Hari, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Chevalier d'Eon, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Giacomo Casanova, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Nathan Hale, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Agent 355, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Belle Boyd, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Rose O'Neal Greenhow, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Harriet Tubman (Union Scout), a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sidney Reilly, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Noor Inayat Khan, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Virginia Hall, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Nancy Wake, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Josephine Baker, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ian Fleming, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Allan Pinkerton, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kate Warne, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Eugene Francois Vidocq, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Alphonse Bertillon, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Edmond Locard, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sir Bernard Spilsbury, a master spy, gentleman thief, or historic intelligence agent",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "art_deco",
+        "cinematic"
+      ]
+    }
+  ],
+  "ARCHITECTS_AND_ENGINEERS": [
+    {
+      "value": "Imhotep, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Senenmut, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Callicrates, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Ictinus, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Phidias, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Vitruvius, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Apollodorus of Damascus, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Anthemius of Tralles, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Isidore of Miletus, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Abbot Suger, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Villard de Honnecourt, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Filippo Brunelleschi, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Leon Battista Alberti, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Donato Bramante, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Andrea Palladio, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Gian Lorenzo Bernini, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Francesco Borromini, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Inigo Jones, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Sir Christopher Wren, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Nicholas Hawksmoor, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Sir John Vanbrugh, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Robert Adam, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "John Nash, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Sir John Soane, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Augustus Pugin, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Eugene Viollet-le-Duc, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Charles Garnier, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Baron Haussmann, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Mimar Sinan, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Ustad Ahmad Lahori, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Yu Hao, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Li Jie, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Lei Family Imperial Architects, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Kenzō Tange, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Tadao Ando, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Kengo Kuma, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Shigeru Ban, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Toyo Ito, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Arata Isozaki, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Kisho Kurokawa, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Antoni Gaudi, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Lluis Domenech i Montaner, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Victor Horta, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Hector Guimard, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Charles Rennie Mackintosh, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Otto Wagner, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Josef Hoffmann, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Adolf Loos, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Louis Sullivan, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Dankmar Adler, a master architect or monument builder",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "ornate",
+        "ancient",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Frank Lloyd Wright, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Walter Gropius, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Ludwig Mies van der Rohe, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Le Corbusier, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Alvar Aalto, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Eero Saarinen, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Eliel Saarinen, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Louis Kahn, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "I.M. Pei, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Zaha Hadid, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Frank Gehry, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Renzo Piano, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Richard Rogers, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Norman Foster, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Santiago Calatrava, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Oscar Niemeyer, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Lucio Costa, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Lina Bo Bardi, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Luis Barragan, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Moshe Safdie, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Balkrishna Doshi, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Charles Correa, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Buckminster Fuller, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Frei Otto, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Pier Luigi Nervi, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Gustave Eiffel, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Isambard Kingdom Brunel, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Thomas Telford, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "John Smeaton, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "James Brindley, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "George Stephenson, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Robert Stephenson, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "John Augustus Roebling, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Washington Roebling, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Emily Warren Roebling, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Joseph Strauss, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Othmar Ammann, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Fazlur Rahman Khan, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "William Le Baron Jenney, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Daniel Burnham, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Frederick Law Olmsted, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Calvert Vaux, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Capability Brown, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Andre Le Notre, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "John Harrison, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Abraham-Louis Breguet, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Thomas Tompion, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "George Daniels, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Antikythera Master Mechanism Maker, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    },
+    {
+      "value": "Su Song, a visionary structural engineer, landscape designer, or horologist",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "industrial",
+        "modern"
+      ]
+    }
+  ],
+  "ASTRONAUTS_AND_COSMONAUTS": [
+    {
+      "value": "Yuri Gagarin, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Valentina Tereshkova, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alexei Leonov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Gherman Titov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Andriyan Nikolayev, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Pavel Popovich, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Valery Bykovsky, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Vladimir Komarov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Konstantin Feoktistov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Boris Yegorov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Pavel Belyayev, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Georgy Beregovoy, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Vladimir Shatalov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alexei Yeliseyev, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Viktor Gorbatko, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Vitaly Sevastyanov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Georgy Dobrovolsky, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Vladislav Volkov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Viktor Patsayev, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Pyotr Klimuk, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Valery Kubasov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Georgy Grechko, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Yuri Romanenko, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Vladimir Dzhanibekov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Svetlana Savitskaya, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Valery Polyakov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Sergei Krikalev, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Anatoly Solovyev, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Musa Manarov, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Gennady Padalka, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Yuri Malenchenko, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Oleg Kononenko, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Fyodor Yurchikhin, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Mikhail Kornienko, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Elena Serova, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Anna Kikina, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Vladimir Remek, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Miroslaw Hermaszewski, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Sigmund Jahn, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Bertalan Farkas, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Pham Tuan, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Arnaldo Tamayo Mendez, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Jean-Loup Chretien, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Rakesh Sharma, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Toyohiro Akiyama, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Helen Sharman, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Ulf Merbold, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Wubbo Ockels, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Claude Nicollier, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Franco Malerba, a pioneering cosmonaut or international spacefarer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alan Shepard, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gus Grissom, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "John Glenn, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Scott Carpenter, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Wally Schirra, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gordon Cooper, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Deke Slayton, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "John Young, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jim McDivitt, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ed White, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Pete Conrad, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Frank Borman, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jim Lovell, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Tom Stafford, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Neil Armstrong, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "David Scott, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gene Cernan, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Michael Collins, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Richard Gordon, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Buzz Aldrin, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Donn Eisele, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Walter Cunningham, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Bill Anders, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Russell Schweickart, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Alan Bean, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jack Swigert, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Fred Haise, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Stuart Roosa, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Edgar Mitchell, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Alfred Worden, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "James Irwin, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ken Mattingly, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Charlie Duke, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ronald Evans, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Harrison Schmitt, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Owen Garriott, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jack Lousma, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gerald Carr, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Edward Gibson, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "William Pogue, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Vance Brand, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Robert Crippen, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sally Ride, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Guion Bluford, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Judith Resnik, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kathryn Sullivan, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Story Musgrave, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Shannon Lucid, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Eileen Collins, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Peggy Whitson, a historic Mercury, Gemini, Apollo, or Space Shuttle astronaut",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    }
   ]
 }

@@ -156202,5 +156202,152 @@
         }
       ]
     }
+  },
+  "kaiju_and_cryptid_expedition": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "cinematic": 7.0,
+      "fantasy": 6.5,
+      "dark": 6.0,
+      "nature": 5.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "culinary",
+      "pastel",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{MONSTERS_AND_CRYPTIDS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "golden_age_pirates_cove": {
+    "tag_multipliers": {
+      "norse": 7.0,
+      "retro": 7.0,
+      "cinematic": 6.5,
+      "traditional": 6.0,
+      "western": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{PIRATES_AND_OUTLAWS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "noir_detective_and_espionage": {
+    "tag_multipliers": {
+      "noir": 9.0,
+      "retro": 7.5,
+      "moody": 6.5,
+      "art_deco": 6.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "biopunk",
+      "fantasy",
+      "pixel",
+      "solarpunk"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{DETECTIVES_AND_SPIES}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "master_architects_drafting_hall": {
+    "tag_multipliers": {
+      "architecture": 9.0,
+      "ornate": 6.5,
+      "steampunk": 6.0,
+      "art_nouveau": 5.5,
+      "modern": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "horror",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{ARCHITECTS_AND_ENGINEERS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "apollo_and_orbital_spacefarers": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "retro": 6.5,
+      "cinematic": 6.0,
+      "analog_photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{ASTRONAUTS_AND_COSMONAUTS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }
