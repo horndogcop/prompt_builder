@@ -3095,6 +3095,14 @@
     {
       "pattern": "<MEDIUM_INTRO> {VEHICLE_AND_CRAFT_TYPE} amid {FLORA_AND_BOTANICAL_SPECIMEN}, {ATMOSPHERIC_AND_OPTICAL_EFFECT}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap} of <CAST_AND_ARCHETYPE>, {CHARACTER_REACTION}, inside <UNIFIED_ENVIRONMENT>.",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CURATED_ARTIFACT_ITEM> beside {DECADE_ERA_ARTIFACTS} in {MICRO_SETTING}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6477,6 +6485,14 @@
     {
       "pattern": "<WORLDBUILDING_VIGNETTE> <ATMOSPHERIC_STORY_BEAT>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> inside <UNIFIED_ENVIRONMENT>, {CHARACTER_REACTION}. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.14
+    },
+    {
+      "pattern": "<TWO_CHARACTER_ENCOUNTER> near {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.12
     }
   ],
   "PROMPT_LONG": [
@@ -9675,6 +9691,14 @@
     {
       "pattern": "<WORLDBUILDING_VIGNETTE> <ATMOSPHERIC_STORY_BEAT> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
       "weight": 0.16
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> inside <UNIFIED_ENVIRONMENT> during {TIME_OF_DAY}, {CHARACTER_REACTION}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<TWO_CHARACTER_ENCOUNTER> in <UNIFIED_ENVIRONMENT>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12597,6 +12621,10 @@
     {
       "pattern": "<WORLDBUILDING_VIGNETTE> <CURATED_ARTIFACT_ITEM.cap> rests nearby. <ATMOSPHERIC_STORY_BEAT> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.18
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <TWO_CHARACTER_ENCOUNTER> inside <UNIFIED_ENVIRONMENT> during {TIME_OF_DAY}, {CHARACTER_REACTION}. Around them, <CURATED_ARTIFACT_ITEM> and {POP_CULTURE_ICON_NOUN} sit beside {GASTRONOMY_AND_FEAST}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <CELESTIAL_WEATHER_PANORAMA> <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.18
     }
   ],
   "SUBJECT_GROUP": [
@@ -12615,6 +12643,18 @@
     {
       "pattern": "{ADJECTIVE.article} {SUBJECT} accompanied by <SUBJECT_GROUP>",
       "weight": 0.1
+    },
+    {
+      "pattern": "<CAST_AND_ARCHETYPE>, {CHARACTER_REACTION}",
+      "weight": 0.14
+    },
+    {
+      "pattern": "<CAST_AND_ARCHETYPE> {DIALOGUE_ACTION} with <CAST_AND_ARCHETYPE>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{SUBJECT.article}, {CHARACTER_REACTION}",
+      "weight": 0.12
     }
   ],
   "OBJECT_CLUSTER": [
@@ -16156,91 +16196,91 @@
   "CAST_AND_ARCHETYPE": [
     {
       "pattern": "{CHILDRENS_STORY_CHARACTER}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{CLASSIC_LITERATURE_FIGURE}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{COMIC_AND_PULP_HERO}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{HISTORICAL_POLITICAL_ARCHETYPE}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{MYTHOLOGY_AND_DEITY_FIGURE}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{SCIENTIST_AND_INVENTOR}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{EXPLORER_AND_ADVENTURER}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{FOLKLORE_AND_LEGEND_HERO}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{ARTIST_AND_COMPOSER_PERSONA}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{VIDEO_GAME_AND_FANTASY_HERO}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{MONSTERS_AND_CRYPTIDS}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{PIRATES_AND_OUTLAWS}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{DETECTIVES_AND_SPIES}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{ARCHITECTS_AND_ENGINEERS}",
-      "weight": 0.0667
-    },
-    {
-      "pattern": "{ASTRONAUTS_AND_COSMONAUTS}",
-      "weight": 0.0667
+      "weight": 0.0455
     },
     {
       "pattern": "{NINETIES_KIDS_CHARACTERS}",
-      "weight": 0.12
+      "weight": 0.0455
     },
     {
-      "pattern": "{WORLD_GODS_AND_DEMONS}",
-      "weight": 0.14
+      "pattern": "{CLASSIC_LITERATURE_FIGURE}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{COMIC_AND_PULP_HERO}",
+      "weight": 0.0455
     },
     {
       "pattern": "{POP_CULTURE_LEGENDS}",
-      "weight": 0.14
+      "weight": 0.0455
     },
     {
-      "pattern": "{DECADE_CULTURAL_ICONS}",
-      "weight": 0.14
+      "pattern": "{HISTORICAL_POLITICAL_ARCHETYPE}",
+      "weight": 0.0455
     },
     {
       "pattern": "{CENTURY_HISTORICAL_FIGURES}",
-      "weight": 0.14
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{DECADE_CULTURAL_ICONS}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{MYTHOLOGY_AND_DEITY_FIGURE}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{WORLD_GODS_AND_DEMONS}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{SCIENTIST_AND_INVENTOR}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{EXPLORER_AND_ADVENTURER}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{FOLKLORE_AND_LEGEND_HERO}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{ARTIST_AND_COMPOSER_PERSONA}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{VIDEO_GAME_AND_FANTASY_HERO}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{MONSTERS_AND_CRYPTIDS}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{PIRATES_AND_OUTLAWS}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{DETECTIVES_AND_SPIES}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{ARCHITECTS_AND_ENGINEERS}",
+      "weight": 0.0455
+    },
+    {
+      "pattern": "{ASTRONAUTS_AND_COSMONAUTS}",
+      "weight": 0.0455
     },
     {
       "pattern": "{PHILOSOPHERS_AND_MYSTICS}",
-      "weight": 0.12
+      "weight": 0.0455
     },
     {
       "pattern": "{MUSICIANS_AND_STAGE_LEGENDS}",
-      "weight": 0.12
+      "weight": 0.0455
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [
@@ -16403,6 +16443,38 @@
     {
       "pattern": "Caught in {ATMOSPHERIC_AND_OPTICAL_EFFECT}, {TEXTURE_AND_BRUSHWORK} brings out <DUAL_COLOR_HARMONY>.",
       "weight": 0.5
+    }
+  ],
+  "UNIFIED_ENVIRONMENT": [
+    {
+      "pattern": "{SETTING.article} surrounded by {FLORA_AND_BOTANICAL_SPECIMEN}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{MICRO_SETTING} tucked inside {REGIONAL_ARCHITECTURE}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{ARCHITECTURAL_INTERIOR} overlooking {REGIONAL_ARCHITECTURE}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{REGIONAL_ARCHITECTURE} beside {VEHICLE_AND_CRAFT_TYPE}",
+      "weight": 0.25
+    }
+  ],
+  "UNIFIED_ATMOSPHERE_FINISH": [
+    {
+      "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap}, bathed in {ATMOSPHERIC_AND_OPTICAL_EFFECT} and {LIGHTING_SIGNATURE}, {PRINT_AND_FILM_PROCESS}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "Rendered with {TEXTURE_AND_BRUSHWORK} and {CAMERA_OPTICAL_FINISH}, illuminated by {ATMOSPHERIC_AND_OPTICAL_EFFECT}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "{PRINT_AND_FILM_PROCESS.cap}, capturing {LIGHTING_SIGNATURE} and <DUAL_COLOR_HARMONY>.",
+      "weight": 0.33
     }
   ]
 }
