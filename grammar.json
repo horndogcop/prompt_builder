@@ -3111,6 +3111,10 @@
     {
       "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP>.",
       "weight": 0.08
+    },
+    {
+      "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap} of <CAST_AND_ARCHETYPE> wearing {COSTUME_AND_ARMOR_CRAFT} amidst {BIOME_AND_GEOGRAPHIC_MARVEL}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6509,6 +6513,10 @@
     {
       "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP>. <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.12
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <EPIC_BIOME_PANORAMA> <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.14
     }
   ],
   "PROMPT_LONG": [
@@ -9723,6 +9731,10 @@
     {
       "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <EPIC_BIOME_PANORAMA> Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.16
     }
   ],
   "PROMPT_MAX": [
@@ -12653,6 +12665,10 @@
     {
       "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}. Around the assembly, <CURATED_ARTIFACT_ITEM> and {DECADE_ERA_ARTIFACTS} sit beside {GASTRONOMY_AND_FEAST}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <CELESTIAL_WEATHER_PANORAMA> <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.16
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <EPIC_BIOME_PANORAMA> <TWO_CHARACTER_ENCOUNTER>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <CELESTIAL_WEATHER_PANORAMA> <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.18
     }
   ],
   "SUBJECT_GROUP": [
@@ -16707,6 +16723,16 @@
     {
       "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE} <FRANCHISE_ENSEMBLE_CAST> alongside <CAST_AND_ARCHETYPE> and <CAST_AND_ARCHETYPE>, {DIALOGUE_ACTION} in <UNIFIED_ENVIRONMENT>",
       "weight": 0.33
+    }
+  ],
+  "EPIC_BIOME_PANORAMA": [
+    {
+      "pattern": "Set across {BIOME_AND_GEOGRAPHIC_MARVEL}, {VEHICLE_AND_CRAFT_TYPE} approaches {REGIONAL_ARCHITECTURE}, evoking {SOUND_AND_SENSORY_DETAIL}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Overlooking {BIOME_AND_GEOGRAPHIC_MARVEL}, <CAST_AND_ARCHETYPE> dressed in {COSTUME_AND_ARMOR_CRAFT} is {CHARACTER_REACTION}, surrounded by {FLORA_AND_BOTANICAL_SPECIMEN}.",
+      "weight": 0.5
     }
   ]
 }

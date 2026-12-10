@@ -269350,5 +269350,263 @@
         "noir"
       ]
     }
+  ],
+  "BIOME_AND_GEOGRAPHIC_MARVEL": [
+    {
+      "value": "terraced emerald rice paddies reflecting pink dawn clouds in Yunnan",
+      "weight": 1.22,
+      "tags": [
+        "nature",
+        "botanical",
+        "pastel"
+      ]
+    },
+    {
+      "value": "towering hexagonal basalt sea-columns battered by foaming North Atlantic surf",
+      "weight": 1.22,
+      "tags": [
+        "norse",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "bioluminescent subterranean crystal caverns mirrored in mirror-still underground lakes",
+      "weight": 1.22,
+      "tags": [
+        "biopunk",
+        "fantasy",
+        "underwater"
+      ]
+    },
+    {
+      "value": "wind-sculpted red-rock canyon arches glowing burnt-orange at sunset",
+      "weight": 1.22,
+      "tags": [
+        "desert",
+        "western",
+        "nature"
+      ]
+    },
+    {
+      "value": "mist-shrouded karst limestone pinnacles rising from a tranquil river valley",
+      "weight": 1.22,
+      "tags": [
+        "feudal_japan",
+        "nature",
+        "painterly"
+      ]
+    },
+    {
+      "value": "glacial turquoise ice-caves glowing from within beneath an Arctic aurora",
+      "weight": 1.22,
+      "tags": [
+        "arctic",
+        "alpine",
+        "nature"
+      ]
+    },
+    {
+      "value": "floating sky-archipelago islands tethered by giant vine bridges above golden clouds",
+      "weight": 1.22,
+      "tags": [
+        "fantasy",
+        "sky",
+        "solarpunk"
+      ]
+    },
+    {
+      "value": "sunken coral-encrusted marble temple ruins teeming with luminous sea life",
+      "weight": 1.22,
+      "tags": [
+        "underwater",
+        "ancient",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "endless lavender and sunflower fields rolling toward a Tuscan hilltop villa",
+      "weight": 1.22,
+      "tags": [
+        "mediterranean",
+        "botanical",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "obsidian volcanic calderas threaded with glowing rivers of molten amber lava",
+      "weight": 1.22,
+      "tags": [
+        "volcanic",
+        "dark",
+        "apocalyptic"
+      ]
+    },
+    {
+      "value": "ancient cloud-forest redwood groves carpeted in glowing moss and ferns",
+      "weight": 1.22,
+      "tags": [
+        "botanical",
+        "nature",
+        "cozy"
+      ]
+    },
+    {
+      "value": "salt-flat mirror plains reflecting the Milky Way core in crystal symmetry",
+      "weight": 1.22,
+      "tags": [
+        "space",
+        "sky",
+        "minimalist"
+      ]
+    }
+  ],
+  "SOUND_AND_SENSORY_DETAIL": [
+    {
+      "value": "the warm crackle of a cedar hearth mingling with rain tapping leaded glass",
+      "weight": 1.22,
+      "tags": [
+        "cozy",
+        "gothic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "the distant hum of neon transformers and sizzling street-wok steam",
+      "weight": 1.22,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "culinary"
+      ]
+    },
+    {
+      "value": "the rhythmic clack of brass clockwork gears and hissing copper valves",
+      "weight": 1.22,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "retro"
+      ]
+    },
+    {
+      "value": "the gentle rustle of bamboo leaves and distant temple bronze bells",
+      "weight": 1.22,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "the salty tang of sea spray and creaking oak ship-timbers in the wind",
+      "weight": 1.22,
+      "tags": [
+        "norse",
+        "nature",
+        "traditional"
+      ]
+    },
+    {
+      "value": "the soft scratch of fountain pens on cotton rag paper and ticking metronomes",
+      "weight": 1.22,
+      "tags": [
+        "cozy",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "the muffled bass pulse of synth arpeggios echoing down wet midnight alleys",
+      "weight": 1.22,
+      "tags": [
+        "synthwave",
+        "cyberpunk",
+        "neon"
+      ]
+    },
+    {
+      "value": "the crisp crunch of fresh alpine snow underfoot in diamond-clear mountain air",
+      "weight": 1.22,
+      "tags": [
+        "arctic",
+        "alpine",
+        "nature"
+      ]
+    }
+  ],
+  "COSTUME_AND_ARMOR_CRAFT": [
+    {
+      "value": "fluted Maximilian Gothic steel plate armor etched with gilded scrollwork",
+      "weight": 1.22,
+      "tags": [
+        "medieval",
+        "ornate",
+        "gothic"
+      ]
+    },
+    {
+      "value": "layered indigo-dyed kasuri kimono robes tied with a brocade obi sash",
+      "weight": 1.22,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fashion"
+      ]
+    },
+    {
+      "value": "tailored 1920s chalk-stripe wool suit with a silk pocket square and fedora",
+      "weight": 1.22,
+      "tags": [
+        "art_deco",
+        "noir",
+        "retro"
+      ]
+    },
+    {
+      "value": "weathered brass-and-leather aviator coat fitted with smoked-glass goggles",
+      "weight": 1.22,
+      "tags": [
+        "steampunk",
+        "dieselpunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "iridescent translucent techwear windbreaker glowing with electroluminescent piping",
+      "weight": 1.22,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "fashion"
+      ]
+    },
+    {
+      "value": "embroidered Renaissance Venetian crimson velvet doublet with gold filigree buttons",
+      "weight": 1.22,
+      "tags": [
+        "mediterranean",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "hand-woven Norse wool tunic clasped with silver penannular brooches",
+      "weight": 1.22,
+      "tags": [
+        "norse",
+        "medieval",
+        "traditional"
+      ]
+    },
+    {
+      "value": "flowing celestial silk robes patterned with gold-leaf constellations",
+      "weight": 1.22,
+      "tags": [
+        "fantasy",
+        "witchcraft",
+        "ornate"
+      ]
+    }
   ]
 }
