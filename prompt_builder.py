@@ -774,6 +774,8 @@ def main():
       help="Path to themes JSON.",
   )
 
+  parser.add_argument("--max-depth", type=int, default=4, help="Maximum recursion depth for nested grammar rules (default: 4).")
+  parser.add_argument("--tag-balance", type=float, default=0.55, help="IDF rarity balancing strength for tags (0.0 = off, 1.0 = strong; default: 0.55).")
   args = parser.parse_args()
 
   try:
