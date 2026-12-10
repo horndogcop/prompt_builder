@@ -303,6 +303,454 @@
     {
       "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> <PORTRAIT_NUANCE>.",
       "weight": 0.08
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <SCHOLAR_AND_RELIC_SCENE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, {CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <SCHOLAR_AND_RELIC_SCENE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, {CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <BOTANICAL_AND_MATERIAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <LIVELY_CROWD_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <BOTANICAL_AND_MATERIAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <LIVELY_CROWD_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <FRAMED_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <FRAMED_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> {CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <FRAMED_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <FOREGROUND_TO_HORIZON>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <FOREGROUND_TO_HORIZON>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> {CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <BOTANICAL_AND_MATERIAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> {CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, {CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <FRAMED_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <FOREGROUND_TO_HORIZON>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <FRAMED_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <BOTANICAL_AND_MATERIAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <LIVELY_CROWD_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <LIVELY_CROWD_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <FOREGROUND_TO_HORIZON>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <FRAMED_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <FOREGROUND_TO_HORIZON>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <LIVELY_CROWD_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <LIVELY_CROWD_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SCHOLAR_AND_RELIC_SCENE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <LIVELY_CROWD_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <SCHOLAR_AND_RELIC_SCENE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <SCHOLAR_AND_RELIC_SCENE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <FRAMED_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <FRAMED_VIGNETTE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <SCHOLAR_AND_RELIC_SCENE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, {CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <FOREGROUND_TO_HORIZON>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <BOTANICAL_AND_MATERIAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <SCHOLAR_AND_RELIC_SCENE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <FOREGROUND_TO_HORIZON>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <SCHOLAR_AND_RELIC_SCENE>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <FOREGROUND_TO_HORIZON>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <BOTANICAL_AND_MATERIAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <BOTANICAL_AND_MATERIAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <BOTANICAL_AND_MATERIAL>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MODULAR_SCENE_BEAT_01>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <MODULAR_SCENE_BEAT_02>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_03>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_04>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <MODULAR_SCENE_BEAT_05>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <MODULAR_SCENE_BEAT_06>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <MODULAR_SCENE_BEAT_07>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_08>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MODULAR_SCENE_BEAT_09>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <MODULAR_SCENE_BEAT_10>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_11>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_12>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <MODULAR_SCENE_BEAT_13>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <MODULAR_SCENE_BEAT_14>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <MODULAR_SCENE_BEAT_15>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_16>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MODULAR_SCENE_BEAT_17>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <MODULAR_SCENE_BEAT_18>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_19>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_20>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <MODULAR_SCENE_BEAT_21>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <MODULAR_SCENE_BEAT_22>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <MODULAR_SCENE_BEAT_23>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_24>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MODULAR_SCENE_BEAT_25>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <MODULAR_SCENE_BEAT_26>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_27>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_28>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <MODULAR_SCENE_BEAT_29>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <MODULAR_SCENE_BEAT_30>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <MODULAR_SCENE_BEAT_31>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_32>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MODULAR_SCENE_BEAT_33>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <MODULAR_SCENE_BEAT_34>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_35>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_36>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <MODULAR_SCENE_BEAT_37>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <MODULAR_SCENE_BEAT_38>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <MODULAR_SCENE_BEAT_39>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_40>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MODULAR_SCENE_BEAT_41>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <MODULAR_SCENE_BEAT_42>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_43>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_44>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, <MODULAR_SCENE_BEAT_45>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Amidst {WEATHER_NUANCE}, <MODULAR_SCENE_BEAT_46>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "In {COLOR_PALETTE} tones, <MODULAR_SCENE_BEAT_47>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_48>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MODULAR_SCENE_BEAT_49>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <MODULAR_SCENE_BEAT_50>",
+      "weight": 0.04
     }
   ],
   "PROMPT_MEDIUM": [
@@ -673,6 +1121,462 @@
     {
       "pattern": "<SCALE_PERSPECTIVE> <ENSEMBLE_FESTIVAL>. <PARTICLE_LIGHT_MAGIC>",
       "weight": 0.07
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <GROUP_GATHERING> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <GROUP_GATHERING> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <GROUP_GATHERING> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <GROUP_GATHERING> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <GROUP_GATHERING> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <GROUP_GATHERING> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <GROUP_GATHERING> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <GROUP_GATHERING> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <LIGHT_AND_PATINA>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_01>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_02>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_03>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MODULAR_SCENE_BEAT_04>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_05>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MODULAR_SCENE_BEAT_06>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_07>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_08>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_09>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_10>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_11>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MODULAR_SCENE_BEAT_12>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_13>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MODULAR_SCENE_BEAT_14>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_15>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_16>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_17>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_18>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_19>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MODULAR_SCENE_BEAT_20>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_21>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MODULAR_SCENE_BEAT_22>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_23>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_24>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_25>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_26>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_27>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MODULAR_SCENE_BEAT_28>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_29>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MODULAR_SCENE_BEAT_30>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_31>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_32>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_33>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_34>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_35>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MODULAR_SCENE_BEAT_36>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_37>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MODULAR_SCENE_BEAT_38>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_39>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_40>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_41>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_42>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_43>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MODULAR_SCENE_BEAT_44>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_45>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MODULAR_SCENE_BEAT_46>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_47>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_48>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_49>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_50>",
+      "weight": 0.04
     }
   ],
   "PROMPT_LONG": [
@@ -1059,6 +1963,398 @@
     {
       "pattern": "<ENVIRONMENT_OPENING> <FRAMED_VIGNETTE> <FEAST_AND_TABLE>. <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
       "weight": 0.06
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <ENSEMBLE_FESTIVAL> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <ENSEMBLE_FESTIVAL> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <ENSEMBLE_FESTIVAL> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. <CROWD_PANORAMA_CLAUSE> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. <CROWD_PANORAMA_CLAUSE> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. <CROWD_PANORAMA_CLAUSE> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. <CROWD_PANORAMA_CLAUSE> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. <CROWD_PANORAMA_CLAUSE> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ENSEMBLE_FESTIVAL> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <ENSEMBLE_FESTIVAL> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <ENSEMBLE_FESTIVAL> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. <CROWD_PANORAMA_CLAUSE> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <ENSEMBLE_FESTIVAL> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <ENSEMBLE_FESTIVAL> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. <CROWD_PANORAMA_CLAUSE> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <FOREGROUND_TO_HORIZON> <FEAST_AND_TABLE>. <CROWD_PANORAMA_CLAUSE> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <CROWD_PANORAMA_CLAUSE> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_01>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_02>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_03>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_04>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_05>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <MODULAR_SCENE_BEAT_06>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <MODULAR_SCENE_BEAT_07>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_08>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_09>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_10>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_11>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_12>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_13>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <MODULAR_SCENE_BEAT_14>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <MODULAR_SCENE_BEAT_15>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_16>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_17>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_18>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_19>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_20>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_21>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <MODULAR_SCENE_BEAT_22>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <MODULAR_SCENE_BEAT_23>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_24>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_25>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_26>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_27>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_28>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_29>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <MODULAR_SCENE_BEAT_30>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <MODULAR_SCENE_BEAT_31>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_32>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_33>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_34>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_35>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_36>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_37>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <MODULAR_SCENE_BEAT_38>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <MODULAR_SCENE_BEAT_39>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_40>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_41>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_42>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_43>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_44>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_45>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <MODULAR_SCENE_BEAT_46>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <MODULAR_SCENE_BEAT_47>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_48>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_49>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_50>",
+      "weight": 0.04
     }
   ],
   "PROMPT_MAX": [
@@ -1441,6 +2737,334 @@
     {
       "pattern": "Through {WEATHER} during {SEASON_OR_CLIMATE}, <FRAMED_VIGNETTE> beside {VEHICLE_OR_VESSEL.article} <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
       "weight": 0.05
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <FRAMED_VIGNETTE> <TERRAIN_AND_WATER> <FEAST_AND_TABLE>. <ENSEMBLE_FESTIVAL.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <FRAMED_VIGNETTE> <TERRAIN_AND_WATER> <FEAST_AND_TABLE>. <ENSEMBLE_FESTIVAL.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <FRAMED_VIGNETTE> <TERRAIN_AND_WATER> <FEAST_AND_TABLE>. <ENSEMBLE_FESTIVAL.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <FOREGROUND_TO_HORIZON> <BOTANICAL_AND_MATERIAL> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <FOREGROUND_TO_HORIZON> <BOTANICAL_AND_MATERIAL> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <FRAMED_VIGNETTE> <TERRAIN_AND_WATER> <FEAST_AND_TABLE>. <ENSEMBLE_FESTIVAL.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <FOREGROUND_TO_HORIZON> <BOTANICAL_AND_MATERIAL> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <FRAMED_VIGNETTE> <TERRAIN_AND_WATER> <FEAST_AND_TABLE>. <ENSEMBLE_FESTIVAL.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <FOREGROUND_TO_HORIZON> <BOTANICAL_AND_MATERIAL> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <FOREGROUND_TO_HORIZON> <BOTANICAL_AND_MATERIAL> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <FOREGROUND_TO_HORIZON> <BOTANICAL_AND_MATERIAL> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <FRAMED_VIGNETTE> <TERRAIN_AND_WATER> <FEAST_AND_TABLE>. <ENSEMBLE_FESTIVAL.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <FRAMED_VIGNETTE> <TERRAIN_AND_WATER> <FEAST_AND_TABLE>. <ENSEMBLE_FESTIVAL.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <FOREGROUND_TO_HORIZON> <BOTANICAL_AND_MATERIAL> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <SCHOLAR_AND_RELIC_SCENE> <BOTANICAL_SANCTUARY> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <FOREGROUND_TO_HORIZON> <BOTANICAL_AND_MATERIAL> inside <ENVIRONMENT_NESTED>. <CROWD_PANORAMA_CLAUSE> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <SENSORY_SYNTHESIS>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <FRAMED_VIGNETTE> <TERRAIN_AND_WATER> <FEAST_AND_TABLE>. <ENSEMBLE_FESTIVAL.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <DUAL_SENSORY_WRAP>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_01>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_02>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_03>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_04>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_05>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_06>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_07>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_08>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_09>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_10>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_11>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_12>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_13>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_14>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_15>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_16>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_17>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_18>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_19>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_20>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_21>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_22>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_23>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_24>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_25>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_26>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_27>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_28>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_29>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_30>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_31>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_32>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_33>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_34>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_35>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_36>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_37>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_38>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_39>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_40>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_41>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_42>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <CLIMATE_AND_SKY> <ARTIST_VISION_LEAD> <MODULAR_SCENE_BEAT_43>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_44>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <RENDER_AND_CRAFT_LEAD> <MODULAR_SCENE_BEAT_45>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_46>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <ATMOSPHERIC_PRELUDE> <MODULAR_SCENE_BEAT_47>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<ATMOSPHERIC_PRELUDE> <ARTIST_VISION_LEAD> <CLIMATE_AND_SKY> <MODULAR_SCENE_BEAT_48>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <RENDER_AND_CRAFT_LEAD> <TEMPORAL_FRAME> <MODULAR_SCENE_BEAT_49>",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ATMOSPHERIC_PRELUDE> <ARCHITECTURAL_TEXTILE> <MODULAR_SCENE_BEAT_50>",
+      "weight": 0.04
     }
   ],
   "SUBJECT_GROUP": [
@@ -2452,6 +4076,648 @@
     },
     {
       "pattern": "{FOREGROUND_FRAME.cap}, <MEDIUM_INLINE> captures {ADJECTIVE.article} {SUBJECT} <ATTIRE_AND_PROP>",
+      "weight": 0.5
+    }
+  ],
+  "ATMOSPHERIC_PRELUDE": [
+    {
+      "pattern": "Immersed in {WEATHER_NUANCE},",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Against {CELESTIAL_SKY} and {ARCHITECTURAL_ROOF_OR_SKYLINE},",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Where {SCENT_OR_ATMOSPHERE} lingers,",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Echoing with {SOUND_OR_AMBIENCE},",
+      "weight": 0.25
+    }
+  ],
+  "LIGHT_AND_PATINA": [
+    {
+      "pattern": "{LIGHT_SOURCE.cap} glances off {SURFACE_PATINA}, casting {LIGHT_ACCENT}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "Warm pools of {LIGHTING} highlight {SURFACE_PATINA} and {TEXTILE_DETAIL}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "Filtered through {WEATHER_NUANCE}, {LIGHTING} ignites {LIGHT_ACCENT}.",
+      "weight": 0.33
+    }
+  ],
+  "CHARACTER_WARDROBE_STUDY": [
+    {
+      "pattern": "clad in {TEXTILE_DETAIL} with {FOOTWEAR_OR_ATTIRE_DETAIL}, {GAZE_OR_EXPRESSION}",
+      "weight": 0.34
+    },
+    {
+      "pattern": "{DYNAMIC_POSE}, wearing {HEADWEAR_OR_ACCESSORY.article} and {FOOTWEAR_OR_ATTIRE_DETAIL}",
+      "weight": 0.33
+    },
+    {
+      "pattern": "{GAZE_OR_EXPRESSION}, draped in {TEXTILE_DETAIL} while holding {BOOK_OR_DOCUMENT}",
+      "weight": 0.33
+    }
+  ],
+  "CROWD_PANORAMA_CLAUSE": [
+    {
+      "pattern": "In the background, {CROWD_OR_GROUP.article} is {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "Nearby, {CROWD_OR_GROUP.article} gathers, {CROWD_ACTIVITY} amid {BOTANICAL_DETAIL}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "All around, {CROWD_OR_GROUP.article} can be seen {CROWD_ACTIVITY} under {LIGHT_ACCENT}.",
+      "weight": 0.33
+    }
+  ],
+  "BOTANICAL_AND_MATERIAL": [
+    {
+      "pattern": "framed by {BOTANICAL_DETAIL}, {SURFACE_PATINA}, and {TEXTILE_DETAIL}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "surrounded by {BOTANICAL_DETAIL} and {FLORA} beside {SURFACE_PATINA}",
+      "weight": 0.5
+    }
+  ],
+  "SENSORY_SYNTHESIS": [
+    {
+      "pattern": "The atmosphere blends {SCENT_OR_ATMOSPHERE} with {SOUND_OR_AMBIENCE}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Filled with {SCENT_OR_ATMOSPHERE}, the air hums with {SOUND_OR_AMBIENCE}.",
+      "weight": 0.5
+    }
+  ],
+  "FOREGROUND_TO_HORIZON": [
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <SUBJECT_GROUP> <CHARACTER_WARDROBE_STUDY> before {ARCHITECTURAL_ROOF_OR_SKYLINE}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <LIVELY_CROWD_VIGNETTE> stretches toward {ARCHITECTURAL_ROOF_OR_SKYLINE}",
+      "weight": 0.5
+    }
+  ],
+  "ARTIST_VISION_LEAD": [
+    {
+      "pattern": "In the unmistakable style of {PAINTER_ARTIST} and {ARTIST_INFLUENCE_STYLE},",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Photographed with the poetic eye of {PHOTOGRAPHER_ARTIST} on {FILM_STOCK_OR_PROCESS},",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Illustrated with the intricate storytelling of {ILLUSTRATOR_ARTIST},",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Directed with the iconic framing of {CINEMA_DIRECTOR_STYLE},",
+      "weight": 0.25
+    }
+  ],
+  "RENDER_AND_CRAFT_LEAD": [
+    {
+      "pattern": "Rendered in {RENDER_STYLE} aesthetic inspired by {DIGITAL_3D_ARTIST},",
+      "weight": 0.34
+    },
+    {
+      "pattern": "Handcrafted in {TRADITIONAL_MEDIUM} with {SURFACE_PATINA} textures,",
+      "weight": 0.33
+    },
+    {
+      "pattern": "Composed as {ART_STYLE.article} tableau rich in {TEXTILE_DETAIL},",
+      "weight": 0.33
+    }
+  ],
+  "SCHOLAR_AND_RELIC_SCENE": [
+    {
+      "pattern": "<SUBJECT_GROUP> {DYNAMIC_POSE}, examining {BOOK_OR_DOCUMENT} beside {INSTRUMENT_OR_ARTIFACT.article}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> <LORE_AND_SCHOLARSHIP> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "DUAL_SENSORY_WRAP": [
+    {
+      "pattern": "<LIGHT_AND_PATINA> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CROWD_PANORAMA_CLAUSE> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_01": [
+    {
+      "pattern": "VIGNETTE_BETA. VIGNETTE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_02": [
+    {
+      "pattern": "VIGNETTE_GAMMA. CLOSE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_03": [
+    {
+      "pattern": "VIGNETTE_DELTA. CLOSE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_04": [
+    {
+      "pattern": "VIGNETTE_EPSILON. CLOSE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_05": [
+    {
+      "pattern": "CLOSE_ALPHA. CLOSE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_06": [
+    {
+      "pattern": "CLOSE_BETA. CLOSE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>. <DUAL_SENSORY_WRAP>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_07": [
+    {
+      "pattern": "CLOSE_GAMMA. VIGNETTE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>. <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_08": [
+    {
+      "pattern": "CLOSE_DELTA. VIGNETTE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>. <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_09": [
+    {
+      "pattern": "CLOSE_EPSILON. VIGNETTE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<DUAL_SENSORY_WRAP>. <SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_10": [
+    {
+      "pattern": "VIGNETTE_ALPHA. VIGNETTE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_11": [
+    {
+      "pattern": "VIGNETTE_BETA. VIGNETTE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_12": [
+    {
+      "pattern": "VIGNETTE_GAMMA. CLOSE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_13": [
+    {
+      "pattern": "VIGNETTE_DELTA. CLOSE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_14": [
+    {
+      "pattern": "VIGNETTE_EPSILON. CLOSE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_15": [
+    {
+      "pattern": "CLOSE_ALPHA. CLOSE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_16": [
+    {
+      "pattern": "CLOSE_BETA. CLOSE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>. <DUAL_SENSORY_WRAP>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_17": [
+    {
+      "pattern": "CLOSE_GAMMA. VIGNETTE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>. <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_18": [
+    {
+      "pattern": "CLOSE_DELTA. VIGNETTE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>. <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_19": [
+    {
+      "pattern": "CLOSE_EPSILON. VIGNETTE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<DUAL_SENSORY_WRAP>. <SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_20": [
+    {
+      "pattern": "VIGNETTE_ALPHA. VIGNETTE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_21": [
+    {
+      "pattern": "VIGNETTE_BETA. VIGNETTE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_22": [
+    {
+      "pattern": "VIGNETTE_GAMMA. CLOSE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_23": [
+    {
+      "pattern": "VIGNETTE_DELTA. CLOSE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_24": [
+    {
+      "pattern": "VIGNETTE_EPSILON. CLOSE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_25": [
+    {
+      "pattern": "CLOSE_ALPHA. CLOSE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_26": [
+    {
+      "pattern": "CLOSE_BETA. CLOSE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>. <DUAL_SENSORY_WRAP>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_27": [
+    {
+      "pattern": "CLOSE_GAMMA. VIGNETTE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>. <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_28": [
+    {
+      "pattern": "CLOSE_DELTA. VIGNETTE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>. <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_29": [
+    {
+      "pattern": "CLOSE_EPSILON. VIGNETTE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<DUAL_SENSORY_WRAP>. <SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_30": [
+    {
+      "pattern": "VIGNETTE_ALPHA. VIGNETTE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_31": [
+    {
+      "pattern": "VIGNETTE_BETA. VIGNETTE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_32": [
+    {
+      "pattern": "VIGNETTE_GAMMA. CLOSE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_33": [
+    {
+      "pattern": "VIGNETTE_DELTA. CLOSE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_34": [
+    {
+      "pattern": "VIGNETTE_EPSILON. CLOSE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_35": [
+    {
+      "pattern": "CLOSE_ALPHA. CLOSE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_36": [
+    {
+      "pattern": "CLOSE_BETA. CLOSE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>. <DUAL_SENSORY_WRAP>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_37": [
+    {
+      "pattern": "CLOSE_GAMMA. VIGNETTE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>. <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_38": [
+    {
+      "pattern": "CLOSE_DELTA. VIGNETTE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>. <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_39": [
+    {
+      "pattern": "CLOSE_EPSILON. VIGNETTE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<DUAL_SENSORY_WRAP>. <SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_40": [
+    {
+      "pattern": "VIGNETTE_ALPHA. VIGNETTE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_41": [
+    {
+      "pattern": "VIGNETTE_BETA. VIGNETTE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_42": [
+    {
+      "pattern": "VIGNETTE_GAMMA. CLOSE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>. <LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_43": [
+    {
+      "pattern": "VIGNETTE_DELTA. CLOSE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>. <CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_44": [
+    {
+      "pattern": "VIGNETTE_EPSILON. CLOSE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ENSEMBLE_FESTIVAL> <BOTANICAL_AND_MATERIAL>. <TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_45": [
+    {
+      "pattern": "CLOSE_ALPHA. CLOSE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<LIGHT_AND_PATINA> <ATMOSPHERIC_CLOSE>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_46": [
+    {
+      "pattern": "CLOSE_BETA. CLOSE_EPSILON",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<CROWD_PANORAMA_CLAUSE> <LIGHT_AND_PATINA> <OPTICAL_HARMONY>. <DUAL_SENSORY_WRAP>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_47": [
+    {
+      "pattern": "CLOSE_GAMMA. VIGNETTE_ALPHA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<TACTILE_SURFACE_STORY> <SENSORY_SYNTHESIS> <OPTICAL_HARMONY>. <FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_48": [
+    {
+      "pattern": "CLOSE_DELTA. VIGNETTE_BETA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>. <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_49": [
+    {
+      "pattern": "CLOSE_EPSILON. VIGNETTE_GAMMA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<DUAL_SENSORY_WRAP>. <SCHOLAR_AND_RELIC_SCENE> <INTERIOR_VIGNETTE>",
+      "weight": 0.5
+    }
+  ],
+  "MODULAR_SCENE_BEAT_50": [
+    {
+      "pattern": "VIGNETTE_ALPHA. VIGNETTE_DELTA",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<FRAMED_VIGNETTE> <BOTANICAL_AND_MATERIAL>. <FOREGROUND_TO_HORIZON> <TERRAIN_AND_WATER>",
       "weight": 0.5
     }
   ]
