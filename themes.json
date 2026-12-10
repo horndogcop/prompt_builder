@@ -176353,5 +176353,667 @@
       "jungle",
       "underwater"
     ]
+  },
+  "franchise_group_wonderland_tea_party": {
+    "tag_multipliers": {
+      "whimsical": 9.0,
+      "fantasy": 8.0,
+      "cozy": 7.5,
+      "pastel": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "noir",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_WONDERLAND_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_emerald_city_oz_fellowship": {
+    "tag_multipliers": {
+      "whimsical": 9.0,
+      "fantasy": 8.0,
+      "retro": 7.0,
+      "pastoral": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "noir",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_OZ_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_neverland_sky_crew": {
+    "tag_multipliers": {
+      "whimsical": 9.0,
+      "fantasy": 8.0,
+      "sky": 7.5,
+      "cozy": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "noir"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_NEVERLAND_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_narnia_cair_paravel_court": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "medieval": 8.0,
+      "arctic": 7.0,
+      "ornate": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_NARNIA_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_baker_street_irregulars": {
+    "tag_multipliers": {
+      "noir": 9.0,
+      "retro": 8.0,
+      "gothic": 7.5,
+      "cozy": 7.0
+    },
+    "exclude_tags": [
+      "anime",
+      "cyberpunk",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_SHERLOCK_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_justice_watchtower_lineup": {
+    "tag_multipliers": {
+      "pulp": 9.0,
+      "cinematic": 8.5,
+      "noir": 7.0,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "clay",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_DC_HEROES_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_avengers_and_xmen_assembly": {
+    "tag_multipliers": {
+      "pulp": 9.0,
+      "cinematic": 8.5,
+      "scifi": 7.5,
+      "stylized": 7.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_MARVEL_HEROES_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_studio_anime_legends_reunion": {
+    "tag_multipliers": {
+      "anime": 9.5,
+      "stylized": 8.0,
+      "fantasy": 7.5,
+      "sky": 6.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "horror"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_ANIME_LEGENDS_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_starship_bridge_and_cantina": {
+    "tag_multipliers": {
+      "scifi": 9.5,
+      "space": 8.5,
+      "cinematic": 8.0,
+      "retro": 7.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_SCIFI_CREW_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_nineties_saturday_cast_photo": {
+    "tag_multipliers": {
+      "retro": 9.0,
+      "whimsical": 8.0,
+      "stylized": 7.5,
+      "anime": 7.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_NINETIES_CARTOON_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_olympian_marble_pantheon": {
+    "tag_multipliers": {
+      "ancient": 9.5,
+      "mediterranean": 8.5,
+      "ornate": 8.0,
+      "fantasy": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_OLYMPUS_GODS_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_asgard_bifrost_war_council": {
+    "tag_multipliers": {
+      "norse": 9.5,
+      "medieval": 8.0,
+      "arctic": 7.5,
+      "fantasy": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "modern",
+      "neon"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_NORSE_ASGARD_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_multiverse_heroes_tavern": {
+    "tag_multipliers": {
+      "fantasy": 8.5,
+      "pulp": 8.0,
+      "cinematic": 7.5,
+      "cozy": 6.5
+    },
+    "exclude_tags": [
+      "liminal",
+      "minimalist"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_literary_detectives_conclave": {
+    "tag_multipliers": {
+      "noir": 9.0,
+      "retro": 8.0,
+      "gothic": 7.5,
+      "cozy": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_QUARTET_QUINTET}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_saturday_morning_crossover_bash": {
+    "tag_multipliers": {
+      "retro": 9.0,
+      "whimsical": 8.5,
+      "anime": 7.5,
+      "stylized": 7.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_mythic_gods_and_heroes_summit": {
+    "tag_multipliers": {
+      "ancient": 9.0,
+      "fantasy": 8.5,
+      "ornate": 8.0,
+      "cinematic": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_time_travelers_jazz_speakeasy": {
+    "tag_multipliers": {
+      "art_deco": 8.5,
+      "retro": 8.0,
+      "steampunk": 7.5,
+      "noir": 7.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_QUARTET_QUINTET}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_cyber_anime_mecha_hangar_crew": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "anime": 8.5,
+      "scifi": 8.0,
+      "neon": 7.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_QUARTET_QUINTET}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_storybook_and_fairy_tale_banquet": {
+    "tag_multipliers": {
+      "whimsical": 9.5,
+      "cozy": 8.5,
+      "pastoral": 7.5,
+      "culinary": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_pirates_explorers_and_astronauts": {
+    "tag_multipliers": {
+      "cinematic": 8.5,
+      "retro": 8.0,
+      "space": 7.5,
+      "norse": 7.0
+    },
+    "exclude_tags": [
+      "clay",
+      "liminal",
+      "minimalist"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_TRIO}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_philosophers_and_inventors_salon": {
+    "tag_multipliers": {
+      "steampunk": 8.5,
+      "cozy": 8.0,
+      "ornate": 7.5,
+      "traditional": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "neon",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_QUARTET_QUINTET}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_gothic_monsters_midnight_ball": {
+    "tag_multipliers": {
+      "gothic": 9.5,
+      "horror": 8.5,
+      "dark": 8.0,
+      "ornate": 7.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "solarpunk",
+      "whimsical"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_pop_culture_arcade_lockin": {
+    "tag_multipliers": {
+      "retro": 9.0,
+      "neon": 8.5,
+      "pixel": 7.5,
+      "synthwave": 7.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_QUARTET_QUINTET}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "crossover_group_world_musicians_grand_stage": {
+    "tag_multipliers": {
+      "ornate": 8.5,
+      "retro": 8.0,
+      "cinematic": 7.5,
+      "cozy": 7.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "horror",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "GROUP_SIZE_FRAMING": [
+        {
+          "pattern": "{GROUP_SIZE_GRAND_ENSEMBLE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CROSS_FRANCHISE_MASHUP_GROUP> during {TIME_OF_DAY}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <FESTIVAL_AND_EFFECT_BEAT> <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }
