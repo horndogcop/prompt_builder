@@ -240573,6 +240573,150 @@
         "whimsical",
         "modern"
       ]
+    },
+    {
+      "value": "a translucent atomic-purple Game Boy Color resting beside link cables",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "pixel",
+        "modern"
+      ]
+    },
+    {
+      "value": "a Sony Walkman cassette player with orange foam headphones",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "modern"
+      ]
+    },
+    {
+      "value": "a glowing lava lamp bubbling with magenta and amber wax",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a stack of holographic 1990s trading cards in acrylic sleeves",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "whimsical",
+        "modern"
+      ]
+    },
+    {
+      "value": "a beige 1990s desktop CRT monitor running a starry flying-toaster screensaver",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "vaporwave",
+        "liminal"
+      ]
+    },
+    {
+      "value": "a neon-lit Blockbuster-style video rental shelf lined with VHS tapes",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a silver DeLorean time machine with gull-wing doors open in mist",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a blue police call box standing alone on a foggy London street",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "moody"
+      ]
+    },
+    {
+      "value": "a golden Snitch and feathered quill beside a stack of spellbooks",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a spinning brass-and-wood totemic top resting on a mahogany table",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "noir",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a pair of red and blue capsules on a mirrored glass tray",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "cyberpunk",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a glowing flux capacitor mounted inside a brushed-steel chassis",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a retro Tamagotchi keychain pet blinking on a monochrome LCD screen",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "pixel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a towering stack of colorful Trapper Keeper binders and gel pens",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "pastel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a vintage Polaroid SX-70 folding camera with rainbow stripe",
+      "weight": 1.15,
+      "tags": [
+        "analog_photo",
+        "retro",
+        "pastel"
+      ]
+    },
+    {
+      "value": "a rotary telephone painted cherry red beside a noir detective's fedora",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "retro",
+        "moody"
+      ]
     }
   ],
   "CLASSIC_PROP_AND_NOUN": [
@@ -255013,6 +255157,1158 @@
         "dark",
         "gothic",
         "volcanic"
+      ]
+    }
+  ],
+  "POP_CULTURE_LEGENDS": [
+    {
+      "value": "Fox Mulder, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Dana Scully, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Dale Cooper, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Laura Palmer, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "The Log Lady, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Buffy Summers, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Willow Rosenberg, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Spike, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Rupert Giles, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Xena Warrior Princess, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gabrielle, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Hercules of the Legendary Journeys, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jean-Luc Picard, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Benjamin Sisko, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kathryn Janeway, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Seven of Nine, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kira Nerys, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Garak, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Odo, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Quark, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Malcolm Reynolds, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "River Tam, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kaylee Frye, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jayne Cobb, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kara Thrace (Starbuck), a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "William Adama, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Number Six, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gaius Baltar, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Rod Serling, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "The Twilight Zone Narrator, a cult television sci-fi, fantasy, or mystery icon",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Beatrix Kiddo (The Bride), an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Jules Winnfield, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Vincent Vega, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Mia Wallace, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Travis Bickle, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Tyler Durden, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "The Dude (Jeffrey Lebowski), an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Walter Sobchak, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Amelie Poulain, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Max Fischer, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Margot Tenenbaum, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Steve Zissou, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "M. Gustave H., an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Zero Moustafa, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Anton Chigurh, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Daniel Plainview, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Furiosa, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Max Rockatansky, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Akira's Kaneda, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "San of Princess Mononoke, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Kiki, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Ponyo, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Baron Humbert von Gikkingen, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "No-Face (Kaonashi), an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Calcifer, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Wall-E, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "EVE, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Baymax, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Jack Skellington, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Sally of Halloween Town, an iconic cinema and animated film character",
+      "weight": 1.15,
+      "tags": [
+        "cinematic",
+        "retro",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "David Bowie as Ziggy Stardust, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Freddie Mercury, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Prince, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Grace Jones, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Bjork, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Daft Punk, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kraftwerk, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Elvis Presley, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Johnny Cash, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Dolly Parton, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jimi Hendrix, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Janis Joplin, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Bob Dylan, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Stevie Nicks, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kate Bush, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Siouxsie Sioux, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Robert Smith, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kurt Cobain, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "MF DOOM, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gorillaz (2-D & Noodle), a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Hatsune Miku, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sun Ra, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "George Clinton, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sister Rosetta Tharpe, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Chuck Berry, a legendary music icon or theatrical stage persona",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Optimus Prime, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Megatron, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Bumblebee, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Starscream, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Soundwave, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Voltron, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Gundam RX-78-2, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Char Aznable, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Amuro Ray, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Evangelion Unit-01, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Mazinger Z, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Astro Boy, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Speed Racer, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "He-Man, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Skeletor, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "She-Ra, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Lion-O, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Mumm-Ra, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Cobra Commander, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Snake Eyes, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Carmen Sandiego, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Waldo, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "The Pink Panther, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Snoopy, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Charlie Brown, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Linus van Pelt, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Lucy van Pelt, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Garfield, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Odie, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Tintin, a classic toyline, mecha, cartoon, or newspaper-strip icon",
+      "weight": 1.15,
+      "tags": [
+        "retro",
+        "scifi",
+        "stylized",
+        "whimsical"
       ]
     }
   ]

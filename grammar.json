@@ -16089,6 +16089,10 @@
     {
       "pattern": "{WORLD_GODS_AND_DEMONS}",
       "weight": 0.14
+    },
+    {
+      "pattern": "{POP_CULTURE_LEGENDS}",
+      "weight": 0.14
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [
