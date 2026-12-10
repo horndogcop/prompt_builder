@@ -3043,6 +3043,14 @@
     {
       "pattern": "Illustrated in <ILLUSTRATOR_BY_GENRE>, <SUBSCENE_CHARACTER_TABLEAU>.",
       "weight": 0.05
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <PORTRAIT_GARMENT_FOCUS> <COMPANION_AND_CREATURE_BEAT>.",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Beneath {CELESTIAL_PHENOMENON}, {VEHICLE_OR_VESSEL_DETAIL.article} glides through {WEATHER_ATMOSPHERE}.",
+      "weight": 0.06
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6381,6 +6389,14 @@
     {
       "pattern": "<ARC_BOOK_COVER_ESTABLISHING> <ARC_BOOK_COVER_COMPOSITION> <OPTICAL_HARMONY>",
       "weight": 0.08
+    },
+    {
+      "pattern": "<RICH_STORY_ESTABLISHING> <RICH_STORY_CHARACTER> <OPTICAL_LIGHT_SIGNATURE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<PORTRAIT_GARMENT_FOCUS>. <CULINARY_AND_MUSIC_VIGNETTE> <OPTICAL_LIGHT_SIGNATURE>",
+      "weight": 0.08
     }
   ],
   "PROMPT_LONG": [
@@ -9539,6 +9555,10 @@
     {
       "pattern": "<BOOK_COVER_STORY>",
       "weight": 0.1
+    },
+    {
+      "pattern": "<COMPLETE_CINEMATIC_STORY>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12421,6 +12441,10 @@
     {
       "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
       "weight": 0.1
+    },
+    {
+      "pattern": "<COMPLETE_CINEMATIC_STORY> <ARC_MATERIAL_LIGHT>",
+      "weight": 0.16
     }
   ],
   "SUBJECT_GROUP": [
@@ -15884,6 +15908,96 @@
     },
     {
       "pattern": "{ADJECTIVE.article} {SUBJECT} {GAZE_OR_EXPRESSION} while holding {BOOK_OR_DOCUMENT} beside {SECONDARY_SUBJECT.article}",
+      "weight": 0.5
+    }
+  ],
+  "COMPANION_AND_CREATURE_BEAT": [
+    {
+      "pattern": "accompanied by {COMPANION_CREATURE.article} resting near {FOLKLORE_MYTHIC_MOTIF}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "while {COMPANION_CREATURE.article} watches curiously beside {VEHICLE_OR_VESSEL_DETAIL.article}",
+      "weight": 0.5
+    }
+  ],
+  "CULINARY_AND_MUSIC_VIGNETTE": [
+    {
+      "pattern": "Beside {CULINARY_FEAST_ITEM}, {MUSICAL_SCENE_DETAIL} adds warmth to {ARCHITECTURAL_INTERIOR}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Set around {CULINARY_FEAST_ITEM}, the gathering unfolds near {MUSICAL_SCENE_DETAIL}.",
+      "weight": 0.5
+    }
+  ],
+  "CELESTIAL_WEATHER_PANORAMA": [
+    {
+      "pattern": "Overhead, {CELESTIAL_PHENOMENON} dominates the sky through {WEATHER_ATMOSPHERE}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Framed beneath {CELESTIAL_PHENOMENON}, {WEATHER_ATMOSPHERE} sweeps across the landscape.",
+      "weight": 0.5
+    }
+  ],
+  "PORTRAIT_GARMENT_FOCUS": [
+    {
+      "pattern": "<SUBJECT_GROUP> {PORTRAIT_EXPRESSION}, dressed in {TEXTILE_AND_GARMENT}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Clad in {TEXTILE_AND_GARMENT}, <SUBJECT_GROUP> stands {PORTRAIT_EXPRESSION}",
+      "weight": 0.5
+    }
+  ],
+  "OPTICAL_LIGHT_SIGNATURE": [
+    {
+      "pattern": "Illuminated by {LIGHTING_SIGNATURE}, the scene is {CAMERA_OPTICAL_FINISH}, <THEMATIC_COLOR_WASH>.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Rendered with {CAMERA_OPTICAL_FINISH}, {LIGHTING_SIGNATURE} brings out <DUAL_COLOR_HARMONY>.",
+      "weight": 0.5
+    }
+  ],
+  "RICH_STORY_ESTABLISHING": [
+    {
+      "pattern": "<MEDIUM_INTRO> {ARCHITECTURAL_INTERIOR} during {TIME_OF_DAY}, where {WEATHER_ATMOSPHERE} drifts past {FOLKLORE_MYTHIC_MOTIF}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Beneath {CELESTIAL_PHENOMENON}, {VEHICLE_OR_VESSEL_DETAIL.article} arrives beside {SETTING.article} during {TIME_OF_DAY}.",
+      "weight": 0.5
+    }
+  ],
+  "RICH_STORY_CHARACTER": [
+    {
+      "pattern": "In the foreground, <PORTRAIT_GARMENT_FOCUS> <COMPANION_AND_CREATURE_BEAT>.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "At the heart of the scene, <PORTRAIT_GARMENT_FOCUS> while holding {INSTRUMENT_OR_ARTIFACT.article}.",
+      "weight": 0.5
+    }
+  ],
+  "RICH_STORY_WORLD": [
+    {
+      "pattern": "<CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARC_ENSEMBLE_DEPTH> <CULINARY_AND_MUSIC_VIGNETTE>",
+      "weight": 0.5
+    }
+  ],
+  "COMPLETE_CINEMATIC_STORY": [
+    {
+      "pattern": "<RICH_STORY_ESTABLISHING> <RICH_STORY_CHARACTER> <RICH_STORY_WORLD> <OPTICAL_LIGHT_SIGNATURE>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <RICH_STORY_CHARACTER> inside {ARCHITECTURAL_INTERIOR}. <CELESTIAL_WEATHER_PANORAMA> <OPTICAL_LIGHT_SIGNATURE>",
       "weight": 0.5
     }
   ]

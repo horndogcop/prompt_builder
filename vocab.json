@@ -15001,6 +15001,7 @@
       "weight": 0.817,
       "tags": [
         "cozy",
+        "mediterranean",
         "minimalist",
         "nature",
         "papercraft",
@@ -15270,6 +15271,1509 @@
         "ornate",
         "traditional",
         "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed soldered copper-foil suncatcher",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "cozy",
+        "mediterranean",
+        "pastoral",
+        "stained_glass"
+      ]
+    },
+    {
+      "value": "sun-warmed candle-lit glowing health-potion flask",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "mediterranean",
+        "pastoral",
+        "pixel",
+        "surreal",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass surveyor's transit",
+      "weight": 0.85,
+      "tags": [
+        "architecture",
+        "industrial",
+        "retro",
+        "steampunk",
+        "western"
+      ]
+    },
+    {
+      "value": "moss-covered glowing health-potion flask",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "nature",
+        "pixel",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "iridescent transparent Walkman cassette player",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "retro",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "hand-carved gilded verdigris astrolabe",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "linocut",
+        "ornate",
+        "space",
+        "steampunk",
+        "traditional"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered hand-tooled bento box",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "linocut",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled parchment-wrapped bento box",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "moody",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "pastel-hued hand-felted wire-armature clay maquette",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "anime",
+        "clay",
+        "miniature",
+        "pastel",
+        "stop_motion",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "mist-veiled lacquered bento box",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "culinary",
+        "feudal_japan",
+        "moody"
+      ]
+    },
+    {
+      "value": "brass-trimmed hand-painted pewter figurine",
+      "weight": 0.85,
+      "tags": [
+        "fantasy",
+        "industrial",
+        "miniature",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "candlelit candle-lit origami polyhedron lamp",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "minimalist",
+        "papercraft",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed brass aneroid altimeter",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "norse",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "hand-carved faience scarab amulet",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "egypt",
+        "linocut",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass-fitted finned chrome rocket model",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "pulp",
+        "retro",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "moss-covered stoppered glass tincture bottle",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "medieval",
+        "nature",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed asbestos-lined heat shield",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "retro",
+        "scifi",
+        "steampunk",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta soldered copper-foil suncatcher",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic",
+        "stained_glass"
+      ]
+    },
+    {
+      "value": "candlelit obsidian scrying mirror",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "dark",
+        "gothic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed carved walrus-ivory horn",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "norse"
+      ]
+    },
+    {
+      "value": "iridescent chrome deck with tangled patch cords",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "brass-trimmed finned chrome rocket model",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "pulp",
+        "retro",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "gold-inlaid bakelite cocktail shaker",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "culinary",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "sun-warmed candle-lit soldered copper-foil suncatcher",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "cozy",
+        "gothic",
+        "mediterranean",
+        "pastoral",
+        "stained_glass",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "iridescent hand-felted wire-armature clay maquette",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "clay",
+        "miniature",
+        "stop_motion",
+        "synthwave",
+        "vaporwave",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "salt-weathered gilded carved walrus-ivory horn",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "art_deco",
+        "medieval",
+        "mediterranean",
+        "norse",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "salt-weathered chrome-plated canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "dieselpunk",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "retro",
+        "scifi",
+        "sky",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "candlelit candle-lit soldered copper-foil suncatcher",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "cozy",
+        "gothic",
+        "stained_glass",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered faience scarab amulet",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "egypt",
+        "feudal_japan",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "brass-trimmed weathered pith helmet",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "jungle",
+        "retro",
+        "steampunk",
+        "western"
+      ]
+    },
+    {
+      "value": "sun-warmed wooden abacus",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "pastoral",
+        "retro"
+      ]
+    },
+    {
+      "value": "brass-trimmed chrome-plated finned chrome rocket model",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "dieselpunk",
+        "industrial",
+        "pulp",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "rain-slicked rain-drenched chrome deck with tangled patch cords",
+      "weight": 0.85,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "noir",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "rain-slicked flickering exit sign",
+      "weight": 0.85,
+      "tags": [
+        "cyberpunk",
+        "horror",
+        "liminal",
+        "neon",
+        "noir"
+      ]
+    },
+    {
+      "value": "sun-warmed terracotta soldered copper-foil suncatcher",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "pastoral",
+        "stained_glass"
+      ]
+    },
+    {
+      "value": "hand-carved verdigris astrolabe",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "linocut",
+        "space",
+        "steampunk",
+        "traditional"
+      ]
+    },
+    {
+      "value": "hand-carved terracotta amphora",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "egypt",
+        "linocut",
+        "mediterranean",
+        "traditional"
+      ]
+    },
+    {
+      "value": "sun-warmed candlelit glowing health-potion flask",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "fantasy",
+        "gothic",
+        "medieval",
+        "mediterranean",
+        "pastoral",
+        "pixel",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered terracotta bento box",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "ornate",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "hand-carved hand-tooled faience scarab amulet",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "egypt",
+        "linocut",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass-bound canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "realistic",
+        "retro",
+        "sky",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "moss-covered bioluminescent glowing health-potion flask",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "nature",
+        "pixel",
+        "surreal",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered moss-grown hand-painted pewter figurine",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "miniature",
+        "nature",
+        "organic",
+        "retro"
+      ]
+    },
+    {
+      "value": "ember-lit brass-bound finned chrome rocket model",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "pulp",
+        "retro",
+        "space",
+        "steampunk",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "bioluminescent pressurized titanium sample canister",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "fantasy",
+        "scifi",
+        "space",
+        "underwater"
+      ]
+    },
+    {
+      "value": "moss-covered hand-painted pewter figurine",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "miniature",
+        "nature",
+        "retro"
+      ]
+    },
+    {
+      "value": "salt-weathered canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "sky"
+      ]
+    },
+    {
+      "value": "iridescent pastel-washed wire-armature clay maquette",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "anime",
+        "clay",
+        "miniature",
+        "pastel",
+        "stop_motion",
+        "synthwave",
+        "vaporwave",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "iridescent chrome-plated finned chrome rocket model",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "dieselpunk",
+        "industrial",
+        "pulp",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "sun-warmed hand-tooled bento box",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled dented enamel storm lantern",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "apocalyptic",
+        "feudal_japan",
+        "moody",
+        "noir"
+      ]
+    },
+    {
+      "value": "candlelit soldered copper-foil suncatcher",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "cozy",
+        "gothic",
+        "stained_glass",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta amphora",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "egypt",
+        "mediterranean",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "brass-trimmed wooden abacus",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "bioluminescent iridescent pressurized titanium sample canister",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "biopunk",
+        "fantasy",
+        "scifi",
+        "space",
+        "synthwave",
+        "underwater",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "mist-veiled candle-lit bento box",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "moody",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered lacquered bento box",
+      "weight": 0.85,
+      "tags": [
+        "culinary",
+        "feudal_japan",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "candlelit sun-warmed origami polyhedron lamp",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "minimalist",
+        "nature",
+        "papercraft",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit illuminated vellum grimoire",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "medieval",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "bioluminescent moss-grown hand-painted pewter figurine",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "miniature",
+        "organic",
+        "retro",
+        "underwater"
+      ]
+    },
+    {
+      "value": "hand-carved gilded carved walrus-ivory horn",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "art_deco",
+        "linocut",
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "ember-lit brass-bound canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "realistic",
+        "retro",
+        "sky",
+        "steampunk",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "gold-inlaid velvet-draped illuminated vellum grimoire",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "fashion",
+        "gothic",
+        "medieval",
+        "noir",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "iridescent wire-armature clay maquette",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "clay",
+        "stop_motion",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "candlelit candle-lit pop-up paper diorama book",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "papercraft",
+        "whimsical",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit hand-tooled bento box",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "linocut",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid carved walrus-ivory horn",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "art_deco",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "frost-rimed dented enamel storm lantern",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "apocalyptic",
+        "arctic",
+        "noir",
+        "norse"
+      ]
+    },
+    {
+      "value": "brass-trimmed holographic transparent Walkman cassette player",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "retro",
+        "scifi",
+        "steampunk",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered gilded verdigris astrolabe",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "feudal_japan",
+        "ornate",
+        "space",
+        "steampunk",
+        "traditional"
+      ]
+    },
+    {
+      "value": "ember-lit asbestos-lined heat shield",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "industrial",
+        "scifi",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "gold-inlaid gilded verdigris astrolabe",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "ornate",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "gold-inlaid terracotta bakelite cocktail shaker",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "ornate",
+        "pastoral",
+        "retro"
+      ]
+    },
+    {
+      "value": "salt-weathered carved walrus-ivory horn",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "brass-trimmed transparent Walkman cassette player",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "retro",
+        "steampunk",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "rain-slicked velvet-draped illuminated vellum grimoire",
+      "weight": 0.85,
+      "tags": [
+        "art_deco",
+        "cyberpunk",
+        "fashion",
+        "gothic",
+        "medieval",
+        "neon",
+        "noir",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit candle-lit glowing health-potion flask",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "pixel",
+        "surreal",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "pastel-hued candle-lit pop-up paper diorama book",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "gothic",
+        "papercraft",
+        "pastel",
+        "whimsical",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta bento box",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "salt-weathered sun-warmed bento box",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "mist-veiled brass aneroid altimeter",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "feudal_japan",
+        "moody",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "sand-dusted beveled hand-mirror",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "desert",
+        "egypt",
+        "fashion",
+        "portrait",
+        "western"
+      ]
+    },
+    {
+      "value": "sun-warmed glazed ceramic olive bowl",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "sand-dusted brass surveyor's transit",
+      "weight": 0.85,
+      "tags": [
+        "architecture",
+        "desert",
+        "egypt",
+        "industrial",
+        "western"
+      ]
+    },
+    {
+      "value": "candlelit sourdough boule dusted with rye flour",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "gothic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sand-dusted ember-lit brass surveyor's transit",
+      "weight": 0.85,
+      "tags": [
+        "architecture",
+        "dark",
+        "desert",
+        "egypt",
+        "industrial",
+        "volcanic",
+        "western"
+      ]
+    },
+    {
+      "value": "salt-weathered beveled hand-mirror",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "fashion",
+        "mediterranean",
+        "norse",
+        "portrait",
+        "realistic"
+      ]
+    },
+    {
+      "value": "gold-inlaid parchment-wrapped bento box",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit terracotta bakelite cocktail shaker",
+      "weight": 0.85,
+      "tags": [
+        "art_deco",
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "pastoral",
+        "retro",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit origami polyhedron lamp",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "minimalist",
+        "papercraft",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "iridescent holographic transparent Walkman cassette player",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "retro",
+        "scifi",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "candlelit parchment-wrapped bento box",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed chrome-plated canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "dieselpunk",
+        "industrial",
+        "realistic",
+        "retro",
+        "scifi",
+        "sky",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "ember-lit beveled hand-mirror",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "dark",
+        "fashion",
+        "industrial",
+        "portrait",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "mist-veiled terracotta bento box",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass-bound finned chrome rocket model",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "pulp",
+        "retro",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta bakelite cocktail shaker",
+      "weight": 0.85,
+      "tags": [
+        "art_deco",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "gold-inlaid hand-tooled faience scarab amulet",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "egypt",
+        "linocut",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "gold-inlaid gilded carved walrus-ivory horn",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "art_deco",
+        "medieval",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass-fitted canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "realistic",
+        "retro",
+        "sky",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "candlelit stoppered glass tincture bottle",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "gothic",
+        "medieval",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered brass-bound canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "retro",
+        "sky",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "rain-slicked chrome deck with tangled patch cords",
+      "weight": 0.85,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "noir",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "ember-lit brass-fitted canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "realistic",
+        "retro",
+        "sky",
+        "steampunk",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "sand-dusted carved bone compass",
+      "weight": 0.85,
+      "tags": [
+        "arctic",
+        "desert",
+        "egypt",
+        "norse",
+        "western"
+      ]
+    },
+    {
+      "value": "gold-inlaid candle-lit bento box",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved candle-lit bento box",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "linocut",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed ember-lit finned chrome rocket model",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "pulp",
+        "retro",
+        "space",
+        "steampunk",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "frost-rimed gilded carved walrus-ivory horn",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "art_deco",
+        "medieval",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent hand-painted pewter figurine",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "fantasy",
+        "miniature",
+        "retro",
+        "underwater"
+      ]
+    },
+    {
+      "value": "mist-veiled beveled hand-mirror",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "art_nouveau",
+        "fashion",
+        "feudal_japan",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "salt-weathered brass-fitted canvas altitude windsock",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "retro",
+        "sky",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "ember-lit obsidian scrying mirror",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "gothic",
+        "industrial",
+        "volcanic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid beveled hand-mirror",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "art_nouveau",
+        "fashion",
+        "ornate",
+        "portrait"
+      ]
+    },
+    {
+      "value": "brass-trimmed verdigris astrolabe",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "industrial",
+        "retro",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass aneroid altimeter",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "industrial",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "mist-veiled parchment-wrapped illuminated vellum grimoire",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "art_deco",
+        "cozy",
+        "fashion",
+        "feudal_japan",
+        "gothic",
+        "medieval",
+        "moody",
+        "noir",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "pastel-hued pastel-washed wire-armature clay maquette",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "anime",
+        "clay",
+        "miniature",
+        "pastel",
+        "stop_motion",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "sun-warmed candle-lit origami polyhedron lamp",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "mediterranean",
+        "minimalist",
+        "papercraft",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "ember-lit brass-fitted finned chrome rocket model",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "pulp",
+        "retro",
+        "space",
+        "steampunk",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "candlelit terracotta bento box",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "iridescent rain-drenched chrome deck with tangled patch cords",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "neon",
+        "noir",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "sun-warmed sourdough boule dusted with rye flour",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "pastoral"
       ]
     }
   ],
@@ -46949,6 +48453,1158 @@
         "norse",
         "pastoral",
         "volcanic"
+      ]
+    },
+    {
+      "value": "gold-inlaid hand-tooled clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "art_deco",
+        "linocut",
+        "mediterranean",
+        "norse",
+        "ornate",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "hand-carved frost-kissed clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "linocut",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "brass-trimmed soot-blackened armored steam-driven railcar",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "retro",
+        "steampunk",
+        "volcanic",
+        "western"
+      ]
+    },
+    {
+      "value": "iridescent holographic chrome-finned 1950s atomic rocket",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "pulp",
+        "retro",
+        "scifi",
+        "space",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "mist-veiled rusted iron trawler moored in thick harbor fog",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "dark",
+        "feudal_japan",
+        "industrial",
+        "moody",
+        "noir"
+      ]
+    },
+    {
+      "value": "salt-weathered clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "pastel-hued chrome-plated single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "anime",
+        "cozy",
+        "pastel",
+        "pastoral",
+        "retro",
+        "scifi",
+        "space",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "moss-covered sun-dappled single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "nature",
+        "pastoral",
+        "retro"
+      ]
+    },
+    {
+      "value": "sand-dusted ember-lit armored steam-driven railcar",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "desert",
+        "dieselpunk",
+        "egypt",
+        "industrial",
+        "retro",
+        "steampunk",
+        "volcanic",
+        "western"
+      ]
+    },
+    {
+      "value": "gold-inlaid parchment-wrapped clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "art_deco",
+        "cozy",
+        "feudal_japan",
+        "norse",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered pastel vintage Vespa scooter parked on cobblestones",
+      "weight": 0.85,
+      "tags": [
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "hand-carved weathered clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "linocut",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "mist-veiled frost-rimed clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "feudal_japan",
+        "moody",
+        "norse"
+      ]
+    },
+    {
+      "value": "gold-inlaid frost-rimed clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "art_deco",
+        "moody",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "ember-lit frost-rimed rusted iron trawler moored in thick harbor fog",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "dark",
+        "industrial",
+        "moody",
+        "noir",
+        "norse",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "sun-warmed pastel vintage Vespa scooter parked on cobblestones",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "pastel",
+        "pastoral",
+        "retro"
+      ]
+    },
+    {
+      "value": "candlelit chrome-plated single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "anime",
+        "cozy",
+        "gothic",
+        "pastoral",
+        "retro",
+        "scifi",
+        "space",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered sun-warmed single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "nature",
+        "pastoral",
+        "retro"
+      ]
+    },
+    {
+      "value": "rain-slicked rain-streaked hover-coupe",
+      "weight": 0.85,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "noir",
+        "scifi"
+      ]
+    },
+    {
+      "value": "frost-rimed hand-carved clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "linocut",
+        "moody",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "sun-warmed chrome-plated single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "anime",
+        "cozy",
+        "mediterranean",
+        "pastoral",
+        "retro",
+        "scifi",
+        "space"
+      ]
+    },
+    {
+      "value": "salt-weathered hand-carved clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "linocut",
+        "mediterranean",
+        "moody",
+        "norse",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "candlelit sun-warmed single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "gothic",
+        "nature",
+        "pastoral",
+        "retro",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "pastel-hued pastel-washed pastel vintage Vespa scooter parked on cobblestones",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "mediterranean",
+        "pastel",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "sun-warmed weathered clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "mist-veiled frost-kissed clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered hand-tooled clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "norse",
+        "ornate",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "mist-veiled pastel-tinted clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "anime",
+        "arctic",
+        "cozy",
+        "feudal_japan",
+        "moody",
+        "norse",
+        "pastel",
+        "whimsical",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "pastel-hued moss-grown single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "nature",
+        "organic",
+        "pastel",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "salt-weathered pastel-tinted clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "anime",
+        "arctic",
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "whimsical",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered parchment-wrapped clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "cozy",
+        "feudal_japan",
+        "norse",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass-bound riveted brass-and-canvas airship",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "retro",
+        "sky",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "ember-lit rusted iron trawler moored in thick harbor fog",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "industrial",
+        "moody",
+        "noir",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "pastel-hued terracotta single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "pastel",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "pastel-hued single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "pastel",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "brass-trimmed rusted iron trawler moored in thick harbor fog",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "industrial",
+        "moody",
+        "noir",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass-bound armored steam-driven railcar",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "retro",
+        "steampunk",
+        "western"
+      ]
+    },
+    {
+      "value": "salt-weathered weathered clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "sand-dusted brass-bound armored steam-driven railcar",
+      "weight": 0.85,
+      "tags": [
+        "desert",
+        "dieselpunk",
+        "egypt",
+        "industrial",
+        "retro",
+        "steampunk",
+        "western"
+      ]
+    },
+    {
+      "value": "brass-trimmed ember-lit armored steam-driven railcar",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "retro",
+        "steampunk",
+        "volcanic",
+        "western"
+      ]
+    },
+    {
+      "value": "iridescent chrome-plated single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "anime",
+        "cozy",
+        "pastoral",
+        "retro",
+        "scifi",
+        "space",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "brass-trimmed sun-warmed single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "industrial",
+        "nature",
+        "pastoral",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "salt-weathered frost-kissed rusted iron trawler moored in thick harbor fog",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "dark",
+        "industrial",
+        "mediterranean",
+        "moody",
+        "noir",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "hand-carved frost-rimed clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "linocut",
+        "moody",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass-fitted riveted brass-and-canvas airship",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "retro",
+        "sky",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "candlelit sun-dappled single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "gothic",
+        "nature",
+        "pastoral",
+        "retro",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed terracotta single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "pastoral",
+        "retro"
+      ]
+    },
+    {
+      "value": "gold-inlaid frost-kissed clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "art_deco",
+        "mediterranean",
+        "norse",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "brass-trimmed riveted brass-and-canvas airship",
+      "weight": 0.85,
+      "tags": [
+        "dieselpunk",
+        "industrial",
+        "retro",
+        "sky",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "brass-trimmed moss-grown single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "industrial",
+        "nature",
+        "organic",
+        "pastoral",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered pastel-tinted clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "anime",
+        "arctic",
+        "cozy",
+        "feudal_japan",
+        "norse",
+        "ornate",
+        "pastel",
+        "traditional",
+        "whimsical",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered mist-shrouded clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "rain-slicked rusted iron trawler moored in thick harbor fog",
+      "weight": 0.85,
+      "tags": [
+        "cyberpunk",
+        "dark",
+        "industrial",
+        "moody",
+        "neon",
+        "noir"
+      ]
+    },
+    {
+      "value": "brass-trimmed holographic chrome-finned 1950s atomic rocket",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "pulp",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "candlelit moss-grown single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "nature",
+        "organic",
+        "pastoral",
+        "retro",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "art_deco",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "candlelit mist-shrouded clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "moody",
+        "nature",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit bioluminescent wooden fishing skiff",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "mediterranean",
+        "surreal",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit weathered wooden fishing skiff",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "mediterranean",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed hand-tooled clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "linocut",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "mist-veiled hand-tooled clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "moody",
+        "norse",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "salt-weathered pastel-washed pastel vintage Vespa scooter parked on cobblestones",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "brass-trimmed chrome-plated rain-streaked hover-coupe",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "industrial",
+        "noir",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "brass-trimmed chrome-finned 1950s atomic rocket",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "pulp",
+        "retro",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "sun-warmed hand-tooled clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "cozy",
+        "linocut",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "salt-weathered frost-rimed rusted iron trawler moored in thick harbor fog",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "dark",
+        "industrial",
+        "mediterranean",
+        "moody",
+        "noir",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "frost-rimed parchment-wrapped clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "feudal_japan",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "iridescent chrome-plated rain-streaked hover-coupe",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "noir",
+        "retro",
+        "scifi",
+        "space",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "brass-trimmed terracotta single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "culinary",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "sun-warmed moss-grown single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "organic",
+        "pastoral",
+        "retro"
+      ]
+    },
+    {
+      "value": "sun-warmed parchment-wrapped clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "arctic",
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "ember-lit brass-bound armored steam-driven railcar",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "retro",
+        "steampunk",
+        "volcanic",
+        "western"
+      ]
+    },
+    {
+      "value": "brass-trimmed sun-dappled single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "cozy",
+        "industrial",
+        "nature",
+        "pastoral",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "candlelit terracotta single-car rural commuter train crossing a green valley",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "pastoral",
+        "retro",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved hand-tooled clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "linocut",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "rain-slicked chrome-plated rain-streaked hover-coupe",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "neon",
+        "noir",
+        "retro",
+        "scifi",
+        "space"
+      ]
+    },
+    {
+      "value": "brass-trimmed pastel-washed pastel vintage Vespa scooter parked on cobblestones",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "industrial",
+        "mediterranean",
+        "pastel",
+        "retro",
+        "steampunk",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "brass-trimmed frost-rimed rusted iron trawler moored in thick harbor fog",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "dark",
+        "industrial",
+        "moody",
+        "noir",
+        "norse",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "sun-warmed frost-kissed clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "ember-lit soot-blackened armored steam-driven railcar",
+      "weight": 0.85,
+      "tags": [
+        "dark",
+        "dieselpunk",
+        "industrial",
+        "volcanic",
+        "western"
+      ]
+    },
+    {
+      "value": "gold-inlaid weathered clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "ancient",
+        "arctic",
+        "art_deco",
+        "mediterranean",
+        "norse",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "moss-covered mist-shrouded clinker-built Viking longship",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "feudal_japan",
+        "moody",
+        "nature",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sand-dusted armored steam-driven railcar",
+      "weight": 0.85,
+      "tags": [
+        "desert",
+        "dieselpunk",
+        "egypt",
+        "industrial",
+        "western"
       ]
     }
   ],
@@ -91680,6 +94336,261 @@
         "vaporwave",
         "whimsical"
       ]
+    },
+    {
+      "value": "moss-covered creamy Petzval swirly-bokeh edge falloff",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "botanical",
+        "fantasy",
+        "nature",
+        "portrait",
+        "retro"
+      ]
+    },
+    {
+      "value": "brass-trimmed crisp pixel-perfect nearest-neighbor edges",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "pixel",
+        "retro",
+        "steampunk",
+        "stylized"
+      ]
+    },
+    {
+      "value": "frost-rimed salt-weathered crisp pixel-perfect nearest-neighbor edges",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "pixel",
+        "realistic",
+        "retro",
+        "stylized"
+      ]
+    },
+    {
+      "value": "gold-inlaid wet-plate collodion silver-nitrate edge tarnish",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "ancient",
+        "art_deco",
+        "gothic",
+        "ornate",
+        "western"
+      ]
+    },
+    {
+      "value": "iridescent VHS chromatic aberration scanlines",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "liminal",
+        "retro",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "iridescent subsurface waxy translucency glow",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "biopunk",
+        "clay",
+        "stop_motion",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered tilt-shift selective miniature focal plane",
+      "weight": 0.85,
+      "tags": [
+        "clay",
+        "feudal_japan",
+        "isometric",
+        "miniature",
+        "ornate",
+        "photo",
+        "traditional"
+      ]
+    },
+    {
+      "value": "pastel-hued delicate prism rainbow caustics",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "pastel",
+        "photo",
+        "stained_glass",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "brass-trimmed salt-weathered crisp pixel-perfect nearest-neighbor edges",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "mediterranean",
+        "norse",
+        "pixel",
+        "realistic",
+        "retro",
+        "steampunk",
+        "stylized"
+      ]
+    },
+    {
+      "value": "pastel-hued hand-inked watercolor pigment granulation",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "painterly",
+        "pastel",
+        "pastoral",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "hand-carved hand-inked watercolor pigment granulation",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "linocut",
+        "painterly",
+        "pastel",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "rain-slicked rain-drenched subtle anamorphic horizontal cyan lens flare",
+      "weight": 0.85,
+      "tags": [
+        "cinematic",
+        "cyberpunk",
+        "neon",
+        "noir",
+        "scifi"
+      ]
+    },
+    {
+      "value": "brass-trimmed creamy Petzval swirly-bokeh edge falloff",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "botanical",
+        "industrial",
+        "portrait",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "rain-slicked subtle anamorphic horizontal cyan lens flare",
+      "weight": 0.85,
+      "tags": [
+        "cinematic",
+        "cyberpunk",
+        "neon",
+        "noir",
+        "scifi"
+      ]
+    },
+    {
+      "value": "rain-slicked tilt-shift selective miniature focal plane",
+      "weight": 0.85,
+      "tags": [
+        "clay",
+        "cyberpunk",
+        "isometric",
+        "miniature",
+        "neon",
+        "noir",
+        "photo"
+      ]
+    },
+    {
+      "value": "candlelit wet-plate collodion silver-nitrate edge tarnish",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "ancient",
+        "cozy",
+        "gothic",
+        "western",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "bioluminescent subsurface waxy translucency glow",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "biopunk",
+        "clay",
+        "fantasy",
+        "stop_motion",
+        "underwater"
+      ]
+    },
+    {
+      "value": "hand-carved wet-plate collodion silver-nitrate edge tarnish",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "ancient",
+        "gothic",
+        "linocut",
+        "traditional",
+        "western"
+      ]
+    },
+    {
+      "value": "sun-warmed salt-weathered crisp pixel-perfect nearest-neighbor edges",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "pixel",
+        "realistic",
+        "retro",
+        "stylized"
+      ]
+    },
+    {
+      "value": "mist-veiled authentic 35mm film halation glow around highlights",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "feudal_japan",
+        "moody",
+        "photo",
+        "retro"
+      ]
+    },
+    {
+      "value": "brass-trimmed VHS chromatic aberration scanlines",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "liminal",
+        "retro",
+        "steampunk",
+        "synthwave",
+        "vaporwave"
+      ]
     }
   ],
   "CROWD_OR_GROUP": [
@@ -95862,6 +98773,848 @@
         "retro",
         "steampunk",
         "underwater"
+      ]
+    },
+    {
+      "value": "brass-trimmed weathered tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "iridescent rain-drenched synthesizer deck with glowing pads",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "modern",
+        "neon",
+        "noir",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "hand-carved velvet-lined carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "fashion",
+        "gothic",
+        "linocut",
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled hand-carved shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "linocut",
+        "moody",
+        "traditional"
+      ]
+    },
+    {
+      "value": "candlelit gilded illuminated parchment grimoire with brass clasps",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "gothic",
+        "medieval",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered hand-carved wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "nature",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "iridescent holographic analog reel-to-reel tape recorder",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "liminal",
+        "retro",
+        "scifi",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "salt-weathered carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "gothic",
+        "medieval",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed analog reel-to-reel tape recorder",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "industrial",
+        "liminal",
+        "retro",
+        "steampunk",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "frost-rimed weathered carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "gothic",
+        "medieval",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved sun-warmed shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "linocut",
+        "moody",
+        "nature",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "frost-rimed carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "gothic",
+        "medieval",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed chrome-plated tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "industrial",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "bioluminescent chrome-plated tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "biopunk",
+        "fantasy",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "sun-warmed mist-shrouded shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "nature",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "iridescent chrome-plated tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "synthwave",
+        "underwater",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "brass-trimmed tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "industrial",
+        "retro",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "sun-warmed vine-entwined pastel ceramic ocarina",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "pastel",
+        "pastoral",
+        "solarpunk",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "brass-trimmed iridescent analog reel-to-reel tape recorder",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "industrial",
+        "liminal",
+        "retro",
+        "scifi",
+        "steampunk",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "candlelit gilded carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "gothic",
+        "medieval",
+        "norse",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed weathered tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "bioluminescent tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "biopunk",
+        "fantasy",
+        "retro",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "brass-trimmed iridescent tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "industrial",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "synthwave",
+        "underwater",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "sun-warmed hand-carved wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "nature",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "hand-carved gilded illuminated parchment grimoire with brass clasps",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "gothic",
+        "linocut",
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid gilded carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "gothic",
+        "medieval",
+        "norse",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid illuminated parchment grimoire with brass clasps",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "gothic",
+        "medieval",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered velvet-lined carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "fashion",
+        "feudal_japan",
+        "gothic",
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered weathered tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "analog_photo",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "hand-carved gilded carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "gothic",
+        "linocut",
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed gilded carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "art_deco",
+        "gothic",
+        "medieval",
+        "norse",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered lacquered shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "feudal_japan",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "sun-warmed pastel ceramic ocarina",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "pastel",
+        "pastoral",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "candlelit illuminated parchment grimoire with brass clasps",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "medieval",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "iridescent holographic synthesizer deck with glowing pads",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "modern",
+        "neon",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "brass-trimmed holographic analog reel-to-reel tape recorder",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "industrial",
+        "liminal",
+        "retro",
+        "scifi",
+        "steampunk",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "hand-carved lacquered shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "linocut",
+        "traditional"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered gilded illuminated parchment grimoire with brass clasps",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "feudal_japan",
+        "gothic",
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved sun-warmed wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "linocut",
+        "nature",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "sun-warmed hand-tooled wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "linocut",
+        "mediterranean",
+        "nature",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "pastel-hued pastel ceramic ocarina",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "fantasy",
+        "pastel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "rain-slicked rain-drenched synthesizer deck with glowing pads",
+      "weight": 0.85,
+      "tags": [
+        "cyberpunk",
+        "modern",
+        "neon",
+        "noir",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "brass-trimmed brass astrolabe engraved with zodiacal rings",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "industrial",
+        "ornate",
+        "retro",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "mist-veiled lacquered shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "cozy",
+        "feudal_japan",
+        "moody",
+        "traditional"
+      ]
+    },
+    {
+      "value": "moss-covered candle-lit wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "nature",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved candle-lit wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "gothic",
+        "linocut",
+        "nature",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed weathered tarnished silver sextant in a velvet case",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "hand-carved brass astrolabe engraved with zodiacal rings",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "linocut",
+        "ornate",
+        "space",
+        "steampunk",
+        "traditional"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered candle-lit wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "nature",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit hand-carved wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "nature",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit vine-entwined pastel ceramic ocarina",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "pastel",
+        "solarpunk",
+        "whimsical",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "rain-slicked holographic synthesizer deck with glowing pads",
+      "weight": 0.85,
+      "tags": [
+        "cyberpunk",
+        "modern",
+        "neon",
+        "noir",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "gold-inlaid hand-carved shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "feudal_japan",
+        "linocut",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered illuminated parchment grimoire with brass clasps",
+      "weight": 0.85,
+      "tags": [
+        "feudal_japan",
+        "gothic",
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed velvet-lined carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "art_deco",
+        "fashion",
+        "gothic",
+        "medieval",
+        "norse",
+        "ornate",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed lacquered shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "moss-covered pastel ceramic ocarina",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "nature",
+        "pastel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered gilded carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "feudal_japan",
+        "gothic",
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered hand-tooled wooden shepherd's flute",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "linocut",
+        "nature",
+        "ornate",
+        "pastoral",
+        "traditional"
+      ]
+    },
+    {
+      "value": "candlelit carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "medieval",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed weathered carved bone hurdy-gurdy",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "gothic",
+        "medieval",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit hand-carved shamisen with silk tassels",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "linocut",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered bioluminescent spore-filled glass terrarium",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "nature",
+        "organic",
+        "solarpunk"
       ]
     }
   ],
@@ -181811,6 +185564,1409 @@
         "organic",
         "realistic"
       ]
+    },
+    {
+      "value": "frost-rimed pastel-washed sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "anime",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "mist-veiled brass-fitted verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "dieselpunk",
+        "feudal_japan",
+        "industrial",
+        "moody",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed parchment-wrapped flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved brass-fitted verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "dieselpunk",
+        "feudal_japan",
+        "industrial",
+        "linocut",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed salt-weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "moss-covered moss-grown salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "sun-warmed moss-grown velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "candlelit parchment-wrapped craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "macro",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered terracotta verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "ornate",
+        "pastoral",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed pastel-washed sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "steampunk",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "candlelit candle-lit salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "salt-weathered weathered salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "sun-warmed salt-weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "pastoral",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "gold-inlaid gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled parchment-wrapped verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "moody",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed moss-grown salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "sun-warmed pastel-washed sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "pastoral",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "sun-warmed weathered salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "salt-weathered frost-rimed frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "gothic",
+        "mediterranean",
+        "moody",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "mist-veiled gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered terracotta salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "traditional"
+      ]
+    },
+    {
+      "value": "ember-lit bioluminescent verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "dark",
+        "industrial",
+        "steampunk",
+        "surreal",
+        "underwater",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "salt-weathered kelp-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic",
+        "underwater"
+      ]
+    },
+    {
+      "value": "moss-covered moss-grown velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "nature",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "brass-trimmed chrome-plated carbon fiber reflecting neon glyphs",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "industrial",
+        "modern",
+        "neon",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "candlelit frost-rimed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed terracotta salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "salt-weathered frost-rimed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "sun-warmed terracotta salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "gold-inlaid verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "industrial",
+        "ornate",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "pastel-hued weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "candlelit frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed kelp-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "biopunk",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "underwater"
+      ]
+    },
+    {
+      "value": "candlelit parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed candle-lit salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled sun-warmed verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "moody",
+        "nature",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered candle-lit salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "iridescent chrome-plated carbon fiber reflecting neon glyphs",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "modern",
+        "neon",
+        "retro",
+        "scifi",
+        "space",
+        "synthwave",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "sun-warmed kelp-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "cozy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "underwater"
+      ]
+    },
+    {
+      "value": "mist-veiled parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered frost-rimed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "botanical",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "salt-weathered parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed sun-warmed verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "nature",
+        "pastoral",
+        "retro",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic"
+      ]
+    },
+    {
+      "value": "candlelit frost-rimed frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "gothic",
+        "moody",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "bioluminescent moss-grown velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "nature",
+        "organic",
+        "pastoral",
+        "underwater"
+      ]
+    },
+    {
+      "value": "brass-trimmed bioluminescent verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "industrial",
+        "retro",
+        "steampunk",
+        "surreal",
+        "underwater"
+      ]
+    },
+    {
+      "value": "frost-rimed weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "candlelit gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed frost-rimed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "salt-weathered salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "mist-veiled parchment-wrapped craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "macro",
+        "moody",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered weathered frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "gothic",
+        "mediterranean",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "frost-rimed weathered salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "moss-covered weathered salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "pastel-hued terracotta sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "pastel",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "hand-carved parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed brass-fitted verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "dieselpunk",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit parchment-wrapped verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "industrial",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "bioluminescent velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "nature",
+        "pastoral",
+        "underwater"
+      ]
+    },
+    {
+      "value": "gold-inlaid bioluminescent verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "biopunk",
+        "industrial",
+        "ornate",
+        "steampunk",
+        "surreal",
+        "underwater"
+      ]
+    },
+    {
+      "value": "frost-rimed weathered frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "gothic",
+        "mediterranean",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "bioluminescent brass-fitted verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "cozy",
+        "dieselpunk",
+        "fantasy",
+        "feudal_japan",
+        "industrial",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved bioluminescent verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "industrial",
+        "linocut",
+        "steampunk",
+        "surreal",
+        "traditional",
+        "underwater"
+      ]
+    },
+    {
+      "value": "pastel-hued salt-weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "moss-covered candle-lit salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed parchment-wrapped verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled frost-rimed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "candlelit parchment-wrapped flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered kelp-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "underwater"
+      ]
+    },
+    {
+      "value": "hand-carved parchment-wrapped flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered parchment-wrapped verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "ornate",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "feudal_japan",
+        "gothic",
+        "moody",
+        "norse"
+      ]
+    },
+    {
+      "value": "bioluminescent terracotta verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "salt-weathered moss-grown salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "mist-veiled frost-rimed frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "feudal_japan",
+        "gothic",
+        "moody",
+        "norse"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed terracotta verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "retro",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit sun-warmed verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "industrial",
+        "nature",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed terracotta sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "culinary",
+        "industrial",
+        "mediterranean",
+        "pastel",
+        "pastoral",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "sun-warmed weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "pastoral",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "sun-warmed frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
     }
   ],
   "HIDDEN_MOTIF": [
@@ -196799,6 +201955,568 @@
         "pastel",
         "solarpunk"
       ]
+    },
+    {
+      "value": "hand-carved parchment-wrapped papyrus reeds and blue lotus blooms along a quiet riverbank",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "cozy",
+        "egypt",
+        "feudal_japan",
+        "linocut",
+        "nature",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed sun-dappled ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "cozy",
+        "fantasy",
+        "jungle",
+        "mediterranean",
+        "nature",
+        "pastoral",
+        "sky",
+        "space"
+      ]
+    },
+    {
+      "value": "mist-veiled parchment-wrapped papyrus reeds and blue lotus blooms along a quiet riverbank",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "botanical",
+        "cozy",
+        "egypt",
+        "feudal_japan",
+        "moody",
+        "nature",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "bioluminescent moss-grown ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "jungle",
+        "organic",
+        "underwater"
+      ]
+    },
+    {
+      "value": "moss-covered dew-beaded maidenhair ferns unfurling beside mossy stones",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "macro",
+        "nature",
+        "organic"
+      ]
+    },
+    {
+      "value": "moss-covered giant jewel-toned monstera leaves glistening after a downpour",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "jungle",
+        "nature",
+        "organic",
+        "photo"
+      ]
+    },
+    {
+      "value": "pastel-hued gnarled ancient wisteria vines heavy with violet blossoms",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "feudal_japan",
+        "pastel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "moss-covered papyrus reeds and blue lotus blooms along a quiet riverbank",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "egypt",
+        "fantasy",
+        "nature"
+      ]
+    },
+    {
+      "value": "moss-covered sun-dappled ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "cozy",
+        "fantasy",
+        "jungle",
+        "nature",
+        "pastoral",
+        "sky",
+        "space"
+      ]
+    },
+    {
+      "value": "mist-veiled gnarled ancient wisteria vines heavy with violet blossoms",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "anime",
+        "botanical",
+        "feudal_japan",
+        "moody",
+        "pastel"
+      ]
+    },
+    {
+      "value": "bioluminescent starlit ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "fantasy",
+        "jungle",
+        "sky",
+        "space",
+        "underwater"
+      ]
+    },
+    {
+      "value": "moss-covered salt-weathered pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic",
+        "surreal",
+        "underwater"
+      ]
+    },
+    {
+      "value": "moss-covered wind-sculpted alpine dwarf pines clinging to granite ledges",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "botanical",
+        "fantasy",
+        "nature",
+        "realistic"
+      ]
+    },
+    {
+      "value": "candlelit sun-dappled ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "jungle",
+        "nature",
+        "pastoral",
+        "sky",
+        "space",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit sun-warmed dew-beaded maidenhair ferns unfurling beside mossy stones",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "gothic",
+        "macro",
+        "nature",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered gnarled ancient wisteria vines heavy with violet blossoms",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "feudal_japan",
+        "ornate",
+        "pastel",
+        "traditional"
+      ]
+    },
+    {
+      "value": "salt-weathered candle-lit pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "gothic",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered starlit ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "fantasy",
+        "jungle",
+        "nature",
+        "sky",
+        "space"
+      ]
+    },
+    {
+      "value": "candlelit terracotta pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "gothic",
+        "mediterranean",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered wind-sculpted alpine dwarf pines clinging to granite ledges",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "botanical",
+        "mediterranean",
+        "nature",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "sand-dusted papyrus reeds and blue lotus blooms along a quiet riverbank",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "desert",
+        "egypt",
+        "nature",
+        "western"
+      ]
+    },
+    {
+      "value": "moss-covered moss-grown ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "jungle",
+        "nature",
+        "organic"
+      ]
+    },
+    {
+      "value": "candlelit parchment-wrapped papyrus reeds and blue lotus blooms along a quiet riverbank",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "cozy",
+        "egypt",
+        "feudal_japan",
+        "gothic",
+        "nature",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed candle-lit pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "gothic",
+        "mediterranean",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid papyrus reeds and blue lotus blooms along a quiet riverbank",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "botanical",
+        "egypt",
+        "nature",
+        "ornate"
+      ]
+    },
+    {
+      "value": "moss-covered gnarled ancient wisteria vines heavy with violet blossoms",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "fantasy",
+        "feudal_japan",
+        "nature",
+        "pastel"
+      ]
+    },
+    {
+      "value": "moss-covered candle-lit pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved papyrus reeds and blue lotus blooms along a quiet riverbank",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "egypt",
+        "linocut",
+        "nature",
+        "traditional"
+      ]
+    },
+    {
+      "value": "mist-veiled ash-dusted ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "apocalyptic",
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "fantasy",
+        "feudal_japan",
+        "jungle",
+        "moody",
+        "sky",
+        "space",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered mist-shrouded wind-sculpted alpine dwarf pines clinging to granite ledges",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "botanical",
+        "feudal_japan",
+        "moody",
+        "nature",
+        "ornate",
+        "realistic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "moss-covered ash-dusted ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "apocalyptic",
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "fantasy",
+        "jungle",
+        "moody",
+        "nature",
+        "sky",
+        "space",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "sun-warmed lacquered ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "cozy",
+        "fantasy",
+        "feudal_japan",
+        "jungle",
+        "mediterranean",
+        "nature",
+        "ornate",
+        "pastoral",
+        "sky",
+        "space",
+        "traditional"
+      ]
+    },
+    {
+      "value": "sun-warmed terracotta pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "mediterranean",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "frost-rimed salt-weathered pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "biopunk",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic",
+        "surreal",
+        "underwater"
+      ]
+    },
+    {
+      "value": "bioluminescent salt-weathered pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic",
+        "surreal",
+        "underwater"
+      ]
+    },
+    {
+      "value": "bioluminescent ash-dusted ghost-orchids pulsing softly in the dark",
+      "weight": 0.85,
+      "tags": [
+        "apocalyptic",
+        "biopunk",
+        "botanical",
+        "cinematic",
+        "fantasy",
+        "jungle",
+        "moody",
+        "sky",
+        "space",
+        "underwater",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "frost-rimed wind-sculpted alpine dwarf pines clinging to granite ledges",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "botanical",
+        "nature",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "moss-covered terracotta pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "sun-warmed salt-weathered pots overflowing with cascading geraniums and basil",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic",
+        "surreal",
+        "underwater"
+      ]
+    },
+    {
+      "value": "gold-inlaid parchment-wrapped papyrus reeds and blue lotus blooms along a quiet riverbank",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "botanical",
+        "cozy",
+        "egypt",
+        "feudal_japan",
+        "nature",
+        "ornate",
+        "witchcraft"
+      ]
     }
   ],
   "ARCTIC_DETAIL": [
@@ -204626,6 +210344,1721 @@
         "retro",
         "scifi",
         "space"
+      ]
+    },
+    {
+      "value": "pastel-hued pastel-washed sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered gilded craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "feudal_japan",
+        "macro",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "hand-carved parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered sun-warmed frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "nature",
+        "norse",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "pastel-hued sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "mediterranean",
+        "pastel",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered sun-warmed verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "nature",
+        "ornate",
+        "pastoral",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed terracotta verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "retro",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed chrome-plated carbon fiber reflecting neon glyphs",
+      "weight": 0.85,
+      "tags": [
+        "3d",
+        "cyberpunk",
+        "industrial",
+        "modern",
+        "neon",
+        "retro",
+        "scifi",
+        "space",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "mist-veiled parchment-wrapped craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "macro",
+        "moody",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "industrial",
+        "retro",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "ember-lit bioluminescent verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "dark",
+        "industrial",
+        "steampunk",
+        "surreal",
+        "underwater",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "mist-veiled lacquered verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "moody",
+        "ornate",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed candle-lit salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "ember-lit terracotta verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "dark",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "volcanic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "ember-lit verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "dark",
+        "industrial",
+        "steampunk",
+        "underwater",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "hand-carved gilded craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "feudal_japan",
+        "linocut",
+        "macro",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "gold-inlaid craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "feudal_japan",
+        "macro",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "salt-weathered weathered frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "gothic",
+        "mediterranean",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "salt-weathered pastel-washed sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "mist-veiled weathered frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "moody",
+        "norse",
+        "realistic"
+      ]
+    },
+    {
+      "value": "candlelit parchment-wrapped flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "ember-lit soot-blackened verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "dark",
+        "dieselpunk",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "volcanic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed weathered salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "frost-rimed weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "moss-covered moss-grown velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "nature",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "frost-rimed candle-lit salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled gilded craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "art_deco",
+        "feudal_japan",
+        "macro",
+        "moody",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "moss-covered candle-lit salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved parchment-wrapped craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "linocut",
+        "macro",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed moss-grown velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "bioluminescent moss-grown velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "nature",
+        "organic",
+        "pastoral",
+        "underwater"
+      ]
+    },
+    {
+      "value": "sun-warmed weathered frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "cozy",
+        "gothic",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "brass-trimmed lacquered verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "ornate",
+        "retro",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered kelp-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "underwater"
+      ]
+    },
+    {
+      "value": "hand-carved bioluminescent verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "industrial",
+        "linocut",
+        "steampunk",
+        "surreal",
+        "traditional",
+        "underwater"
+      ]
+    },
+    {
+      "value": "hand-carved lacquered verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "linocut",
+        "ornate",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed pastel-washed sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "anime",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "salt-weathered gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered sun-warmed verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "feudal_japan",
+        "industrial",
+        "nature",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "bioluminescent moss-grown salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic",
+        "underwater"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered parchment-wrapped verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "ornate",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered hand-tooled salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "gothic",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "pastoral",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "sun-warmed soot-blackened verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "dark",
+        "dieselpunk",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "volcanic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed parchment-wrapped flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered parchment-wrapped flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered parchment-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "botanical",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "traditional"
+      ]
+    },
+    {
+      "value": "brass-trimmed weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "sun-warmed flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "candlelit velvet-lined frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "art_deco",
+        "cozy",
+        "fashion",
+        "gothic",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "linocut",
+        "macro",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "moss-covered kelp-wrapped velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "nature",
+        "organic",
+        "pastoral",
+        "underwater"
+      ]
+    },
+    {
+      "value": "sun-warmed parchment-wrapped verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered kelp-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic",
+        "underwater"
+      ]
+    },
+    {
+      "value": "brass-trimmed terracotta sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "culinary",
+        "industrial",
+        "mediterranean",
+        "pastel",
+        "pastoral",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "salt-weathered terracotta salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "frost-rimed velvet-lined frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "art_deco",
+        "fashion",
+        "gothic",
+        "norse"
+      ]
+    },
+    {
+      "value": "frost-rimed salt-weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "candlelit terracotta sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "pastel",
+        "pastoral",
+        "retro",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled frost-rimed frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "feudal_japan",
+        "gothic",
+        "moody",
+        "norse"
+      ]
+    },
+    {
+      "value": "salt-weathered frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit terracotta verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "gothic",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit candle-lit salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "industrial",
+        "ornate",
+        "steampunk",
+        "underwater"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered hand-tooled salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "hand-carved terracotta verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "industrial",
+        "linocut",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit terracotta salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "culinary",
+        "gothic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "bioluminescent lacquered verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "cozy",
+        "fantasy",
+        "feudal_japan",
+        "industrial",
+        "ornate",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed bioluminescent verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "industrial",
+        "retro",
+        "steampunk",
+        "surreal",
+        "underwater"
+      ]
+    },
+    {
+      "value": "bioluminescent kelp-wrapped velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "nature",
+        "organic",
+        "pastoral",
+        "underwater"
+      ]
+    },
+    {
+      "value": "gold-inlaid gilded craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "feudal_japan",
+        "macro",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "hand-carved flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "linocut",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "traditional"
+      ]
+    },
+    {
+      "value": "pastel-hued weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "sun-warmed salt-weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "pastoral",
+        "realistic",
+        "retro"
+      ]
+    },
+    {
+      "value": "sun-warmed kelp-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "cozy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "underwater"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered gilded salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered terracotta salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "culinary",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "frost-rimed moss-grown salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "ember-lit sun-warmed verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "dark",
+        "feudal_japan",
+        "industrial",
+        "nature",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "volcanic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid soot-blackened verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "cozy",
+        "culinary",
+        "dark",
+        "dieselpunk",
+        "feudal_japan",
+        "industrial",
+        "mediterranean",
+        "ornate",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "volcanic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered moss-grown salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "botanical",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "bioluminescent parchment-wrapped verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "biopunk",
+        "cozy",
+        "fantasy",
+        "feudal_japan",
+        "industrial",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed salt-weathered sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "hand-carved parchment-wrapped flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "linocut",
+        "mediterranean",
+        "ornate",
+        "painterly",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "brass-trimmed pastel-washed sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "industrial",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "realistic",
+        "retro",
+        "steampunk",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "candlelit parchment-wrapped verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "gothic",
+        "industrial",
+        "steampunk",
+        "underwater",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed parchment-wrapped craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "macro",
+        "mediterranean",
+        "ornate",
+        "pastoral",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed terracotta salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "candlelit soot-blackened verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "dark",
+        "dieselpunk",
+        "feudal_japan",
+        "gothic",
+        "industrial",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "underwater",
+        "volcanic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed frost-kissed salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "arctic",
+        "cozy",
+        "culinary",
+        "feudal_japan",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "gold-inlaid flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "mediterranean",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "candlelit weathered frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "cozy",
+        "gothic",
+        "mediterranean",
+        "norse",
+        "realistic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "frost-rimed weathered salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "analog_photo",
+        "arctic",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "hand-carved soot-blackened verdigris-streaked hammered copper",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "cozy",
+        "culinary",
+        "dark",
+        "dieselpunk",
+        "feudal_japan",
+        "industrial",
+        "linocut",
+        "mediterranean",
+        "pastoral",
+        "steampunk",
+        "traditional",
+        "underwater",
+        "volcanic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed kelp-wrapped velvety emerald moss creeping across carved granite",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "cozy",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "organic",
+        "pastoral",
+        "underwater"
+      ]
+    },
+    {
+      "value": "bioluminescent kelp-wrapped salt-pitted driftwood bleached silver by the tide",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "fantasy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "organic",
+        "underwater"
+      ]
+    },
+    {
+      "value": "mist-veiled frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "feudal_japan",
+        "gothic",
+        "moody",
+        "norse"
+      ]
+    },
+    {
+      "value": "mist-veiled parchment-wrapped flaking gold leaf over weathered plaster frescoes",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "ancient",
+        "cozy",
+        "feudal_japan",
+        "mediterranean",
+        "moody",
+        "ornate",
+        "painterly",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed pastel-washed sun-faded pastel stucco with peeling shutter paint",
+      "weight": 0.85,
+      "tags": [
+        "analog_photo",
+        "anime",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastel",
+        "pastoral",
+        "realistic",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "candlelit frost-rimed frost-feathered wrought iron and hoarfrost timber",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "gothic",
+        "moody",
+        "norse",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled craquelure-webbed antique celadon porcelain",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "feudal_japan",
+        "macro",
+        "moody",
+        "ornate",
+        "traditional"
       ]
     }
   ],
@@ -219573,6 +227006,504 @@
         "organic",
         "whimsical"
       ]
+    },
+    {
+      "value": "moss-covered Elsa Beskow's gentle Scandinavian botanical fairy-tale illustration",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "nature",
+        "norse",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "sun-warmed Beatrix Potter's delicate woodland watercolor and fine penwork",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "mediterranean",
+        "painterly",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "moss-covered Brian Froud's earthy faerie-lore pencil and watercolor naturalism",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "nature",
+        "organic",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "bioluminescent Arthur Rackham's gnarled fairytale silhouettes and muted autumn watercolors",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "gothic",
+        "painterly",
+        "underwater"
+      ]
+    },
+    {
+      "value": "frost-rimed Kay Nielsen's elongated Art Nouveau Nordic folklore illustration",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "art_nouveau",
+        "fantasy",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "pastel-hued John Tenniel's classic Victorian wood-engraved Wonderland linework",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "linocut",
+        "pastel",
+        "retro",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "sun-warmed Quentin Blake's energetic ink-and-watercolor wash",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "painterly",
+        "pastoral",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "salt-weathered Kay Nielsen's elongated Art Nouveau Nordic folklore illustration",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "fantasy",
+        "mediterranean",
+        "norse",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "moss-covered Beatrix Potter's delicate woodland watercolor and fine penwork",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "nature",
+        "painterly",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "hand-carved Maurice Sendak's cross-hatched storybook fantasy linework",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "fantasy",
+        "linocut",
+        "moody",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "pastel-hued Eric Carle's hand-painted tissue-paper collage texture",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "organic",
+        "papercraft",
+        "pastel",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "brass-trimmed Mary Blair's mid-century gouache color-blocking and whimsical geometry",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "painterly",
+        "pastel",
+        "retro",
+        "steampunk",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "hand-carved John Tenniel's classic Victorian wood-engraved Wonderland linework",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "linocut",
+        "retro",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "pastel-hued Tove Jansson's atmospheric Nordic ink-and-gouache Moominvalley style",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "nature",
+        "norse",
+        "pastel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "moss-covered Tove Jansson's atmospheric Nordic ink-and-gouache Moominvalley style",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "nature",
+        "norse",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered John Tenniel's classic Victorian wood-engraved Wonderland linework",
+      "weight": 0.85,
+      "tags": [
+        "feudal_japan",
+        "linocut",
+        "ornate",
+        "retro",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "pastel-hued Brian Froud's earthy faerie-lore pencil and watercolor naturalism",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "botanical",
+        "fantasy",
+        "organic",
+        "pastel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "candlelit Tove Jansson's atmospheric Nordic ink-and-gouache Moominvalley style",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "nature",
+        "norse",
+        "whimsical",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "salt-weathered Elsa Beskow's gentle Scandinavian botanical fairy-tale illustration",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastoral",
+        "realistic"
+      ]
+    },
+    {
+      "value": "bioluminescent Brian Froud's earthy faerie-lore pencil and watercolor naturalism",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy",
+        "organic",
+        "underwater",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "candlelit Quentin Blake's energetic ink-and-watercolor wash",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "gothic",
+        "painterly",
+        "stylized",
+        "whimsical",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "candlelit Elsa Beskow's gentle Scandinavian botanical fairy-tale illustration",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "gothic",
+        "norse",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "mist-veiled Maurice Sendak's cross-hatched storybook fantasy linework",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "fantasy",
+        "feudal_japan",
+        "moody",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "pastel-hued Mary Blair's mid-century gouache color-blocking and whimsical geometry",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "painterly",
+        "pastel",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "brass-trimmed John Tenniel's classic Victorian wood-engraved Wonderland linework",
+      "weight": 0.85,
+      "tags": [
+        "industrial",
+        "linocut",
+        "retro",
+        "steampunk",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered Maurice Sendak's cross-hatched storybook fantasy linework",
+      "weight": 0.85,
+      "tags": [
+        "fantasy",
+        "feudal_japan",
+        "moody",
+        "ornate",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "moss-covered Arthur Rackham's gnarled fairytale silhouettes and muted autumn watercolors",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "gothic",
+        "nature",
+        "painterly"
+      ]
+    },
+    {
+      "value": "candlelit Arthur Rackham's gnarled fairytale silhouettes and muted autumn watercolors",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "fantasy",
+        "gothic",
+        "painterly",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "moss-covered Kay Nielsen's elongated Art Nouveau Nordic folklore illustration",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "botanical",
+        "fantasy",
+        "nature",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "gold-inlaid Kay Nielsen's elongated Art Nouveau Nordic folklore illustration",
+      "weight": 0.85,
+      "tags": [
+        "ancient",
+        "art_deco",
+        "art_nouveau",
+        "fantasy",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "pastel-hued Maurice Sendak's cross-hatched storybook fantasy linework",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "fantasy",
+        "moody",
+        "pastel",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "sun-warmed Elsa Beskow's gentle Scandinavian botanical fairy-tale illustration",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "mediterranean",
+        "norse",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "candlelit Beatrix Potter's delicate woodland watercolor and fine penwork",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "cozy",
+        "gothic",
+        "painterly",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "sun-warmed Tove Jansson's atmospheric Nordic ink-and-gouache Moominvalley style",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "pastoral",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "pastel-hued Quentin Blake's energetic ink-and-watercolor wash",
+      "weight": 0.85,
+      "tags": [
+        "anime",
+        "cozy",
+        "painterly",
+        "pastel",
+        "stylized",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "bioluminescent Maurice Sendak's cross-hatched storybook fantasy linework",
+      "weight": 0.85,
+      "tags": [
+        "biopunk",
+        "fantasy",
+        "moody",
+        "traditional",
+        "underwater",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "frost-rimed Elsa Beskow's gentle Scandinavian botanical fairy-tale illustration",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "botanical",
+        "cozy",
+        "norse",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "vermilion-lacquered Kay Nielsen's elongated Art Nouveau Nordic folklore illustration",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "fantasy",
+        "feudal_japan",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "salt-weathered Tove Jansson's atmospheric Nordic ink-and-gouache Moominvalley style",
+      "weight": 0.85,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "nature",
+        "norse",
+        "realistic",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "frost-rimed Tove Jansson's atmospheric Nordic ink-and-gouache Moominvalley style",
+      "weight": 0.85,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "nature",
+        "norse",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "bioluminescent Kay Nielsen's elongated Art Nouveau Nordic folklore illustration",
+      "weight": 0.85,
+      "tags": [
+        "art_nouveau",
+        "biopunk",
+        "fantasy",
+        "norse",
+        "ornate",
+        "underwater"
+      ]
+    },
+    {
+      "value": "moss-covered Maurice Sendak's cross-hatched storybook fantasy linework",
+      "weight": 0.85,
+      "tags": [
+        "botanical",
+        "fantasy",
+        "moody",
+        "nature",
+        "traditional",
+        "whimsical"
+      ]
     }
   ],
   "ANIME_MANGA_ARTIST": [
@@ -220504,6 +228435,894 @@
         "whimsical",
         "cozy",
         "steampunk"
+      ]
+    }
+  ],
+  "VEHICLE_OR_VESSEL_DETAIL": [
+    {
+      "value": "riveted copper-hulled sky-skiff with billowing silk sails",
+      "weight": 1.0,
+      "tags": [
+        "steampunk",
+        "sky",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "rain-streaked hovering spinner cab with glowing amber headlights",
+      "weight": 1.0,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "neon"
+      ]
+    },
+    {
+      "value": "hand-carved cedar dragon-prowed Viking longship",
+      "weight": 1.0,
+      "tags": [
+        "norse",
+        "medieval",
+        "traditional"
+      ]
+    },
+    {
+      "value": "sun-bleached Mediterranean wooden fishing dory piled with nets",
+      "weight": 1.0,
+      "tags": [
+        "mediterranean",
+        "pastoral",
+        "cozy"
+      ]
+    },
+    {
+      "value": "brass-trimmed Pullman sleeper carriage gleaming on mountain rails",
+      "weight": 1.0,
+      "tags": [
+        "retro",
+        "steampunk",
+        "alpine"
+      ]
+    },
+    {
+      "value": "bioluminescent nautilus submersible with curved quartz viewports",
+      "weight": 1.0,
+      "tags": [
+        "biopunk",
+        "underwater",
+        "scifi"
+      ]
+    },
+    {
+      "value": "paper-lantern river punt gliding through misty reeds",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "cozy",
+        "traditional"
+      ]
+    },
+    {
+      "value": "chrome-finned 1950s atomic cruiser parked beneath desert stars",
+      "weight": 1.0,
+      "tags": [
+        "retro",
+        "space",
+        "desert"
+      ]
+    }
+  ],
+  "CULINARY_FEAST_ITEM": [
+    {
+      "value": "steaming bamboo baskets of translucent crystal dumplings",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "culinary",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a crusty sourdough boule beside whipped herb butter and figs",
+      "weight": 1.0,
+      "tags": [
+        "pastoral",
+        "culinary",
+        "cozy"
+      ]
+    },
+    {
+      "value": "jewel-toned French macarons arranged on a tiered porcelain stand",
+      "weight": 1.0,
+      "tags": [
+        "pastel",
+        "culinary",
+        "ornate"
+      ]
+    },
+    {
+      "value": "simmering cast-iron cauldron of spiced pumpkin and wild mushroom stew",
+      "weight": 1.0,
+      "tags": [
+        "witchcraft",
+        "culinary",
+        "cozy"
+      ]
+    },
+    {
+      "value": "charred street-stall skewers glistening with sweet sesame glaze",
+      "weight": 1.0,
+      "tags": [
+        "cyberpunk",
+        "culinary",
+        "modern"
+      ]
+    },
+    {
+      "value": "terracotta bowls of saffron seafood paella garnished with lemon",
+      "weight": 1.0,
+      "tags": [
+        "mediterranean",
+        "culinary",
+        "cozy"
+      ]
+    },
+    {
+      "value": "frosted glass coupes of glowing bioluminescent nectar",
+      "weight": 1.0,
+      "tags": [
+        "fantasy",
+        "biopunk",
+        "culinary"
+      ]
+    },
+    {
+      "value": "honey-drizzled baklava pastries dusted with crushed pistachios",
+      "weight": 1.0,
+      "tags": [
+        "egypt",
+        "mediterranean",
+        "culinary"
+      ]
+    }
+  ],
+  "CELESTIAL_PHENOMENON": [
+    {
+      "value": "a twin-ringed gas giant hanging low above the twilight horizon",
+      "weight": 1.0,
+      "tags": [
+        "space",
+        "scifi",
+        "sky"
+      ]
+    },
+    {
+      "value": "ribbons of emerald and violet aurora borealis rippling across stars",
+      "weight": 1.0,
+      "tags": [
+        "arctic",
+        "norse",
+        "sky"
+      ]
+    },
+    {
+      "value": "a total solar eclipse crowned by a pearlescent diamond corona",
+      "weight": 1.0,
+      "tags": [
+        "dark",
+        "fantasy",
+        "sky"
+      ]
+    },
+    {
+      "value": "a Perseid meteor shower streaking silver trails over dark peaks",
+      "weight": 1.0,
+      "tags": [
+        "sky",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a blood-red harvest moon rising through drifting churchyard mist",
+      "weight": 1.0,
+      "tags": [
+        "gothic",
+        "horror",
+        "sky"
+      ]
+    },
+    {
+      "value": "towering anvil cumulus clouds lit gold by a low summer sun",
+      "weight": 1.0,
+      "tags": [
+        "anime",
+        "sky",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "a swirling turquoise nebula illuminating drifting cosmic dust",
+      "weight": 1.0,
+      "tags": [
+        "space",
+        "scifi",
+        "surreal"
+      ]
+    },
+    {
+      "value": "a double rainbow arching over rain-drenched emerald valleys",
+      "weight": 1.0,
+      "tags": [
+        "pastoral",
+        "nature",
+        "sky"
+      ]
+    }
+  ],
+  "COMPANION_CREATURE": [
+    {
+      "value": "a silver-furred arctic fox wearing a tiny brass compass collar",
+      "weight": 1.0,
+      "tags": [
+        "arctic",
+        "steampunk",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a sleek black familiar cat with glowing emerald eyes",
+      "weight": 1.0,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a calico street cat perched atop a warm vending machine",
+      "weight": 1.0,
+      "tags": [
+        "cyberpunk",
+        "anime",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a snow-white barn owl resting on a weathered leather gauntlet",
+      "weight": 1.0,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "nature"
+      ]
+    },
+    {
+      "value": "a miniature clockwork songbird with filigree brass wings",
+      "weight": 1.0,
+      "tags": [
+        "steampunk",
+        "whimsical",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spotted koi fish gliding beneath translucent lotus leaves",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "botanical",
+        "nature"
+      ]
+    },
+    {
+      "value": "a tufted red squirrel clutching a glazed hazelnut",
+      "weight": 1.0,
+      "tags": [
+        "pastoral",
+        "cozy",
+        "nature"
+      ]
+    },
+    {
+      "value": "a luminescent jellyfish floating gently through open air",
+      "weight": 1.0,
+      "tags": [
+        "surreal",
+        "underwater",
+        "biopunk"
+      ]
+    }
+  ],
+  "ARCHITECTURAL_INTERIOR": [
+    {
+      "value": "floor-to-ceiling mahogany bookshelves accessed by rolling brass ladders",
+      "weight": 1.0,
+      "tags": [
+        "cozy",
+        "gothic",
+        "architecture"
+      ]
+    },
+    {
+      "value": "sunlit tatami reception room opening onto a raked gravel Zen garden",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "minimalist",
+        "architecture"
+      ]
+    },
+    {
+      "value": "vaulted Gothic stone rib-arches pierced by jewel-toned rose windows",
+      "weight": 1.0,
+      "tags": [
+        "gothic",
+        "medieval",
+        "stained_glass"
+      ]
+    },
+    {
+      "value": "cramped neon-lit hacker loft tangled with fiber-optic patch cables",
+      "weight": 1.0,
+      "tags": [
+        "cyberpunk",
+        "modern",
+        "noir"
+      ]
+    },
+    {
+      "value": "whitewashed Cycladic arched alcove overlooking a turquoise bay",
+      "weight": 1.0,
+      "tags": [
+        "mediterranean",
+        "architecture",
+        "pastel"
+      ]
+    },
+    {
+      "value": "Art Deco marble lobby inlaid with sunburst brass floor medallions",
+      "weight": 1.0,
+      "tags": [
+        "art_deco",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "timber-beamed cottage hearth hung with copper skillets and dried herbs",
+      "weight": 1.0,
+      "tags": [
+        "pastoral",
+        "cozy",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "curved glass biodome conservatory terraced with lush tropical ferns",
+      "weight": 1.0,
+      "tags": [
+        "solarpunk",
+        "botanical",
+        "architecture"
+      ]
+    }
+  ],
+  "WEATHER_ATMOSPHERE": [
+    {
+      "value": "diagonal sheets of neon-lit midnight rain splashing on asphalt",
+      "weight": 1.0,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "neon"
+      ]
+    },
+    {
+      "value": "golden sunbeams piercing a gentle warm afternoon sunshower",
+      "weight": 1.0,
+      "tags": [
+        "pastoral",
+        "anime",
+        "nature"
+      ]
+    },
+    {
+      "value": "swirling diamond-dust snow flurries glittering in crisp alpine air",
+      "weight": 1.0,
+      "tags": [
+        "arctic",
+        "alpine",
+        "nature"
+      ]
+    },
+    {
+      "value": "drifting cherry-blossom petals carried on a soft spring breeze",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "pastel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "low coastal sea-fog curling silently around weathered stone piers",
+      "weight": 1.0,
+      "tags": [
+        "norse",
+        "moody",
+        "noir"
+      ]
+    },
+    {
+      "value": "shimmering desert heat-haze rising off sun-baked sandstone dunes",
+      "weight": 1.0,
+      "tags": [
+        "desert",
+        "egypt",
+        "western"
+      ]
+    },
+    {
+      "value": "glowing volcanic ash flakes drifting lazily through amber smoke",
+      "weight": 1.0,
+      "tags": [
+        "volcanic",
+        "apocalyptic",
+        "dark"
+      ]
+    },
+    {
+      "value": "iridescent morning mist hovering above dew-soaked meadow grass",
+      "weight": 1.0,
+      "tags": [
+        "pastoral",
+        "botanical",
+        "cozy"
+      ]
+    }
+  ],
+  "FOLKLORE_MYTHIC_MOTIF": [
+    {
+      "value": "carved stone torii gates standing half-submerged in misty water",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "moody"
+      ]
+    },
+    {
+      "value": "interlaced Norse knotwork serpent carvings framing an oak doorway",
+      "weight": 1.0,
+      "tags": [
+        "norse",
+        "medieval",
+        "traditional"
+      ]
+    },
+    {
+      "value": "gilded Egyptian winged scarab and lotus reliefs etched into limestone",
+      "weight": 1.0,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Celtic triple-spiral triskelion stones carpeted in forest moss",
+      "weight": 1.0,
+      "tags": [
+        "fantasy",
+        "ancient",
+        "botanical"
+      ]
+    },
+    {
+      "value": "alchemical sun-and-moon celestial engravings inlaid in brass",
+      "weight": 1.0,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Art Nouveau dragonfly and water-lily stained-glass tracery",
+      "weight": 1.0,
+      "tags": [
+        "art_nouveau",
+        "stained_glass",
+        "botanical"
+      ]
+    },
+    {
+      "value": "glowing holographic cyber-kanji ward seals floating in midair",
+      "weight": 1.0,
+      "tags": [
+        "cyberpunk",
+        "feudal_japan",
+        "neon"
+      ]
+    },
+    {
+      "value": "carved Mayan feathered-serpent jade lintels draped in jungle vines",
+      "weight": 1.0,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate"
+      ]
+    }
+  ],
+  "MUSICAL_SCENE_DETAIL": [
+    {
+      "value": "a grand concert harp strung with gleaming gold wire beside tall windows",
+      "weight": 1.0,
+      "tags": [
+        "ornate",
+        "pastel",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a neon-lit modular synthesizer rack pulsing with patch-cord LEDs",
+      "weight": 1.0,
+      "tags": [
+        "synthwave",
+        "cyberpunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "a weathered acoustic guitar resting against a campfire log",
+      "weight": 1.0,
+      "tags": [
+        "pastoral",
+        "western",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a lacquered shamisen and bamboo shakuhachi flute on silk mats",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a tarnished brass saxophone gleaming under smoky jazz-club spotlights",
+      "weight": 1.0,
+      "tags": [
+        "noir",
+        "art_deco",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-cranked street-organ painted with whimsical carousel horses",
+      "weight": 1.0,
+      "tags": [
+        "whimsical",
+        "retro",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a massive Gothic pipe organ towering into shadowy cathedral vaults",
+      "weight": 1.0,
+      "tags": [
+        "gothic",
+        "medieval",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a delicate crystal glass harmonica shimmering under candlelight",
+      "weight": 1.0,
+      "tags": [
+        "fantasy",
+        "ornate",
+        "cozy"
+      ]
+    }
+  ],
+  "TEXTILE_AND_GARMENT": [
+    {
+      "value": "indigo sashiko-stitched cotton haori coat layered over linen",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fashion"
+      ]
+    },
+    {
+      "value": "iridescent holographic rain-cape trimmed with glowing fiber-optic seams",
+      "weight": 1.0,
+      "tags": [
+        "cyberpunk",
+        "fashion",
+        "neon"
+      ]
+    },
+    {
+      "value": "hand-knitted chunky Aran wool sweater flecked with sea salt",
+      "weight": 1.0,
+      "tags": [
+        "norse",
+        "arctic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "beaded 1920s Art Deco silk flapper gown with fringe and pearls",
+      "weight": 1.0,
+      "tags": [
+        "art_deco",
+        "fashion",
+        "retro"
+      ]
+    },
+    {
+      "value": "moss-green velvet hooded cloak clasped with a silver leaf brooch",
+      "weight": 1.0,
+      "tags": [
+        "fantasy",
+        "witchcraft",
+        "fashion"
+      ]
+    },
+    {
+      "value": "sun-bleached linen sundress paired with a wide woven straw hat",
+      "weight": 1.0,
+      "tags": [
+        "mediterranean",
+        "pastoral",
+        "pastel"
+      ]
+    },
+    {
+      "value": "waxed canvas aviator jacket lined with shearling fleece",
+      "weight": 1.0,
+      "tags": [
+        "dieselpunk",
+        "steampunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "gold-embroidered crimson brocade robe with flowing sleeves",
+      "weight": 1.0,
+      "tags": [
+        "ornate",
+        "medieval",
+        "traditional"
+      ]
+    }
+  ],
+  "PORTRAIT_EXPRESSION": [
+    {
+      "value": "gazing toward the horizon with a calm, contemplative half-smile",
+      "weight": 1.0,
+      "tags": [
+        "portrait",
+        "cozy",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "eyes wide with unguarded wonder as light catches their face",
+      "weight": 1.0,
+      "tags": [
+        "anime",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "casting a sharp, guarded glance over one shoulder into shadow",
+      "weight": 1.0,
+      "tags": [
+        "noir",
+        "gothic",
+        "moody"
+      ]
+    },
+    {
+      "value": "laughing warmly with eyes crinkled in golden sunlight",
+      "weight": 1.0,
+      "tags": [
+        "pastoral",
+        "mediterranean",
+        "photo"
+      ]
+    },
+    {
+      "value": "focused in quiet concentration over delicate handiwork",
+      "weight": 1.0,
+      "tags": [
+        "cozy",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "standing with stoic, weather-beaten resolve against the wind",
+      "weight": 1.0,
+      "tags": [
+        "norse",
+        "western",
+        "arctic"
+      ]
+    },
+    {
+      "value": "wearing a playful, mischievous grin beneath a tilted brim",
+      "weight": 1.0,
+      "tags": [
+        "whimsical",
+        "retro",
+        "fashion"
+      ]
+    },
+    {
+      "value": "serene and poised with eyes closed in peaceful meditation",
+      "weight": 1.0,
+      "tags": [
+        "feudal_japan",
+        "minimalist",
+        "traditional"
+      ]
+    }
+  ],
+  "LIGHTING_SIGNATURE": [
+    {
+      "value": "warm golden-hour rim-lighting casting long dramatic shadows",
+      "weight": 1.0,
+      "tags": [
+        "cinematic",
+        "pastoral",
+        "photo"
+      ]
+    },
+    {
+      "value": "dual-tone cyan and magenta neon reflections shimmering on wet surfaces",
+      "weight": 1.0,
+      "tags": [
+        "cyberpunk",
+        "synthwave",
+        "neon"
+      ]
+    },
+    {
+      "value": "soft diffused overcast skylight wrapping textures in gentle contrast",
+      "weight": 1.0,
+      "tags": [
+        "minimalist",
+        "realistic",
+        "moody"
+      ]
+    },
+    {
+      "value": "flickering amber candlelight dancing across rich wood and brass",
+      "weight": 1.0,
+      "tags": [
+        "cozy",
+        "gothic",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "dappled sunlight filtering through dense emerald forest leaves",
+      "weight": 1.0,
+      "tags": [
+        "botanical",
+        "pastoral",
+        "nature"
+      ]
+    },
+    {
+      "value": "stark high-contrast chiaroscuro venetian-blind shadow stripes",
+      "weight": 1.0,
+      "tags": [
+        "noir",
+        "analog_photo",
+        "dark"
+      ]
+    },
+    {
+      "value": "ethereal bioluminescent blue-green glow rising from dark water",
+      "weight": 1.0,
+      "tags": [
+        "biopunk",
+        "underwater",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "crisp alpine alpenglow painting snow peaks in rose and gold",
+      "weight": 1.0,
+      "tags": [
+        "alpine",
+        "arctic",
+        "sky"
+      ]
+    }
+  ],
+  "CAMERA_OPTICAL_FINISH": [
+    {
+      "value": "shot on 35mm Kodak Portra 400 with fine organic film grain",
+      "weight": 1.0,
+      "tags": [
+        "analog_photo",
+        "photo",
+        "retro"
+      ]
+    },
+    {
+      "value": "captured on a 50mm f/1.2 prime lens with creamy circular bokeh",
+      "weight": 1.0,
+      "tags": [
+        "photo",
+        "portrait",
+        "realistic"
+      ]
+    },
+    {
+      "value": "wide-angle 24mm architectural framing with crisp vertical lines",
+      "weight": 1.0,
+      "tags": [
+        "architecture",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "tilt-shift miniature macro perspective with razor-thin focal plane",
+      "weight": 1.0,
+      "tags": [
+        "miniature",
+        "isometric",
+        "stylized"
+      ]
+    },
+    {
+      "value": "anamorphic cinema lens with subtle horizontal teal-amber flares",
+      "weight": 1.0,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "medium-format Hasselblad clarity revealing microscopic surface texture",
+      "weight": 1.0,
+      "tags": [
+        "photo",
+        "macro",
+        "realistic"
+      ]
+    },
+    {
+      "value": "soft-focus vintage Petzval brass lens with swirling painterly edges",
+      "weight": 1.0,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "portrait"
+      ]
+    },
+    {
+      "value": "orthographic isometric elevation with clean, distortion-free geometry",
+      "weight": 1.0,
+      "tags": [
+        "isometric",
+        "3d",
+        "architecture"
       ]
     }
   ]
