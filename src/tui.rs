@@ -85,8 +85,10 @@ pub struct TuiApp<'a> {
     picker_list_state: ListState,
     picker_query: String,
 
-    // Theme Search Modal
+    // Theme Search & Save Blend Modals
     search_active: bool,
+    search_secondary_active: bool,
+    save_blend_active: bool,
     search_query: String,
 }
 
@@ -155,6 +157,8 @@ impl<'a> TuiApp<'a> {
             picker_list_state: ListState::default(),
             picker_query: String::new(),
             search_active: false,
+            search_secondary_active: false,
+            save_blend_active: false,
             search_query: String::new(),
         };
 
@@ -486,6 +490,100 @@ impl<'a> TuiApp<'a> {
             }
         }
         self.picker_active = false;
+    }
+
+    fn save_current_blend(&mut self, raw_name: &str) {
+        let clean_name: String = raw_name
+            .trim()
+            .to_ascii_lowercase()
+            .chars()
+            .map(|c| if c.is_ascii_alphanumeric() || c == '_' || c == '-' { c } else { '_' })
+            .collect::<String>()
+            .trim_matches('_')
+            .to_string();
+
+        if clean_name.is_empty() || matches!(clean_name.as_str(), "none" | "random") {
+            self.status_msg = "Save cancelled (invalid theme name).".to_string();
+            return;
+        }
+
+        let p_name = &self.theme_names[self.primary_idx];
+        let s_name = &self.theme_names[self.secondary_idx];
+        let mut active_pairs: Vec<(String, f64)> = Vec::new();
+        if s_name != "none" && !s_name.starts_with("random") && p_name != "none" && !p_name.starts_with("random") {
+            active_pairs.push((p_name.clone(), self.primary_ratio));
+            active_pairs.push((s_name.clone(), 1.0 - self.primary_ratio));
+        } else if p_name != "none" && !p_name.starts_with("random") {
+            active_pairs.push((p_name.clone(), 1.0));
+        }
+
+        if active_pairs.is_empty() {
+            self.status_msg = "Select at least one concrete primary theme before saving.".to_string();
+            return;
+        }
+
+        let mut mults: std::collections::BTreeMap<String, f64> = std::collections::BTreeMap::new();
+        let mut ex_set: std::collections::BTreeSet<String> = self.extra_excludes.iter().cloned().collect();
+
+        for (t_name, w) in &active_pairs {
+            if let Some(cfg) = self.engine.themes.get(t_name.as_str()) {
+                for (tag, val) in &cfg.tag_multipliers {
+                    *mults.entry(tag.to_string()).or_insert(0.0) += val * w;
+                }
+                for ex in &cfg.exclude_tags {
+                    ex_set.insert(ex.to_string());
+                }
+            }
+        }
+        for k in mults.keys() {
+            ex_set.remove(k);
+        }
+
+        let themes_path = std::path::PathBuf::from("themes.json");
+        let mut on_disk: serde_json::Map<String, serde_json::Value> = if themes_path.exists() {
+            match std::fs::read_to_string(&themes_path).and_then(|s| {
+                serde_json::from_str(&s)
+                    .map_err(|e| std::io::Error::new(std::io::ErrorKind::InvalidData, e))
+            }) {
+                Ok(m) => m,
+                Err(e) => {
+                    self.status_msg = format!("Failed reading themes.json: {}", e);
+                    return;
+                }
+            }
+        } else {
+            serde_json::Map::new()
+        };
+
+        let rounded_mults: serde_json::Map<String, serde_json::Value> = mults
+            .into_iter()
+            .map(|(k, v)| (k, serde_json::json!((v * 1000.0).round() / 1000.0)))
+            .collect();
+        let ex_vec: Vec<String> = ex_set.into_iter().collect();
+
+        on_disk.insert(
+            clean_name.clone(),
+            serde_json::json!({
+                "tag_multipliers": rounded_mults,
+                "exclude_tags": ex_vec,
+            }),
+        );
+
+        match serde_json::to_string_pretty(&on_disk)
+            .map_err(|e| std::io::Error::new(std::io::ErrorKind::InvalidData, e))
+            .and_then(|txt| std::fs::write(&themes_path, txt + "\n"))
+        {
+            Ok(_) => {
+                if !self.theme_names.iter().any(|t| t == &clean_name) {
+                    self.theme_names.push(clean_name.clone());
+                    self.theme_names[3..].sort();
+                }
+                self.status_msg = format!("Saved blend '{}' to themes.json ({} tags).", clean_name, rounded_mults.len());
+            }
+            Err(e) => {
+                self.status_msg = format!("Error saving themes.json: {}", e);
+            }
+        }
     }
 
     fn save_favorite(&mut self) {
@@ -1014,6 +1112,59 @@ impl<'a> TuiApp<'a> {
             }
             return false;
         }
+        if self.search_secondary_active {
+            match code {
+                KeyCode::Esc => self.search_secondary_active = false,
+                KeyCode::Enter => {
+                    let q = self.search_query.trim().to_lowercase();
+                    if q.is_empty() || q == "none" {
+                        self.secondary_idx = 0;
+                        self.roll_all();
+                        self.status_msg = "Cleared secondary theme.".to_string();
+                    } else if let Some(pos) = self
+                        .theme_names
+                        .iter()
+                        .position(|n| n.to_lowercase().contains(&q))
+                    {
+                        self.secondary_idx = pos;
+                        self.roll_all();
+                        self.status_msg = format!("Selected secondary theme '{}'.", self.theme_names[pos]);
+                    } else {
+                        self.status_msg = format!("No secondary theme matching '{}'.", q);
+                    }
+                    self.search_secondary_active = false;
+                }
+                KeyCode::Backspace => {
+                    self.search_query.pop();
+                }
+                KeyCode::Char(c) => {
+                    self.search_query.push(c);
+                }
+                _ => {}
+            }
+            return false;
+        }
+        if self.save_blend_active {
+            match code {
+                KeyCode::Esc => {
+                    self.save_blend_active = false;
+                    self.status_msg = "Save blend cancelled.".to_string();
+                }
+                KeyCode::Enter => {
+                    let chosen = self.search_query.clone();
+                    self.save_current_blend(&chosen);
+                    self.save_blend_active = false;
+                }
+                KeyCode::Backspace => {
+                    self.search_query.pop();
+                }
+                KeyCode::Char(c) => {
+                    self.search_query.push(c);
+                }
+                _ => {}
+            }
+            return false;
+        }
 
         match code {
             KeyCode::Char('q') | KeyCode::Char('Q') | KeyCode::Esc => return true,
@@ -1092,6 +1243,20 @@ impl<'a> TuiApp<'a> {
             KeyCode::Char('/') => {
                 self.search_active = true;
                 self.search_query.clear();
+            }
+            KeyCode::Char('\\') => {
+                self.search_secondary_active = true;
+                self.search_query.clear();
+            }
+            KeyCode::Char('W') => {
+                let p = &self.theme_names[self.primary_idx];
+                let s = &self.theme_names[self.secondary_idx];
+                self.search_query = if s != "none" {
+                    format!("{}_{}_blend", p, s)
+                } else {
+                    format!("{}_custom", p)
+                };
+                self.save_blend_active = true;
             }
             KeyCode::Char('m') | KeyCode::Char('M') => {
                 self.length_idx = (self.length_idx + 1) % self.lengths.len();

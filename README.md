@@ -105,7 +105,8 @@ The TUI automatically adapts between **side-by-side landscape** and **stacked po
 | `t` / `p` | Cycle primary theme forward / backward |
 | `T` / `P` | Cycle secondary theme for 2-theme blending |
 | `+` / `-` | Adjust primary vs. secondary theme blend ratio in 10% steps |
-| `/` | Search themes by keyword |
+| `/` / `\` | Search Primary Theme (`/`) or Secondary Theme (`\`) by keyword |
+| `W` | Save current Primary + Secondary blend as a new custom theme in `themes.json` |
 | `m` | Cycle prompt length (`SHORT` → `MEDIUM` → `LONG` → `MAX`) |
 | `g` / `a` | Toggle group scenes only / Hide named artists |
 | `s` / `c` | Save to `favorites.txt` & `favorites.jsonl` / Copy to clipboard |
