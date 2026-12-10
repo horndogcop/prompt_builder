@@ -190,3 +190,9 @@ Run the full validation, cross-compilation, WebAssembly, and `.deb`/`.rpm`/Termu
 | `make rust-tui` / `make tui` | Launch the Rust or Python interactive playground |
 | `make rust-test` | Run Rust unit and dataset validation tests |
 | `make lint` / `make audit` | Validate JSON configs and run the 9-point coverage audit |
+
+---
+
+## License
+
+This project is released into the public domain under the [Unlicense](LICENSE).
