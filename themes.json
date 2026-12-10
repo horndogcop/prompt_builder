@@ -166444,5 +166444,2518 @@
         }
       ]
     }
+  },
+  "century_05th_bce_classical_athens_illuminated_chronicle": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 6.5,
+      "traditional": 6.0,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_05th_bce_classical_athens_oil_painting_gallery": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 6.5,
+      "traditional": 6.0,
+      "painterly": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_05th_bce_classical_athens_architectural_panorama": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 6.5,
+      "traditional": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_05th_bce_classical_athens_museum_artifact_plate": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 6.5,
+      "traditional": 6.0,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_05th_bce_classical_athens_historical_codex": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 6.5,
+      "traditional": 6.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_03rd_bce_hellenistic_and_qin_illuminated_chronicle": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "ornate": 7.0,
+      "traditional": 6.5,
+      "architecture": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_03rd_bce_hellenistic_and_qin_oil_painting_gallery": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "ornate": 7.0,
+      "traditional": 6.5,
+      "architecture": 6.0,
+      "painterly": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_03rd_bce_hellenistic_and_qin_architectural_panorama": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "ornate": 7.0,
+      "traditional": 6.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_03rd_bce_hellenistic_and_qin_museum_artifact_plate": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "ornate": 7.0,
+      "traditional": 6.5,
+      "architecture": 6.0,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_03rd_bce_hellenistic_and_qin_historical_codex": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "ornate": 7.0,
+      "traditional": 6.5,
+      "architecture": 6.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_01st_ce_imperial_rome_and_han_illuminated_chronicle": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_01st_ce_imperial_rome_and_han_oil_painting_gallery": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_01st_ce_imperial_rome_and_han_architectural_panorama": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_01st_ce_imperial_rome_and_han_museum_artifact_plate": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_01st_ce_imperial_rome_and_han_historical_codex": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "mediterranean": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_04th_ce_late_antiquity_byzantium_illuminated_chronicle": {
+    "tag_multipliers": {
+      "ancient": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "stained_glass": 5.5,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_04th_ce_late_antiquity_byzantium_oil_painting_gallery": {
+    "tag_multipliers": {
+      "ancient": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "stained_glass": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_04th_ce_late_antiquity_byzantium_architectural_panorama": {
+    "tag_multipliers": {
+      "ancient": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "stained_glass": 5.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_04th_ce_late_antiquity_byzantium_museum_artifact_plate": {
+    "tag_multipliers": {
+      "ancient": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "stained_glass": 5.5,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_04th_ce_late_antiquity_byzantium_historical_codex": {
+    "tag_multipliers": {
+      "ancient": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "stained_glass": 5.5,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_08th_ce_tang_and_abbasid_golden_age_illuminated_chronicle": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_08th_ce_tang_and_abbasid_golden_age_oil_painting_gallery": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "cozy": 5.5,
+      "painterly": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_08th_ce_tang_and_abbasid_golden_age_architectural_panorama": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "cozy": 5.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_08th_ce_tang_and_abbasid_golden_age_museum_artifact_plate": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "cozy": 5.5,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_08th_ce_tang_and_abbasid_golden_age_historical_codex": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "ornate": 7.5,
+      "medieval": 6.5,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_10th_ce_viking_and_heian_court_illuminated_chronicle": {
+    "tag_multipliers": {
+      "norse": 8.0,
+      "feudal_japan": 8.0,
+      "medieval": 7.0,
+      "traditional": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_10th_ce_viking_and_heian_court_oil_painting_gallery": {
+    "tag_multipliers": {
+      "norse": 8.0,
+      "feudal_japan": 8.0,
+      "medieval": 7.0,
+      "traditional": 6.5,
+      "painterly": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_10th_ce_viking_and_heian_court_architectural_panorama": {
+    "tag_multipliers": {
+      "norse": 8.0,
+      "feudal_japan": 8.0,
+      "medieval": 7.0,
+      "traditional": 6.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_10th_ce_viking_and_heian_court_museum_artifact_plate": {
+    "tag_multipliers": {
+      "norse": 8.0,
+      "feudal_japan": 8.0,
+      "medieval": 7.0,
+      "traditional": 6.5,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_10th_ce_viking_and_heian_court_historical_codex": {
+    "tag_multipliers": {
+      "norse": 8.0,
+      "feudal_japan": 8.0,
+      "medieval": 7.0,
+      "traditional": 6.5,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_12th_ce_high_medieval_crusades_illuminated_chronicle": {
+    "tag_multipliers": {
+      "medieval": 8.5,
+      "gothic": 7.5,
+      "stained_glass": 6.5,
+      "ornate": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_12th_ce_high_medieval_crusades_oil_painting_gallery": {
+    "tag_multipliers": {
+      "medieval": 8.5,
+      "gothic": 7.5,
+      "stained_glass": 6.5,
+      "ornate": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_12th_ce_high_medieval_crusades_architectural_panorama": {
+    "tag_multipliers": {
+      "medieval": 8.5,
+      "gothic": 7.5,
+      "stained_glass": 6.5,
+      "ornate": 6.0,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_12th_ce_high_medieval_crusades_museum_artifact_plate": {
+    "tag_multipliers": {
+      "medieval": 8.5,
+      "gothic": 7.5,
+      "stained_glass": 6.5,
+      "ornate": 6.0,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_12th_ce_high_medieval_crusades_historical_codex": {
+    "tag_multipliers": {
+      "medieval": 8.5,
+      "gothic": 7.5,
+      "stained_glass": 6.5,
+      "ornate": 6.0,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_13th_ce_gothic_cathedrals_and_mongol_illuminated_chronicle": {
+    "tag_multipliers": {
+      "gothic": 8.5,
+      "medieval": 8.0,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_13th_ce_gothic_cathedrals_and_mongol_oil_painting_gallery": {
+    "tag_multipliers": {
+      "gothic": 8.5,
+      "medieval": 8.0,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_13th_ce_gothic_cathedrals_and_mongol_architectural_panorama": {
+    "tag_multipliers": {
+      "gothic": 8.5,
+      "medieval": 8.0,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_13th_ce_gothic_cathedrals_and_mongol_museum_artifact_plate": {
+    "tag_multipliers": {
+      "gothic": 8.5,
+      "medieval": 8.0,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_13th_ce_gothic_cathedrals_and_mongol_historical_codex": {
+    "tag_multipliers": {
+      "gothic": 8.5,
+      "medieval": 8.0,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_14th_ce_trecento_and_silk_road_illuminated_chronicle": {
+    "tag_multipliers": {
+      "medieval": 8.0,
+      "painterly": 7.0,
+      "ornate": 6.5,
+      "traditional": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_14th_ce_trecento_and_silk_road_oil_painting_gallery": {
+    "tag_multipliers": {
+      "medieval": 8.0,
+      "painterly": 7.0,
+      "ornate": 6.5,
+      "traditional": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_14th_ce_trecento_and_silk_road_architectural_panorama": {
+    "tag_multipliers": {
+      "medieval": 8.0,
+      "painterly": 7.0,
+      "ornate": 6.5,
+      "traditional": 6.0,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_14th_ce_trecento_and_silk_road_museum_artifact_plate": {
+    "tag_multipliers": {
+      "medieval": 8.0,
+      "painterly": 7.0,
+      "ornate": 6.5,
+      "traditional": 6.0,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_14th_ce_trecento_and_silk_road_historical_codex": {
+    "tag_multipliers": {
+      "medieval": 8.0,
+      "painterly": 7.0,
+      "ornate": 6.5,
+      "traditional": 6.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_15th_ce_quattrocento_renaissance_illuminated_chronicle": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "ornate": 7.5,
+      "mediterranean": 7.0,
+      "traditional": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_15th_ce_quattrocento_renaissance_oil_painting_gallery": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "ornate": 7.5,
+      "mediterranean": 7.0,
+      "traditional": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_15th_ce_quattrocento_renaissance_architectural_panorama": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "ornate": 7.5,
+      "mediterranean": 7.0,
+      "traditional": 6.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_15th_ce_quattrocento_renaissance_museum_artifact_plate": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "ornate": 7.5,
+      "mediterranean": 7.0,
+      "traditional": 6.5,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_15th_ce_quattrocento_renaissance_historical_codex": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "ornate": 7.5,
+      "mediterranean": 7.0,
+      "traditional": 6.5,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_16th_ce_tudor_and_sengoku_illuminated_chronicle": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_16th_ce_tudor_and_sengoku_oil_painting_gallery": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_16th_ce_tudor_and_sengoku_architectural_panorama": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_16th_ce_tudor_and_sengoku_museum_artifact_plate": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_16th_ce_tudor_and_sengoku_historical_codex": {
+    "tag_multipliers": {
+      "traditional": 8.0,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_17th_ce_baroque_and_edo_illuminated_chronicle": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_17th_ce_baroque_and_edo_oil_painting_gallery": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_17th_ce_baroque_and_edo_architectural_panorama": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_17th_ce_baroque_and_edo_museum_artifact_plate": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_17th_ce_baroque_and_edo_historical_codex": {
+    "tag_multipliers": {
+      "painterly": 8.5,
+      "feudal_japan": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_18th_ce_enlightenment_and_rococo_illuminated_chronicle": {
+    "tag_multipliers": {
+      "ornate": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "cozy": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_18th_ce_enlightenment_and_rococo_oil_painting_gallery": {
+    "tag_multipliers": {
+      "ornate": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "cozy": 6.5,
+      "painterly": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_18th_ce_enlightenment_and_rococo_architectural_panorama": {
+    "tag_multipliers": {
+      "ornate": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "cozy": 6.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_18th_ce_enlightenment_and_rococo_museum_artifact_plate": {
+    "tag_multipliers": {
+      "ornate": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "cozy": 6.5,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_18th_ce_enlightenment_and_rococo_historical_codex": {
+    "tag_multipliers": {
+      "ornate": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "cozy": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_19th_ce_victorian_and_romantic_illuminated_chronicle": {
+    "tag_multipliers": {
+      "steampunk": 8.0,
+      "retro": 7.5,
+      "gothic": 6.5,
+      "painterly": 6.5,
+      "ornate": 5.5,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_19th_ce_victorian_and_romantic_oil_painting_gallery": {
+    "tag_multipliers": {
+      "steampunk": 8.0,
+      "retro": 7.5,
+      "gothic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_19th_ce_victorian_and_romantic_architectural_panorama": {
+    "tag_multipliers": {
+      "steampunk": 8.0,
+      "retro": 7.5,
+      "gothic": 6.5,
+      "painterly": 6.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_19th_ce_victorian_and_romantic_museum_artifact_plate": {
+    "tag_multipliers": {
+      "steampunk": 8.0,
+      "retro": 7.5,
+      "gothic": 6.5,
+      "painterly": 6.5,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_19th_ce_victorian_and_romantic_historical_codex": {
+    "tag_multipliers": {
+      "steampunk": 8.0,
+      "retro": 7.5,
+      "gothic": 6.5,
+      "painterly": 6.5,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1810s_regency_ballroom_illuminated_chronicle": {
+    "tag_multipliers": {
+      "cozy": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "painterly": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1810s_regency_ballroom_oil_painting_gallery": {
+    "tag_multipliers": {
+      "cozy": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1810s_regency_ballroom_architectural_panorama": {
+    "tag_multipliers": {
+      "cozy": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "painterly": 6.5,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1810s_regency_ballroom_museum_artifact_plate": {
+    "tag_multipliers": {
+      "cozy": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "painterly": 6.5,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1810s_regency_ballroom_historical_codex": {
+    "tag_multipliers": {
+      "cozy": 8.0,
+      "pastel": 7.0,
+      "traditional": 7.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1880s_victorian_gaslight_illuminated_chronicle": {
+    "tag_multipliers": {
+      "steampunk": 8.5,
+      "gothic": 7.0,
+      "retro": 7.0,
+      "noir": 6.0,
+      "ornate": 5.5,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1880s_victorian_gaslight_oil_painting_gallery": {
+    "tag_multipliers": {
+      "steampunk": 8.5,
+      "gothic": 7.0,
+      "retro": 7.0,
+      "noir": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1880s_victorian_gaslight_architectural_panorama": {
+    "tag_multipliers": {
+      "steampunk": 8.5,
+      "gothic": 7.0,
+      "retro": 7.0,
+      "noir": 6.0,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1880s_victorian_gaslight_museum_artifact_plate": {
+    "tag_multipliers": {
+      "steampunk": 8.5,
+      "gothic": 7.0,
+      "retro": 7.0,
+      "noir": 6.0,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1880s_victorian_gaslight_historical_codex": {
+    "tag_multipliers": {
+      "steampunk": 8.5,
+      "gothic": 7.0,
+      "retro": 7.0,
+      "noir": 6.0,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1890s_belle_epoque_nouveau_illuminated_chronicle": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 7.5,
+      "ornate": 7.0,
+      "pastel": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1890s_belle_epoque_nouveau_oil_painting_gallery": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 7.5,
+      "ornate": 7.0,
+      "pastel": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1890s_belle_epoque_nouveau_architectural_panorama": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 7.5,
+      "ornate": 7.0,
+      "pastel": 6.0,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1890s_belle_epoque_nouveau_museum_artifact_plate": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 7.5,
+      "ornate": 7.0,
+      "pastel": 6.0,
+      "macro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1890s_belle_epoque_nouveau_historical_codex": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 7.5,
+      "ornate": 7.0,
+      "pastel": 6.0,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1900s_edwardian_expedition_illuminated_chronicle": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "steampunk": 7.0,
+      "analog_photo": 6.5,
+      "cozy": 6.0,
+      "ornate": 5.5,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1900s_edwardian_expedition_oil_painting_gallery": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "steampunk": 7.0,
+      "analog_photo": 6.5,
+      "cozy": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1900s_edwardian_expedition_architectural_panorama": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "steampunk": 7.0,
+      "analog_photo": 6.5,
+      "cozy": 6.0,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1900s_edwardian_expedition_museum_artifact_plate": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "steampunk": 7.0,
+      "analog_photo": 6.5,
+      "cozy": 6.0,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1900s_edwardian_expedition_historical_codex": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "steampunk": 7.0,
+      "analog_photo": 6.5,
+      "cozy": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1910s_early_aviation_and_deco_dawn_illuminated_chronicle": {
+    "tag_multipliers": {
+      "dieselpunk": 8.0,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "sky": 6.0,
+      "ornate": 5.5,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1910s_early_aviation_and_deco_dawn_oil_painting_gallery": {
+    "tag_multipliers": {
+      "dieselpunk": 8.0,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "sky": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1910s_early_aviation_and_deco_dawn_architectural_panorama": {
+    "tag_multipliers": {
+      "dieselpunk": 8.0,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "sky": 6.0,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1910s_early_aviation_and_deco_dawn_museum_artifact_plate": {
+    "tag_multipliers": {
+      "dieselpunk": 8.0,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "sky": 6.0,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_1910s_early_aviation_and_deco_dawn_historical_codex": {
+    "tag_multipliers": {
+      "dieselpunk": 8.0,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "sky": 6.0,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_20th_ce_modernist_and_space_age_illuminated_chronicle": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "space": 7.5,
+      "cinematic": 7.0,
+      "modern": 6.5,
+      "ornate": 5.5,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_20th_ce_modernist_and_space_age_oil_painting_gallery": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "space": 7.5,
+      "cinematic": 7.0,
+      "modern": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_20th_ce_modernist_and_space_age_architectural_panorama": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "space": 7.5,
+      "cinematic": 7.0,
+      "modern": 6.5,
+      "architecture": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_20th_ce_modernist_and_space_age_museum_artifact_plate": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "space": 7.5,
+      "cinematic": 7.0,
+      "modern": 6.5,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_20th_ce_modernist_and_space_age_historical_codex": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "space": 7.5,
+      "cinematic": 7.0,
+      "modern": 6.5,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_21st_ce_cyber_and_solarpunk_illuminated_chronicle": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "cyberpunk": 7.5,
+      "modern": 7.5,
+      "scifi": 7.0,
+      "ornate": 5.5,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_21st_ce_cyber_and_solarpunk_oil_painting_gallery": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "cyberpunk": 7.5,
+      "modern": 7.5,
+      "scifi": 7.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_21st_ce_cyber_and_solarpunk_architectural_panorama": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "cyberpunk": 7.5,
+      "modern": 7.5,
+      "scifi": 7.0,
+      "architecture": 6.0,
+      "cinematic": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_21st_ce_cyber_and_solarpunk_museum_artifact_plate": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "cyberpunk": 7.5,
+      "modern": 7.5,
+      "scifi": 7.0,
+      "macro": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "century_21st_ce_cyber_and_solarpunk_historical_codex": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "cyberpunk": 7.5,
+      "modern": 7.5,
+      "scifi": 7.0,
+      "cozy": 5.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }

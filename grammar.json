@@ -3071,6 +3071,10 @@
     {
       "pattern": "<MEDIUM_INTRO> {DECADE_CULTURAL_ICONS} beside {DECADE_ERA_ARTIFACTS}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {CENTURY_HISTORICAL_FIGURES} beside {CENTURY_ERA_ARTIFACTS}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6433,6 +6437,10 @@
     {
       "pattern": "<DECADE_TIME_CAPSULE_STORY>",
       "weight": 0.12
+    },
+    {
+      "pattern": "<CENTURY_CHRONICLE_STORY>",
+      "weight": 0.12
     }
   ],
   "PROMPT_LONG": [
@@ -9611,6 +9619,10 @@
     {
       "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
       "weight": 0.14
+    },
+    {
+      "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12512,6 +12524,10 @@
     },
     {
       "pattern": "<DECADE_TIME_CAPSULE_STORY> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<CENTURY_CHRONICLE_STORY> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.16
     }
   ],
@@ -16145,6 +16161,10 @@
     {
       "pattern": "{DECADE_CULTURAL_ICONS}",
       "weight": 0.14
+    },
+    {
+      "pattern": "{CENTURY_HISTORICAL_FIGURES}",
+      "weight": 0.14
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [
@@ -16224,6 +16244,16 @@
     },
     {
       "pattern": "<ARTIST_VISION_LEAD> {DECADE_CULTURAL_ICONS} and <CAST_AND_ARCHETYPE> {DIALOGUE_ACTION} near {DECADE_ERA_ARTIFACTS}. <CELESTIAL_WEATHER_PANORAMA> <OPTICAL_LIGHT_SIGNATURE>",
+      "weight": 0.5
+    }
+  ],
+  "CENTURY_CHRONICLE_STORY": [
+    {
+      "pattern": "<MEDIUM_INTRO> {CENTURY_HISTORICAL_FIGURES} inside {ARCHITECTURAL_INTERIOR} during {TIME_OF_DAY}, examining {CENTURY_ERA_ARTIFACTS}. <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> {CENTURY_HISTORICAL_FIGURES} stands {DYNAMIC_POSE} beside {CENTURY_ERA_ARTIFACTS} in {SETTING.article}. <CELESTIAL_WEATHER_PANORAMA> <OPTICAL_LIGHT_SIGNATURE>",
       "weight": 0.5
     }
   ]
