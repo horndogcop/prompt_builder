@@ -1,4 +1,4 @@
-use crate::model::{GeneratedPrompt, GrammarBranch, GrammarMap, ThemeMap, VocabEntry, VocabMap};
+use crate::model::{GeneratedPrompt, GrammarBranch, GrammarMap, Text, ThemeMap, VocabEntry, VocabMap};
 use anyhow::{anyhow, bail, Context, Result};
 use rand::distributions::WeightedIndex;
 use rand::prelude::*;
@@ -7,9 +7,7 @@ use std::collections::{HashMap, HashSet};
 use std::fs;
 use std::path::Path;
 
-pub const DEFAULT_GRAMMAR_JSON: &str = include_str!("../grammar.json");
-pub const DEFAULT_VOCAB_JSON: &str = include_str!("../vocab.json");
-pub const DEFAULT_THEMES_JSON: &str = include_str!("../themes.json");
+pub const EMBEDDED_DATA_ZST: &[u8] = include_bytes!(concat!(env!("OUT_DIR"), "/embedded_data.bin.zst"));
 
 const ARTIST_SUFFIXES: [&str; 2] = ["_ARTIST", "_DIRECTOR_STYLE"];
 
@@ -34,31 +32,36 @@ impl PromptEngine {
         themes_path: Option<&Path>,
         tag_balance: f64,
     ) -> Result<Self> {
-        let grammar_str = match grammar_path {
-            Some(p) if p.exists() => {
-                fs::read_to_string(p).with_context(|| format!("Reading {}", p.display()))?
-            }
-            _ => DEFAULT_GRAMMAR_JSON.to_string(),
-        };
-        let vocab_str = match vocab_path {
-            Some(p) if p.exists() => {
-                fs::read_to_string(p).with_context(|| format!("Reading {}", p.display()))?
-            }
-            _ => DEFAULT_VOCAB_JSON.to_string(),
-        };
-        let themes_str = match themes_path {
-            Some(p) if p.exists() => {
-                fs::read_to_string(p).with_context(|| format!("Reading {}", p.display()))?
-            }
-            _ => DEFAULT_THEMES_JSON.to_string(),
-        };
+        let (mut base_grammar, mut base_vocab, mut themes): (GrammarMap, VocabMap, ThemeMap) =
+            if grammar_path.is_none() && vocab_path.is_none() && themes_path.is_none() {
+                let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
+                    .context("Decompressing embedded binary dataset")?;
+                bincode::deserialize(&raw_bin)
+                    .context("Deserializing embedded binary dataset")?
+            } else {
+                // Only decode embedded fallback if at least one path is omitted
+                if grammar_path.is_none() || vocab_path.is_none() || themes_path.is_none() {
+                    let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
+                        .context("Decompressing embedded binary dataset")?;
+                    bincode::deserialize(&raw_bin)
+                        .context("Deserializing embedded binary dataset")?
+                } else {
+                    (HashMap::new(), HashMap::new(), HashMap::new())
+                }
+            };
 
-        let base_grammar: GrammarMap =
-            serde_json::from_str(&grammar_str).context("Parsing grammar JSON")?;
-        let base_vocab: VocabMap =
-            serde_json::from_str(&vocab_str).context("Parsing vocab JSON")?;
-        let themes: ThemeMap =
-            serde_json::from_str(&themes_str).context("Parsing themes JSON")?;
+        if let Some(p) = grammar_path {
+            let s = fs::read_to_string(p).with_context(|| format!("Reading {}", p.display()))?;
+            base_grammar = serde_json::from_str(&s).context("Parsing grammar JSON")?;
+        }
+        if let Some(p) = vocab_path {
+            let s = fs::read_to_string(p).with_context(|| format!("Reading {}", p.display()))?;
+            base_vocab = serde_json::from_str(&s).context("Parsing vocab JSON")?;
+        }
+        if let Some(p) = themes_path {
+            let s = fs::read_to_string(p).with_context(|| format!("Reading {}", p.display()))?;
+            themes = serde_json::from_str(&s).context("Parsing themes JSON")?;
+        }
 
         let mut tag_doc_freq: HashMap<String, usize> = HashMap::new();
         for entries in base_vocab.values() {
@@ -108,7 +111,7 @@ impl PromptEngine {
             bail!("No themes defined in themes.json.");
         }
 
-        let mut available: Vec<String> = self.themes.keys().cloned().collect();
+        let mut available: Vec<String> = self.themes.keys().map(|k| k.to_string()).collect();
         available.sort();
 
         let mut raw_entries: Vec<(String, f64)> = Vec::new();
@@ -227,7 +230,7 @@ impl PromptEngine {
         let mut vocab = self.base_vocab.clone();
 
         if !weighted_themes.is_empty() {
-            let mut merged_overrides: HashMap<String, Vec<GrammarBranch>> = HashMap::new();
+            let mut merged_overrides: HashMap<Text, Vec<GrammarBranch>> = HashMap::new();
             for (name, ratio) in weighted_themes {
                 if let Some(theme) = self.themes.get(name) {
                     for (rule_key, patterns) in &theme.rule_overrides {
@@ -380,7 +383,7 @@ impl PromptEngine {
         }
 
         let mut template = format!("<{}>", start_rule);
-        let mut used_patterns: HashSet<String> = HashSet::new();
+        let mut used_patterns: HashSet<Text> = HashSet::new();
         let mut rule_counts: HashMap<String, usize> = HashMap::new();
 
         for _ in 0..50 {
@@ -487,7 +490,7 @@ impl PromptEngine {
 
             used_values.insert(chosen.value.to_lowercase());
             slots_used.push(slot_key.to_string());
-            tags_used.extend(chosen.tags.iter().cloned());
+            tags_used.extend(chosen.tags.iter().map(|t| t.to_string()));
 
             apply_modifiers(&chosen.value, &mods)
         });

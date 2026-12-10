@@ -33,6 +33,10 @@ struct Cli {
     #[arg(long, global = true)]
     themes: Option<PathBuf>,
 
+    /// Ignore local JSON files in the current directory and force the built-in compressed bundle
+    #[arg(long, global = true)]
+    embedded: bool,
+
     #[command(subcommand)]
     command: Option<Commands>,
 }
@@ -134,11 +138,14 @@ enum Commands {
     },
 }
 
-fn default_path_if_exists(flag_path: Option<&Path>, fallback_name: &str) -> Option<PathBuf> {
-    if let Some(p) = flag_path {
-        return Some(p.to_path_buf());
+fn resolve_config_path(flag: Option<PathBuf>, default_name: &str, force_embedded: bool) -> Option<PathBuf> {
+    if force_embedded {
+        return flag;
     }
-    let local = PathBuf::from(fallback_name);
+    if flag.is_some() {
+        return flag;
+    }
+    let local = PathBuf::from(default_name);
     if local.exists() {
         Some(local)
     } else {
@@ -157,9 +164,9 @@ fn resolve_ansi(color_flag: &str) -> bool {
 
 fn main() -> Result<()> {
     let cli = Cli::parse();
-    let g_path = default_path_if_exists(cli.grammar.as_deref(), "grammar.json");
-    let v_path = default_path_if_exists(cli.vocab.as_deref(), "vocab.json");
-    let t_path = default_path_if_exists(cli.themes.as_deref(), "themes.json");
+    let g_path = resolve_config_path(cli.grammar, "grammar.json", cli.embedded);
+    let v_path = resolve_config_path(cli.vocab, "vocab.json", cli.embedded);
+    let t_path = resolve_config_path(cli.themes, "themes.json", cli.embedded);
 
     let cmd = cli.command.unwrap_or(Commands::Generate {
         length: "medium".to_string(),
@@ -279,7 +286,7 @@ fn main() -> Result<()> {
             };
 
             if list_themes {
-                let mut names: Vec<&String> = engine.themes.keys().collect();
+                let mut names: Vec<&str> = engine.themes.keys().map(AsRef::as_ref).collect();
                 names.sort();
                 println!("{}{}Available themes ({}):{}", c_cyan, c_bold, names.len(), c_reset);
                 for n in names {

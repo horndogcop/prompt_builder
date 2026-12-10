@@ -1,36 +1,43 @@
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 
+#[cfg(feature = "arc-str")]
+pub type Text = std::sync::Arc<str>;
+
+#[cfg(not(feature = "arc-str"))]
+pub type Text = String;
+
 #[derive(Debug, Clone, Deserialize, Serialize)]
 pub struct GrammarBranch {
-    pub pattern: String,
+    pub pattern: Text,
     #[serde(default = "default_weight")]
     pub weight: f64,
 }
 
 #[derive(Debug, Clone, Deserialize, Serialize)]
 pub struct VocabEntry {
-    pub value: String,
+    pub value: Text,
     #[serde(default = "default_weight")]
     pub weight: f64,
     #[serde(default)]
-    pub tags: Vec<String>,
+    pub tags: Vec<Text>,
 }
 
 #[derive(Debug, Clone, Deserialize, Serialize, Default)]
 pub struct ThemeConfig {
     #[serde(default)]
-    pub tag_multipliers: HashMap<String, f64>,
+    pub tag_multipliers: HashMap<Text, f64>,
     #[serde(default)]
-    pub exclude_tags: Vec<String>,
+    pub exclude_tags: Vec<Text>,
     #[serde(default)]
-    pub rule_overrides: HashMap<String, Vec<GrammarBranch>>,
+    pub rule_overrides: HashMap<Text, Vec<GrammarBranch>>,
 }
 
-pub type GrammarMap = HashMap<String, Vec<GrammarBranch>>;
-pub type VocabMap = HashMap<String, Vec<VocabEntry>>;
-pub type ThemeMap = HashMap<String, ThemeConfig>;
+pub type GrammarMap = HashMap<Text, Vec<GrammarBranch>>;
+pub type VocabMap = HashMap<Text, Vec<VocabEntry>>;
+pub type ThemeMap = HashMap<Text, ThemeConfig>;
 
+#[allow(dead_code)]
 #[derive(Debug, Clone, Serialize)]
 pub struct GeneratedPrompt {
     pub seed: u64,

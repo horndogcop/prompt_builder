@@ -1,4 +1,5 @@
 use crate::engine::{apply_modifiers, weighted_choice, PromptEngine};
+use crate::model::Text;
 use anyhow::Result;
 use crossterm::{
     event::{self, DisableMouseCapture, EnableMouseCapture, Event, KeyCode, KeyEventKind},
@@ -31,9 +32,9 @@ pub struct SlotInstance {
 
 #[derive(Clone, Debug)]
 pub struct PickerEntry {
-    pub value: String,
+    pub value: Text,
     pub weight: f64,
-    pub tags: Vec<String>,
+    pub tags: Vec<Text>,
 }
 
 pub struct TuiLaunchConfig {
@@ -99,7 +100,7 @@ impl<'a> TuiApp<'a> {
             "random".to_string(),
             "random:2".to_string(),
         ];
-        let mut keys: Vec<String> = engine.themes.keys().cloned().collect();
+        let mut keys: Vec<String> = engine.themes.keys().map(|k| k.to_string()).collect();
         keys.sort();
         theme_names.extend(keys);
 
@@ -331,7 +332,7 @@ impl<'a> TuiApp<'a> {
         used.insert(chosen.value.to_lowercase());
         let mod_refs: Vec<&str> = mods.iter().map(String::as_str).collect();
         let rendered = apply_modifiers(&chosen.value, &mod_refs);
-        (chosen.value.clone(), rendered)
+        (chosen.value.to_string(), rendered)
     }
 
     fn reroll_single_slot(&mut self) {
@@ -470,7 +471,7 @@ impl<'a> TuiApp<'a> {
             ) {
                 let mod_refs: Vec<&str> = slot.modifiers.iter().map(String::as_str).collect();
                 let rendered = apply_modifiers(&entry.value, &mod_refs);
-                slot.raw_value = entry.value.clone();
+                slot.raw_value = entry.value.to_string();
                 slot.rendered_value = rendered.clone();
                 slot.locked = true;
                 let s_key = slot.slot_key.clone();
@@ -880,7 +881,7 @@ impl<'a> TuiApp<'a> {
                 let tags = if e.tags.is_empty() || w < 48 {
                     String::new()
                 } else {
-                    format!(" ({})", e.tags.iter().take(4).cloned().collect::<Vec<_>>().join(", "))
+                    format!(" ({})", e.tags.iter().take(4).map(AsRef::as_ref).collect::<Vec<_>>().join(", "))
                 };
                 ListItem::new(format!("[{:4.2}] {}{}", e.weight, e.value, tags))
             })

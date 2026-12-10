@@ -1,4 +1,5 @@
 use crate::engine::PromptEngine;
+use crate::model::Text;
 use anyhow::Result;
 use regex::Regex;
 use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
@@ -6,8 +7,8 @@ use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 const VALID_MODIFIERS: [&str; 5] = ["plural", "article", "cap", "upper", "lower"];
 const REQUIRED_STARTS: [&str; 4] = ["PROMPT_SHORT", "PROMPT_MEDIUM", "PROMPT_LONG", "PROMPT_MAX"];
 
-pub fn find_terminating_rules(engine: &PromptEngine, rule_re: &Regex) -> HashSet<String> {
-    let mut terminating: HashSet<String> = HashSet::new();
+pub fn find_terminating_rules(engine: &PromptEngine, rule_re: &Regex) -> HashSet<Text> {
+    let mut terminating: HashSet<Text> = HashSet::new();
     let mut changed = true;
 
     while changed {
@@ -24,7 +25,7 @@ pub fn find_terminating_rules(engine: &PromptEngine, rule_re: &Regex) -> HashSet
                     .captures_iter(&branch.pattern)
                     .map(|c| c[1].to_string())
                     .collect();
-                if sub_rules.iter().all(|sr| terminating.contains(sr)) {
+                if sub_rules.iter().all(|sr| terminating.contains(sr.as_str())) {
                     terminating.insert(rule_name.clone());
                     changed = true;
                     break;
@@ -48,12 +49,12 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
         }
     }
 
-    let mut referenced_rules: HashSet<String> =
+    let mut referenced_rules: HashSet<Text> =
         REQUIRED_STARTS.iter().map(|s| s.to_string()).collect();
-    let mut referenced_slots: HashSet<String> = HashSet::new();
-    let mut adjacency: HashMap<String, HashSet<String>> = HashMap::new();
+    let mut referenced_slots: HashSet<Text> = HashSet::new();
+    let mut adjacency: HashMap<String, HashSet<Text>> = HashMap::new();
 
-    let mut sorted_rules: Vec<&String> = engine.base_grammar.keys().collect();
+    let mut sorted_rules: Vec<&Text> = engine.base_grammar.keys().collect();
     sorted_rules.sort();
 
     for rule_name in sorted_rules {
@@ -63,7 +64,7 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
             continue;
         }
         let mut total_w = 0.0;
-        let mut seen_pats: HashSet<String> = HashSet::new();
+        let mut seen_pats: HashSet<Text> = HashSet::new();
 
         for (idx, b) in branches.iter().enumerate() {
             total_w += b.weight.max(0.0);
@@ -87,7 +88,7 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
                     .entry(rule_name.clone())
                     .or_default()
                     .insert(target.clone());
-                if !engine.base_grammar.contains_key(&target) {
+                if !engine.base_grammar.contains_key(target.as_str()) {
                     errors.push(format!(
                         "[grammar] <{}> references undefined rule <{}>.",
                         rule_name, target
@@ -98,7 +99,7 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
             for cap in slot_re.captures_iter(&b.pattern) {
                 let slot = cap[1].to_string();
                 referenced_slots.insert(slot.clone());
-                if !engine.base_vocab.contains_key(&slot) {
+                if !engine.base_vocab.contains_key(slot.as_str()) {
                     errors.push(format!(
                         "[grammar] <{}> references undefined slot {{{}}}.",
                         rule_name, slot
@@ -133,7 +134,7 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
     non_terminating.sort();
 
     if !non_terminating.is_empty() {
-        let non_term_set: HashSet<String> = non_terminating.iter().cloned().collect();
+        let non_term_set: HashSet<Text> = non_terminating.iter().cloned().collect();
         let mut visiting: HashSet<String> = HashSet::new();
         let mut visited: HashSet<String> = HashSet::new();
         let mut reported: HashSet<String> = HashSet::new();
@@ -141,16 +142,16 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
         fn dfs(
             node: &str,
             trail: &mut Vec<String>,
-            adj: &HashMap<String, HashSet<String>>,
-            non_term: &HashSet<String>,
-            visiting: &mut HashSet<String>,
-            visited: &mut HashSet<String>,
-            reported: &mut HashSet<String>,
+            adj: &HashMap<String, HashSet<Text>>,
+            non_term: &HashSet<Text>,
+            visiting: &mut HashSet<Text>,
+            visited: &mut HashSet<Text>,
+            reported: &mut HashSet<Text>,
             errors: &mut Vec<String>,
         ) {
             visiting.insert(node.to_string());
             if let Some(neighbors) = adj.get(node) {
-                let mut sorted_n: Vec<&String> = neighbors.iter().collect();
+                let mut sorted_n: Vec<&Text> = neighbors.iter().collect();
                 sorted_n.sort();
                 for nb in sorted_n {
                     if visiting.contains(nb) {
@@ -196,8 +197,8 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
         }
     }
 
-    let mut all_vocab_tags: HashSet<String> = HashSet::new();
-    let mut sorted_slots: Vec<&String> = engine.base_vocab.keys().collect();
+    let mut all_vocab_tags: HashSet<Text> = HashSet::new();
+    let mut sorted_slots: Vec<&Text> = engine.base_vocab.keys().collect();
     sorted_slots.sort();
 
     for slot_name in sorted_slots {
@@ -206,7 +207,7 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
             errors.push(format!("[vocab] Slot {{{}}} must be non-empty.", slot_name));
             continue;
         }
-        let mut seen_vals: HashSet<String> = HashSet::new();
+        let mut seen_vals: HashSet<Text> = HashSet::new();
         let mut total_w = 0.0;
 
         for (idx, entry) in entries.iter().enumerate() {
@@ -236,12 +237,12 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
         }
     }
 
-    let mut sorted_themes: Vec<&String> = engine.themes.keys().collect();
+    let mut sorted_themes: Vec<&Text> = engine.themes.keys().collect();
     sorted_themes.sort();
 
     for t_name in sorted_themes {
         let cfg = &engine.themes[t_name];
-        let mut boosted: HashSet<String> = HashSet::new();
+        let mut boosted: HashSet<Text> = HashSet::new();
 
         for (tag, &mult) in &cfg.tag_multipliers {
             boosted.insert(tag.clone());
@@ -285,8 +286,8 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
                 for cap in rule_re.captures_iter(&b.pattern) {
                     let target = cap[1].to_string();
                     referenced_rules.insert(target.clone());
-                    if !engine.base_grammar.contains_key(&target)
-                        && !cfg.rule_overrides.contains_key(&target)
+                    if !engine.base_grammar.contains_key(target.as_str())
+                        && !cfg.rule_overrides.contains_key(target.as_str())
                     {
                         errors.push(format!(
                             "[themes] '{}' override <{}> references undefined <{}>.",
@@ -297,7 +298,7 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
                 for cap in slot_re.captures_iter(&b.pattern) {
                     let slot = cap[1].to_string();
                     referenced_slots.insert(slot.clone());
-                    if !engine.base_vocab.contains_key(&slot) {
+                    if !engine.base_vocab.contains_key(slot.as_str()) {
                         errors.push(format!(
                             "[themes] '{}' override <{}> references undefined {{{}}}.",
                             t_name, rule_key, slot
@@ -308,20 +309,20 @@ pub fn run_lint(engine: &PromptEngine, strict: bool, use_ansi: bool) -> Result<b
         }
     }
 
-    let mut unused_rules: Vec<&String> = engine
+    let mut unused_rules: Vec<&Text> = engine
         .base_grammar
         .keys()
-        .filter(|r| !referenced_rules.contains(*r))
+        .filter(|r| !referenced_rules.contains(r.as_str()))
         .collect();
     unused_rules.sort();
     for r in unused_rules {
         warnings.push(format!("[grammar] Unused rule <{}> is never referenced.", r));
     }
 
-    let mut unused_slots: Vec<&String> = engine
+    let mut unused_slots: Vec<&Text> = engine
         .base_vocab
         .keys()
-        .filter(|s| !referenced_slots.contains(*s))
+        .filter(|s| !referenced_slots.contains(s.as_str()))
         .collect();
     unused_slots.sort();
     for s in unused_slots {
@@ -380,10 +381,10 @@ pub fn run_coverage_audit(
     let rule_re = Regex::new(r"<([A-Z0-9_]+)>").unwrap();
     let slot_re = Regex::new(r"\{([A-Z0-9_]+)((?:\.[a-z]+)*)\}").unwrap();
 
-    let mut tag_counts: BTreeMap<String, usize> = BTreeMap::new();
-    let mut tag_slots: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
+    let mut tag_counts: BTreeMap<Text, usize> = BTreeMap::new();
+    let mut tag_slots: BTreeMap<Text, BTreeSet<Text>> = BTreeMap::new();
     let mut untagged: Vec<String> = Vec::new();
-    let mut small_slots: Vec<(String, usize)> = Vec::new();
+    let mut small_slots: Vec<(Text, usize)> = Vec::new();
     let mut total_entries = 0usize;
 
     for (slot, entries) in &engine.base_vocab {
@@ -402,9 +403,9 @@ pub fn run_coverage_audit(
         }
     }
 
-    let mut boost_counts: BTreeMap<String, usize> = BTreeMap::new();
-    let mut exclude_counts: BTreeMap<String, usize> = BTreeMap::new();
-    let mut all_tags: BTreeSet<String> = tag_counts.keys().cloned().collect();
+    let mut boost_counts: BTreeMap<Text, usize> = BTreeMap::new();
+    let mut exclude_counts: BTreeMap<Text, usize> = BTreeMap::new();
+    let mut all_tags: BTreeSet<Text> = tag_counts.keys().cloned().collect();
 
     for cfg in engine.themes.values() {
         for t in cfg.tag_multipliers.keys() {
@@ -479,10 +480,10 @@ pub fn run_coverage_audit(
         println!("   - {{{}}}: {} entries", s, c);
     }
 
-    let mut starved: Vec<(String, usize, usize)> = Vec::new();
+    let mut starved: Vec<(Text, usize, usize)> = Vec::new();
     for (t_name, cfg) in &engine.themes {
-        let boosted: HashSet<&String> = cfg.tag_multipliers.keys().collect();
-        let excluded: HashSet<&String> = cfg.exclude_tags.iter().collect();
+        let boosted: HashSet<&Text> = cfg.tag_multipliers.keys().collect();
+        let excluded: HashSet<&Text> = cfg.exclude_tags.iter().collect();
         let mut hits = 0usize;
         let mut surviving = 0usize;
 
@@ -538,10 +539,10 @@ pub fn run_coverage_audit(
         }
     }
 
-    let underused_rules: Vec<&String> = engine
+    let underused_rules: Vec<&Text> = engine
         .base_grammar
         .keys()
-        .filter(|r| !REQUIRED_STARTS.contains(&r.as_str()) && *rule_refs.get(*r).unwrap_or(&0) <= 1)
+        .filter(|r| !REQUIRED_STARTS.contains(&r.as_ref()) && *rule_refs.get(r.as_str()).unwrap_or(&0) <= 1)
         .collect();
     println!(
         "\n5. UNDERUSED GRAMMAR RULES (referenced <= 1 time): {} found",

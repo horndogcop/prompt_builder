@@ -1,12 +1,12 @@
 # Grammar-Based Image Prompt Builder & Responsive TUI
 
-A dual **Rust** (single compiled binary with embedded configs) and **zero-dependency Python** engine for generating richly structured, era-accurate natural-language image prompts from recursive context-free grammars, tagged vocabulary pools, and weighted theme blends.
+A dual **Rust** (single compiled binary with compile-time compressed binary configs) and **zero-dependency Python** engine for generating richly structured, era-accurate natural-language image prompts from recursive context-free grammars, tagged vocabulary pools, and weighted theme blends.
 
 ## Project Structure
 
 | File / Directory | Role |
 | :--- | :--- |
-| `Cargo.toml`, `src/*.rs` | Compiled Rust binary (`promptgen`) combining `generate`, `tui`, `lint`, `audit`, and `merge` with `grammar.json`, `vocab.json`, and `themes.json` embedded as fallbacks. |
+| `Cargo.toml`, `build.rs`, `src/*.rs` | Compiled Rust binary (`promptgen`) combining `generate`, `tui`, `lint`, `audit`, and `merge`. At compile time, `build.rs` serializes `grammar.json`, `vocab.json`, and `themes.json` into `bincode` + `zstd` so the binary runs standalone without external files or extraction. |
 | `prompt_builder.py` | Python CLI generator supporting weighted theme blending, IDF tag balancing, ANSI color output, clipboard copy, word-count windows, and batch exports. |
 | `tui_playground.py` | Python responsive `curses` TUI (auto-adapting to landscape and portrait terminals) with live slot browsing, locking, and 2-theme ratio mixing. |
 | `lint_config.py` | Static validator checking undefined rules/slots, invalid modifiers, tag conflicts, and inductive recursive base cases. |
@@ -15,7 +15,7 @@ A dual **Rust** (single compiled binary with embedded configs) and **zero-depend
 | `grammar.json` | 70 recursive and modular grammar rules across 4 length tiers (`short`, `medium`, `long`, `max`). |
 | `vocab.json` | 1,150+ weighted vocabulary entries organized across 70 domain-specific slots and 72 semantic tags. |
 | `themes.json` | 332 curated aesthetic, era, medium, and biome themes with `tag_multipliers`, `exclude_tags`, and `rule_overrides`. |
-| `pyproject.toml`, `Makefile` | Python packaging metadata and one-word task shortcuts (`make tui`, `make lint`, `make audit`, `make rust-build`). |
+| `pyproject.toml`, `Makefile` | Python packaging metadata and one-word task shortcuts (`make tui`, `make rust-build-arc`, `make rust-install-arc`). |
 
 ---
 
@@ -24,12 +24,23 @@ A dual **Rust** (single compiled binary with embedded configs) and **zero-depend
 ### Build & Global Install
 
 ```bash
-# Build optimized release binary at ./target/release/promptgen
-cargo build --release
+# Build standard release binary at ./target/release/promptgen
+make rust-build
 
-# Optional: Install globally on your PATH (runs from any directory using embedded JSON configs)
-cargo install --path .
+# Build with Arc<str> reference-counted strings (eliminates string heap allocations during theme blending)
+make rust-build-arc
+
+# Install globally on your PATH (runs from any folder using the baked-in compressed dataset)
+make rust-install
+make rust-install-arc
 ```
+
+### Config Resolution & `--embedded` Mode
+
+`promptgen` resolves data sources in this order:
+1. **Explicit CLI overrides** (`--grammar <PATH>`, `--vocab <PATH>`, `--themes <PATH>`) always take priority.
+2. **Local JSON files** (`./grammar.json`, `./vocab.json`, `./themes.json`) are detected automatically when present in your current directory.
+3. **Built-in compressed bundle** (`bincode` + `zstd`) decompresses directly in memory (<1 ms, zero disk extraction) whenever you run outside a project folder or pass `--embedded`.
 
 ### Rust Subcommands (`generate`, `tui`, `lint`, `audit`, `merge`)
 
@@ -37,22 +48,23 @@ cargo install --path .
 # 1. Generate a weighted 70/30 theme blend with ANSI colors and clipboard copy
 ./target/release/promptgen generate --theme cyberpunk:0.7+feudal_japan:0.3 --length long --color on --clip
 
-# 2. High-speed batch generation (10,000 prompts) with word-count bounds and stats
+# 2. Force the built-in compressed bundle even when local JSON files exist
+./target/release/promptgen --embedded generate --theme random:2 --length max
+
+# 3. High-speed batch generation (10,000 prompts) with word-count bounds and stats
 ./target/release/promptgen generate --theme random:2 --length long --min-words 65 --max-words 110 --count 10000 --output batch_10k.jsonl --stats
 
-# 3. Launch the responsive landscape/portrait ratatui TUI
+# 4. Launch the responsive landscape/portrait ratatui TUI
 ./target/release/promptgen tui --theme cyberpunk --secondary-theme feudal_japan --ratio 0.75 --length max --clip
 
-# 4. Validate configs & run 6-point coverage audit
+# 5. Validate configs & run 6-point coverage audit
 ./target/release/promptgen lint --strict
 ./target/release/promptgen audit
 
-# 5. Safely deep-merge a JSON patch with dry-run or .bak backup
+# 6. Safely deep-merge a JSON patch with dry-run or .bak backup
 ./target/release/promptgen merge vocab.json new_vocab_patch.json --dry-run
 ./target/release/promptgen merge themes.json new_themes_patch.json --backup
 ```
-
-*Note: Global flags `--grammar <PATH>`, `--vocab <PATH>`, and `--themes <PATH>` work on every subcommand. When omitted, `promptgen` automatically loads local `./grammar.json`, `./vocab.json`, and `./themes.json` if present, or falls back to the copies baked inside the binary.*
 
 ---
 
