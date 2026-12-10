@@ -261574,5 +261574,1371 @@
         "traditional"
       ]
     }
+  ],
+  "CHARACTER_REACTION": [
+    {
+      "value": "gasping in wide-eyed wonder as golden light spills across their face",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "freezing mid-step with parted lips and awestruck eyes",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "tilting their head back in breathless amazement at the sight above",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "clasping both hands over their chest in quiet, reverent awe",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "kneeling slowly in stunned fascination before the glowing discovery",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "reaching out a trembling hand as if afraid the vision might vanish",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "blinking in disbelief as luminous motes drift past their eyelashes",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "standing transfixed with an expression of pure childlike marvel",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "leaning forward eagerly with eyes sparkling in reflected starlight",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "whispering in hushed astonishment while holding a lantern aloft",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "staring upward with wind-tousled hair and an expression of sudden revelation",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "pausing mid-gesture as a wave of quiet wonder washes over them",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "raising one hand to shield their eyes from a sudden brilliant glow",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "gazing in serene, contemplative fascination at the horizon",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "smiling softly with tears of quiet joy catching the warm light",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "stepping closer with unguarded curiosity and parted lips",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "resting a hand against their heart in overwhelming gratitude",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "watching with rapt, motionless attention as magic unfolds",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "looking over their shoulder in breathless enchantment",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "holding their breath in a moment of suspended, timeless awe",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "whimsical",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "reeling back a half-step with narrowed, suspicious eyes",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "glancing sharply over one shoulder into the encroaching shadows",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "tensing their posture with one hand resting near a concealed hilt",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "furrowing their brow in intense, guarded concentration",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "peering cautiously around a stone archway with bated breath",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "raising a flickering lantern defensively into the gathering mist",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "stiffening suddenly at an unseen sound echoing down the corridor",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "clenching their jaw in quiet, steely determination",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "squinting through driving rain with a grim, watchful expression",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "stepping backward slowly while keeping their eyes locked ahead",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "shielding a fragile flame from a sudden gust of cold wind",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "holding up a cautionary hand to signal silence to companions",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "scanning the rooftops above with keen, calculating vigilance",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "gripping the edge of a map table as tension fills the room",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "flinching slightly as sparks erupt beside their shoulder",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "narrowing their eyes behind round brass spectacles in sudden realization",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "standing poised on the balls of their feet, ready to bolt or strike",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "glancing down at a ticking pocket watch with mounting urgency",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "pressing their back against a rain-slicked wall in watchful silence",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "exhaling a slow plume of breath into the freezing night air",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "gothic",
+        "horror",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "bursting into a hearty, unrestrained laugh with head thrown back",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "stifling a sly, knowing smirk behind a gloved hand",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "raising one eyebrow in dry, deadpan amusement",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "grinning mischievously while hiding a small curiosity behind their back",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "winking playfully at the viewer over the rim of a teacup",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "chuckling warmly with crinkled eyes and an easy, relaxed posture",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "shrugging with palms upturned in exaggerated, theatrical bewilderment",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "covering their mouth to suppress a sudden fit of giggles",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "tilting their hat back with a confident, roguish grin",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "beaming with triumphant pride beside a freshly completed contraption",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "rolling their eyes affectionately at a companion's antics",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "gesturing animatedly mid-story with lively, expressive hands",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "offering a warm, welcoming toast with a raised mug",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "leaning casually against a doorframe with a crooked half-smile",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "looking down in comic dismay at a spilled stack of parchments",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "scratching their head in puzzled, good-natured confusion",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "clapping their hands together in sudden, gleeful inspiration",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "flashing a theatrical bow with sweeping arm movement",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "grinning from ear to ear while cradling a freshly baked pastry",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "sharing a conspiratorial side-glance and a quiet chuckle",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "standing in stoic, unshakeable calm amidst swirling chaos",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "bowing their head slightly in solemn, dignified reflection",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "resting their chin on one hand in deep philosophical thought",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "gazing steadily ahead with quiet, weather-beaten resolve",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "closing their eyes peacefully as a gentle breeze stirs their cloak",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "tracing a finger thoughtfully along an ancient carved inscription",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "adjusting their spectacles with calm, methodical precision",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "folding their arms across their chest with composed authority",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "looking wistfully out a rain-streaked window at twilight",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "kneeling beside a fallen companion in tender, quiet solidarity",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "standing tall against gale-force winds with a steady gaze",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "holding a quill poised above parchment in deep contemplation",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "listening intently with a calm, empathetic expression",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "gazing down at an heirloom pocket watch with bittersweet nostalgia",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "maintaining serene composure as embers drift around them",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "resting both hands on the pommel of a sword in silent vigil",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "observing the bustling street below with detached curiosity",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "offering a reassuring nod of quiet encouragement",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "breathing deeply with shoulders relaxed in morning sunlight",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "standing motionless like a carved statue in the half-light",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "realistic",
+        "moody",
+        "portrait"
+      ]
+    },
+    {
+      "value": "ducking instinctively as a shower of golden sparks rains overhead",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "leaping backward in startled surprise as a potion flask bubbles over",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "scrambling to catch a fluttering sheaf of loose pages in the wind",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "flinging both arms wide to balance on a narrow, swaying ledge",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "recoiling in dramatic shock with wide eyes and raised hands",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "lunging forward to steady a wobbling stack of antique books",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "spinning around abruptly with cloak billowing in a dramatic swirl",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "crouching low behind an overturned wooden crate as chaos erupts",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "waving both arms frantically to flag down a passing airship",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "gripping their hat with one hand while bracing against a sudden squall",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "tripping mid-stride over a coiled rope with comedic alarm",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "bracing both hands against a heavy oak door to hold it shut",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "vaulting cleanly over a low stone wall in fluid motion",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "darting sideways to dodge a stray clockwork automaton",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "gasping as a sudden gust extinguishes every candle in the room",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "throwing up one arm to deflect a blinding flash of light",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "teetering on tiptoe to reach a glowing volume on the highest shelf",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "sliding to a halt across polished marble with scattered papers flying",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "clutching a compass tightly as the deck pitches beneath their feet",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "whirling toward a sudden flash of lightning outside the window",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "surreal",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "celebrating with a fist raised high in triumphant victory",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "extending an open hand in a gesture of peace and alliance",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "pointing dramatically toward a distant landmark on the horizon",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "kneeling to examine fresh tracks pressed into damp earth",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "holding a glowing crystal aloft to illuminate a dark cavern",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "leaning over a glowing holographic console with rapid hand movements",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "adjusting a brass telescope eyepiece with one eye squinted shut",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "offering a freshly picked flower with a shy, gentle smile",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "striking a heroic silhouette against a blazing sunset sky",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "cradling a small sleeping animal safely inside their coat",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "unrolling a worn treasure map across the hood of a vehicle",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "raising a musical instrument to play a haunting twilight melody",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "examining a coin between thumb and forefinger in lamplight",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "pouring steaming tea with practiced, graceful precision",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "sketching rapidly in a leather-bound field notebook",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "beckoning the viewer forward into a hidden alleyway",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "examining a glowing rune carved into an ancient stone pillar",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "standing back with hands on hips to admire a towering monument",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "lifting a heavy velvet curtain to reveal a sunlit secret garden",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "turning a large ornate brass key inside a rusted iron lock",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "retro"
+      ]
+    }
+  ],
+  "CAMERA_ANGLE_AND_FRAMING": [
+    {
+      "value": "dramatic low-angle worm's-eye view towering upward toward the sky",
+      "weight": 1.25,
+      "tags": [
+        "cinematic",
+        "pulp",
+        "architecture"
+      ]
+    },
+    {
+      "value": "sweeping high-angle bird's-eye establishing shot revealing the full layout",
+      "weight": 1.25,
+      "tags": [
+        "cinematic",
+        "architecture",
+        "isometric"
+      ]
+    },
+    {
+      "value": "symmetrical Wes Anderson one-point perspective centered with surgical precision",
+      "weight": 1.25,
+      "tags": [
+        "stylized",
+        "retro",
+        "pastel",
+        "cozy"
+      ]
+    },
+    {
+      "value": "tilted Dutch-angle noir framing heightening psychological tension",
+      "weight": 1.25,
+      "tags": [
+        "noir",
+        "horror",
+        "cyberpunk",
+        "moody"
+      ]
+    },
+    {
+      "value": "intimate over-the-shoulder foreground framing looking past the subject",
+      "weight": 1.25,
+      "tags": [
+        "cinematic",
+        "realistic",
+        "noir"
+      ]
+    },
+    {
+      "value": "extreme macro tabletop close-up isolating textures at razor-shallow depth",
+      "weight": 1.25,
+      "tags": [
+        "macro",
+        "photo",
+        "ornate"
+      ]
+    },
+    {
+      "value": "wide-angle 18mm environmental portrait capturing both character and sweeping vista",
+      "weight": 1.25,
+      "tags": [
+        "cinematic",
+        "photo",
+        "nature"
+      ]
+    },
+    {
+      "value": "medium-long cowboy shot framing the figure from mid-thigh up in classic stance",
+      "weight": 1.25,
+      "tags": [
+        "western",
+        "pulp",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "panoramic 2.39:1 anamorphic widescreen composition with generous negative space",
+      "weight": 1.25,
+      "tags": [
+        "cinematic",
+        "scifi",
+        "space"
+      ]
+    },
+    {
+      "value": "tight Rembrandt-lit three-quarter close-up portrait highlighting facial expression",
+      "weight": 1.25,
+      "tags": [
+        "portrait",
+        "painterly",
+        "noir"
+      ]
+    },
+    {
+      "value": "isometric 45-degree cutaway diorama perspective exposing multiple rooms at once",
+      "weight": 1.25,
+      "tags": [
+        "isometric",
+        "miniature",
+        "3d"
+      ]
+    },
+    {
+      "value": "voyeuristic doorway-and-window frame-within-a-frame composition",
+      "weight": 1.25,
+      "tags": [
+        "noir",
+        "cozy",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "dynamic diagonal action framing with motion blur trailing the foreground",
+      "weight": 1.25,
+      "tags": [
+        "anime",
+        "pulp",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "flat-lay overhead knolling composition arranged neatly on a tabletop surface",
+      "weight": 1.25,
+      "tags": [
+        "macro",
+        "minimalist",
+        "cozy"
+      ]
+    },
+    {
+      "value": "telephoto 135mm compressed perspective stacking background layers dramatically",
+      "weight": 1.25,
+      "tags": [
+        "photo",
+        "cinematic",
+        "portrait"
+      ]
+    },
+    {
+      "value": "fisheye ultra-wide lens distortion curving the surrounding architecture",
+      "weight": 1.25,
+      "tags": [
+        "stylized",
+        "cyberpunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "silhouetted contre-jour backlighting framing the subject against bright mist",
+      "weight": 1.25,
+      "tags": [
+        "moody",
+        "cinematic",
+        "nature"
+      ]
+    },
+    {
+      "value": "classic Golden Ratio spiral composition guiding the eye to the focal artifact",
+      "weight": 1.25,
+      "tags": [
+        "painterly",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "candid street-photography hip-level snapshot captured mid-motion",
+      "weight": 1.25,
+      "tags": [
+        "analog_photo",
+        "photo",
+        "modern"
+      ]
+    },
+    {
+      "value": "triptych three-panel narrative framing showing sequential moments",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "stained_glass",
+        "stylized"
+      ]
+    }
   ]
 }

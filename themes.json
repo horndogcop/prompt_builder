@@ -169860,5 +169860,92 @@
         }
       ]
     }
+  },
+  "dramatic_character_reactions_cinema": {
+    "tag_multipliers": {
+      "cinematic": 8.5,
+      "portrait": 7.5,
+      "anime": 6.5,
+      "pulp": 6.0
+    },
+    "exclude_tags": [
+      "liminal",
+      "minimalist"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<REACTION_AND_CAMERA_BEAT> <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "noir_suspense_and_tension_angles": {
+    "tag_multipliers": {
+      "noir": 9.0,
+      "moody": 8.0,
+      "gothic": 7.0,
+      "dark": 6.5,
+      "analog_photo": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "solarpunk",
+      "whimsical"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<REACTION_AND_CAMERA_BEAT> <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "whimsical_comedic_mischief_scene": {
+    "tag_multipliers": {
+      "whimsical": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "pastoral": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<REACTION_AND_CAMERA_BEAT> <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "symmetrical_diorama_framing": {
+    "tag_multipliers": {
+      "stylized": 8.5,
+      "isometric": 7.5,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "retro": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "horror"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<REACTION_AND_CAMERA_BEAT> <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }
