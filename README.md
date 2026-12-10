@@ -2,11 +2,11 @@
 
 **A fast, creative image prompt builder and interactive terminal playground.**
 
-PromptGen generates detailed, natural-language prompts for AI image models (Midjourney, Flux, Stable Diffusion, DALL-E) by combining recursive sentence grammars, **19,558+ descriptive phrases** across **239+ categories**, and **9,118+ curated themes**.
+PromptGen generates detailed, natural-language prompts for AI image models (Midjourney, Flux, Stable Diffusion, DALL-E) by combining recursive sentence grammars, **19,736+ descriptive phrases** across **244+ categories**, and **9,152+ curated themes**.
 
 * **Interactive Playground (`promptgen tui`):** Live terminal workspace to roll prompts, lock favorite phrases, browse alternatives, and blend two themes with a ratio slider.
 * **Multi-Core CLI (`promptgen generate`):** Generate single prompts to your clipboard or export tens of thousands of unique prompts in seconds.
-* **Zero-Config Standalone Binary:** All grammars, vocabulary pools, and 9,118+ themes are compressed directly inside the `promptgen` executable.
+* **Zero-Config Standalone Binary:** All grammars, vocabulary pools, and 9,152+ themes are compressed directly inside the `promptgen` executable.
 
 ---
 
@@ -54,7 +54,7 @@ promptgen tui --theme cyberpunk --secondary-theme feudal_japan --ratio 0.75 --le
 # Mash up two random themes at maximum detail
 promptgen generate --theme random:2 --length max --color on
 
-# Search all 9,118+ themes
+# Search all 9,152+ themes
 promptgen generate --list-themes | grep -i "witch"
 
 # Constrain prompt length to a specific word-count window
@@ -68,7 +68,7 @@ promptgen generate --theme random:2 --length long --count 5000 --output prompts.
 
 ## Themes & Visual Modes
 
-PromptGen includes **9,118+ themes** that can be used solo or blended together with custom weights (e.g. `--theme "pastoral:0.6+steampunk:0.4"`).
+PromptGen includes **9,152+ themes** that can be used solo or blended together with custom weights (e.g. `--theme "pastoral:0.6+steampunk:0.4"`).
 
 ### Book Covers & Iconic Illustrators
 Includes **22 physical book formats** (1940s pulp magazines, creased 1970s paperbacks, gold-stamped Victorian hardcovers, manga volumes) and **34 genres**, paired with **46 illustrators**:
@@ -137,6 +137,7 @@ The TUI automatically adapts between **side-by-side landscape** and **stacked po
 | `--quiet` | Off | Suppress prompt printout in terminal |
 | `--tag-balance` | `0.55` | Rarity boost for less-common tags (`0.0` = off, `1.0` = strong) |
 | `--max-depth` | `4` | Maximum recursion depth for nested grammar rules |
+| `--save-theme` | None | Save the resolved `--theme` blend into `themes.json` under a new name |
 | `--embedded` | Off | *(Rust only)* Force built-in dataset even if local `.json` files exist |
 
 </details>

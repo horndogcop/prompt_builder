@@ -298,6 +298,12 @@
           <div class="row">
             <button id="rollBtn" class="primary" style="flex: 2;" disabled>Generate Prompt (Space)</button>
             <button id="copyBtn" class="secondary" style="flex: 1;" disabled>Copy</button>
+            <button id="shareBtn" class="secondary" style="flex: 1;" disabled>Share Link</button>
+          </div>
+          <div class="row">
+            <input type="number" id="batchCount" value="25" min="1" max="500" style="width: 85px;" title="Batch count" />
+            <button id="exportTxtBtn" class="secondary" style="flex: 1;" disabled>Export .txt</button>
+            <button id="exportJsonlBtn" class="secondary" style="flex: 1;" disabled>Export .jsonl</button>
           </div>
         </div>
 
@@ -552,15 +558,94 @@
       }
     }
 
+    const shareBtn = document.getElementById("shareBtn");
+    const batchCount = document.getElementById("batchCount");
+    const exportTxtBtn = document.getElementById("exportTxtBtn");
+    const exportJsonlBtn = document.getElementById("exportJsonlBtn");
+
+    function applyHashParams() {
+      if (!window.location.hash || window.location.hash.length < 2) return;
+      const params = new URLSearchParams(window.location.hash.slice(1));
+      if (params.get("theme")) {
+        const t = params.get("theme");
+        if (t.includes("+") && !t.startsWith("random")) {
+          const parts = t.split("+");
+          const [pName, pW] = parts[0].split(":");
+          const [sName] = parts[1].split(":");
+          if ([...primaryTheme.options].some(o => o.value === pName)) primaryTheme.value = pName;
+          if ([...secondaryTheme.options].some(o => o.value === sName)) secondaryTheme.value = sName;
+          if (pW) {
+            blendRatio.value = Math.round(Number(pW) * 100);
+            ratioLabel.textContent = `${blendRatio.value}% / ${100 - Number(blendRatio.value)}%`;
+          }
+        } else if ([...primaryTheme.options].some(o => o.value === t)) {
+          primaryTheme.value = t;
+        }
+      }
+      if (params.get("length") && [...lengthTier.options].some(o => o.value === params.get("length"))) {
+        lengthTier.value = params.get("length");
+      }
+      if (params.get("seed")) seedInput.value = params.get("seed");
+      if (params.get("exclude")) excludeTags.value = params.get("exclude");
+      if (params.get("group") === "1") groupOnly.checked = true;
+      if (params.get("noartists") === "1") excludeArtists.checked = true;
+    }
+
+    shareBtn.addEventListener("click", async () => {
+      const currentSeed = metaBar.querySelectorAll("strong")[2]?.textContent || seedInput.value;
+      const params = new URLSearchParams();
+      params.set("theme", buildThemeSpec());
+      params.set("length", lengthTier.value);
+      if (currentSeed && currentSeed !== "—") params.set("seed", currentSeed);
+      if (excludeTags.value.trim()) params.set("exclude", excludeTags.value.trim());
+      if (groupOnly.checked) params.set("group", "1");
+      if (excludeArtists.checked) params.set("noartists", "1");
+      const shareUrl = `${window.location.origin}${window.location.pathname}#${params.toString()}`;
+      window.history.replaceState(null, "", `#${params.toString()}`);
+      await navigator.clipboard.writeText(shareUrl);
+      shareBtn.textContent = "Link Copied!";
+      setTimeout(() => (shareBtn.textContent = "Share Link"), 1400);
+    });
+
+    function downloadFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function runBrowserBatch(format) {
+      const n = Math.max(1, Math.min(500, Number(batchCount.value) || 25));
+      const spec = buildThemeSpec();
+      const rows = [];
+      for (let i = 0; i < n; i++) {
+        const s = BigInt(Math.floor(Math.random() * Number.MAX_SAFE_INTEGER));
+        const raw = generate_wasm_prompt(spec, lengthTier.value, s, groupOnly.checked, excludeArtists.checked, excludeTags.value);
+        rows.push(format === "jsonl" ? raw : JSON.parse(raw).prompt);
+      }
+      const ext = format === "jsonl" ? "jsonl" : "txt";
+      downloadFile(`promptgen_batch_${n}.${ext}`, rows.join("\n") + "\n", "text/plain;charset=utf-8");
+    }
+
+    exportTxtBtn.addEventListener("click", () => runBrowserBatch("txt"));
+    exportJsonlBtn.addEventListener("click", () => runBrowserBatch("jsonl"));
+
     async function bootstrap() {
       loadDownloads();
       loadReadme();
       await init();
       allThemes = JSON.parse(list_wasm_themes());
       populateThemeSelects();
+      applyHashParams();
       statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes)`;
       rollBtn.disabled = false;
       copyBtn.disabled = false;
+      shareBtn.disabled = false;
+      exportTxtBtn.disabled = false;
+      exportJsonlBtn.disabled = false;
       roll();
     }
 
