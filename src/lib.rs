@@ -224,7 +224,7 @@ pub fn generate_wasm_sequence(
     ];
     let mut pinned: HashMap<String, String> = HashMap::new();
     for slot_name in anchor_slots {
-        if let Some(entries) = applied.vocab.get(slot_name) {
+        if let Some(entries) = applied.1.get(slot_name) {
             if !entries.is_empty() {
                 let idx = seq_rng.gen_range(0..entries.len());
                 pinned.insert(slot_name.to_string(), entries[idx].value.to_string());
@@ -240,10 +240,29 @@ pub fn generate_wasm_sequence(
         "quiet reflective twilight resolution shot",
     ];
 
+    let resolved_spec: String = weighted
+        .iter()
+        .map(|(n, w)| format!("{}:{}", n, w))
+        .collect::<Vec<_>>()
+        .join("+");
     let mut out_frames: Vec<serde_json::Value> = Vec::with_capacity(total_frames);
     for frame_idx in 0..total_frames {
-        let mut frame_rng = StdRng::seed_from_u64(seed.wrapping_add((frame_idx as u64) * 7919));
-        let raw_tpl = eng.expand_rule("PROMPT_LONG", &applied, 0, 4, &mut frame_rng);
+        let frame_seed = seed.wrapping_add((frame_idx as u64) * 7919);
+        let mut frame_rng = StdRng::seed_from_u64(frame_seed);
+        let base = eng
+            .generate(
+                "long",
+                Some(&resolved_spec),
+                None,
+                &excludes,
+                exclude_artists,
+                group_only,
+                4,
+                frame_seed,
+                &mut frame_rng,
+            )
+            .map_err(|e| JsValue::from_str(&e.to_string()))?;
+        let raw_tpl = base.template;
         let spans = eng.parse_slot_spans(&raw_tpl);
         let mut rendered = String::with_capacity(raw_tpl.len() + 64);
         let mut last = 0;
@@ -253,7 +272,7 @@ pub fn generate_wasm_sequence(
                 shot_progression[frame_idx % shot_progression.len()].to_string()
             } else if let Some(pval) = pinned.get(slot_key.as_str()) {
                 pval.clone()
-            } else if let Some(entries) = applied.vocab.get(slot_key.as_str()) {
+            } else if let Some(entries) = applied.1.get(slot_key.as_str()) {
                 if entries.is_empty() {
                     slot_key.clone()
                 } else {
