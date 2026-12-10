@@ -3059,6 +3059,14 @@
     {
       "pattern": "<CAST_AND_ARCHETYPE> <POP_AND_CLASSIC_STILL_LIFE> in {SETTING.article}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "<TWO_CHARACTER_ENCOUNTER> amid {MAGICAL_OR_TECH_EFFECT}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CAST_AND_ARCHETYPE> surrounded by {SEASONAL_FESTIVAL_DETAIL}, rendered in {TEXTURE_AND_BRUSHWORK}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6409,6 +6417,14 @@
     {
       "pattern": "<CHARACTER_AND_TEXT_STORY>",
       "weight": 0.12
+    },
+    {
+      "pattern": "<TWO_CHARACTER_ENCOUNTER>. <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<CAST_AND_ARCHETYPE> stands {DYNAMIC_POSE} beside {POP_CULTURE_ICON_NOUN}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.12
     }
   ],
   "PROMPT_LONG": [
@@ -9575,6 +9591,14 @@
     {
       "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<ENCOUNTER_PANORAMA_STORY>",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<RICH_STORY_ESTABLISHING> <TWO_CHARACTER_ENCOUNTER>. <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12464,6 +12488,14 @@
     },
     {
       "pattern": "<CHARACTER_AND_TEXT_STORY> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<ENCOUNTER_PANORAMA_STORY> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
+      "weight": 0.18
+    },
+    {
+      "pattern": "<ARC_ESTABLISHING> <TWO_CHARACTER_ENCOUNTER>. <FESTIVAL_AND_EFFECT_BEAT> <POP_AND_CLASSIC_STILL_LIFE.cap>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <ARTISAN_SURFACE_FINISH>",
       "weight": 0.16
     }
   ],
@@ -16122,6 +16154,46 @@
     },
     {
       "pattern": "<ARTIST_VISION_LEAD> <CAST_AND_ARCHETYPE> stands {DYNAMIC_POSE} <POP_AND_CLASSIC_STILL_LIFE>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    }
+  ],
+  "TWO_CHARACTER_ENCOUNTER": [
+    {
+      "pattern": "<CAST_AND_ARCHETYPE> and <CAST_AND_ARCHETYPE> are {DIALOGUE_ACTION} inside {ARCHITECTURAL_INTERIOR}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "In the center of {SETTING.article}, <CAST_AND_ARCHETYPE> meets <CAST_AND_ARCHETYPE>, {DIALOGUE_ACTION}",
+      "weight": 0.5
+    }
+  ],
+  "FESTIVAL_AND_EFFECT_BEAT": [
+    {
+      "pattern": "Around them, {SEASONAL_FESTIVAL_DETAIL} blends with {MAGICAL_OR_TECH_EFFECT}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "The air shimmers with {MAGICAL_OR_TECH_EFFECT} amid {SEASONAL_FESTIVAL_DETAIL}.",
+      "weight": 0.5
+    }
+  ],
+  "ARTISAN_SURFACE_FINISH": [
+    {
+      "pattern": "Rendered with {TEXTURE_AND_BRUSHWORK}, {LIGHTING_SIGNATURE} brings out <DUAL_COLOR_HARMONY>.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Executed in {TEXTURE_AND_BRUSHWORK}, the composition glows with {LIGHTING_SIGNATURE} and {CAMERA_OPTICAL_FINISH}.",
+      "weight": 0.5
+    }
+  ],
+  "ENCOUNTER_PANORAMA_STORY": [
+    {
+      "pattern": "<MEDIUM_INTRO> <TWO_CHARACTER_ENCOUNTER> during {TIME_OF_DAY}. <FESTIVAL_AND_EFFECT_BEAT> <POP_AND_CLASSIC_STILL_LIFE.cap>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <TWO_CHARACTER_ENCOUNTER>. <FESTIVAL_AND_EFFECT_BEAT> <CELESTIAL_WEATHER_PANORAMA> <ARTISAN_SURFACE_FINISH>",
       "weight": 0.5
     }
   ]

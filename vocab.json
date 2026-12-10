@@ -256311,5 +256311,301 @@
         "whimsical"
       ]
     }
+  ],
+  "DIALOGUE_ACTION": [
+    {
+      "value": "exchanging whispered secrets over a flickering lantern",
+      "weight": 1.15,
+      "tags": [
+        "noir",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "debating animatedly over an unrolled parchment map",
+      "weight": 1.15,
+      "tags": [
+        "medieval",
+        "steampunk",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "sharing a quiet laugh while pouring steaming tea",
+      "weight": 1.15,
+      "tags": [
+        "feudal_japan",
+        "cozy",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "facing off in a tense standoff beneath neon rain",
+      "weight": 1.15,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "comparing pocket watches and brass compasses side by side",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "trading rare curiosities across a crowded market stall",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "mediterranean",
+        "medieval"
+      ]
+    },
+    {
+      "value": "pointing toward a distant comet streaking across the sky",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "sky",
+        "anime"
+      ]
+    },
+    {
+      "value": "toasting with raised goblets beside a roaring hearth",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "cozy"
+      ]
+    }
+  ],
+  "MAGICAL_OR_TECH_EFFECT": [
+    {
+      "value": "swirling ribbons of golden arcane runes",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "witchcraft",
+        "ornate"
+      ]
+    },
+    {
+      "value": "crackling arcs of cyan plasma and holographic telemetry",
+      "weight": 1.15,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon"
+      ]
+    },
+    {
+      "value": "drifting clouds of iridescent spore-dust and bioluminescent mist",
+      "weight": 1.15,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "hissing jets of pressurized copper-pipe steam and brass sparks",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "dieselpunk",
+        "industrial"
+      ]
+    },
+    {
+      "value": "floating origami cranes trailing soft starlight",
+      "weight": 1.15,
+      "tags": [
+        "feudal_japan",
+        "whimsical",
+        "pastel"
+      ]
+    },
+    {
+      "value": "shimmering liquid-mercury ripples suspended in zero gravity",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "surreal"
+      ]
+    },
+    {
+      "value": "swirling autumn leaves and glowing ember motes",
+      "weight": 1.15,
+      "tags": [
+        "pastoral",
+        "volcanic",
+        "nature"
+      ]
+    },
+    {
+      "value": "prism-refracted rainbow caustics dancing across stone",
+      "weight": 1.15,
+      "tags": [
+        "stained_glass",
+        "underwater",
+        "pastel"
+      ]
+    }
+  ],
+  "SEASONAL_FESTIVAL_DETAIL": [
+    {
+      "value": "hundreds of paper lanterns floating skyward during a summer festival",
+      "weight": 1.15,
+      "tags": [
+        "feudal_japan",
+        "sky",
+        "cozy"
+      ]
+    },
+    {
+      "value": "garlands of marigolds, painted skulls, and flickering votive candles",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "evergreen boughs hung with dried orange slices, cinnamon, and brass bells",
+      "weight": 1.15,
+      "tags": [
+        "cozy",
+        "arctic",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "billowing silk bunting and flower-draped parade floats",
+      "weight": 1.15,
+      "tags": [
+        "mediterranean",
+        "pastel",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "ice-sculpted palaces glowing with multicolored winter floodlights",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "neon"
+      ]
+    },
+    {
+      "value": "midsummer bonfires surrounded by woven flower crowns",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "pastoral",
+        "botanical"
+      ]
+    },
+    {
+      "value": "sky-lantern barges drifting down a mirror-still canal at twilight",
+      "weight": 1.15,
+      "tags": [
+        "feudal_japan",
+        "fantasy",
+        "moody"
+      ]
+    },
+    {
+      "value": "harvest tables piled with pumpkins, wheat sheaves, and cider jugs",
+      "weight": 1.15,
+      "tags": [
+        "pastoral",
+        "culinary",
+        "cozy"
+      ]
+    }
+  ],
+  "TEXTURE_AND_BRUSHWORK": [
+    {
+      "value": "thick impasto palette-knife oil strokes catching raking light",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "delicate wet-on-wet watercolor bleeds on cold-press cotton paper",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "pastel",
+        "cozy"
+      ]
+    },
+    {
+      "value": "crisp hand-inked cross-hatching with halftoned Ben-Day comic dots",
+      "weight": 1.15,
+      "tags": [
+        "pulp",
+        "retro",
+        "stylized"
+      ]
+    },
+    {
+      "value": "luminous 1990s hand-painted cel-animation gouache backgrounds",
+      "weight": 1.15,
+      "tags": [
+        "anime",
+        "retro",
+        "sky"
+      ]
+    },
+    {
+      "value": "tactile stop-motion miniature felt, clay, and hand-carved balsa wood",
+      "weight": 1.15,
+      "tags": [
+        "clay",
+        "stop_motion",
+        "miniature"
+      ]
+    },
+    {
+      "value": "intricate woodblock-print grain with subtle Prussian-blue bokashi gradients",
+      "weight": 1.15,
+      "tags": [
+        "linocut",
+        "feudal_japan",
+        "traditional"
+      ]
+    },
+    {
+      "value": "fine silver-halide medium-format film grain with rich tonal depth",
+      "weight": 1.15,
+      "tags": [
+        "analog_photo",
+        "photo",
+        "noir"
+      ]
+    },
+    {
+      "value": "gilded Byzantine tempera brushwork over burnished gold leaf",
+      "weight": 1.15,
+      "tags": [
+        "medieval",
+        "ancient",
+        "ornate"
+      ]
+    }
   ]
 }

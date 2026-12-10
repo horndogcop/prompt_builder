@@ -156349,5 +156349,8680 @@
         }
       ]
     }
+  },
+  "nineties_saturday_morning_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "realistic"
+    ]
+  },
+  "nineties_saturday_morning_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "realistic"
+    ]
+  },
+  "nineties_saturday_morning_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "realistic"
+    ]
+  },
+  "nineties_saturday_morning_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "realistic"
+    ]
+  },
+  "nineties_saturday_morning_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "realistic"
+    ]
+  },
+  "nineties_saturday_morning_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "pulp": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "pulp": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "pulp": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "pulp": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "pulp": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "noir",
+      "pixel"
+    ]
+  },
+  "nineties_saturday_morning_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "noir",
+      "photo"
+    ]
+  },
+  "nineties_saturday_morning_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "whimsical": 7.0,
+      "stylized": 6.5,
+      "anime": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "noir",
+      "photo"
+    ]
+  },
+  "mythic_pantheon_clash_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "mythic_pantheon_clash_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "cinematic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "underworld_demon_court_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "realistic",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "realistic",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "realistic",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "realistic",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "realistic",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "liminal",
+      "minimalist",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "liminal",
+      "minimalist",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "liminal",
+      "minimalist",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "liminal",
+      "minimalist",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "liminal",
+      "minimalist",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cozy",
+      "pastel",
+      "pastoral",
+      "pixel",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cozy",
+      "neon",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cozy",
+      "neon",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cozy",
+      "neon",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cozy",
+      "neon",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "underworld_demon_court_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "horror": 8.0,
+      "dark": 7.5,
+      "gothic": 7.0,
+      "volcanic": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cozy",
+      "neon",
+      "pastel",
+      "pastoral",
+      "photo",
+      "whimsical"
+    ]
+  },
+  "retro_arcade_pop_shrine_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "retro_arcade_pop_shrine_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "neon": 7.5,
+      "pixel": 6.5,
+      "synthwave": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "lantern_festival_twilight_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "lantern_festival_twilight_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "lantern_festival_twilight_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "lantern_festival_twilight_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "lantern_festival_twilight_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "lantern_festival_twilight_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "lantern_festival_twilight_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "lantern_festival_twilight_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "feudal_japan": 7.5,
+      "cozy": 7.0,
+      "sky": 6.5,
+      "botanical": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "clockwork_guild_crossover_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "clockwork_guild_crossover_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "steampunk": 7.5,
+      "ornate": 6.5,
+      "retro": 6.0,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "celestial_comet_observatory_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "celestial_comet_observatory_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "celestial_comet_observatory_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "celestial_comet_observatory_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "celestial_comet_observatory_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "horror",
+      "industrial",
+      "photo",
+      "realistic"
+    ]
+  },
+  "celestial_comet_observatory_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "clay",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "clay",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "clay",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "clay",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "clay",
+      "horror",
+      "industrial",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "horror",
+      "industrial",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "celestial_comet_observatory_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "celestial_comet_observatory_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "space": 7.5,
+      "sky": 7.0,
+      "anime": 6.0,
+      "painterly": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "horror",
+      "industrial",
+      "neon",
+      "photo"
+    ]
+  },
+  "bioluminescent_abyss_expedition_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "realistic",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "realistic",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "realistic",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "realistic",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "medieval",
+      "photo",
+      "realistic",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "medieval",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "medieval",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "medieval",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "medieval",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "medieval",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "medieval",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "medieval",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "medieval",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "medieval",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "medieval",
+      "pixel",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "medieval",
+      "neon",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "medieval",
+      "neon",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "medieval",
+      "neon",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "medieval",
+      "neon",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "bioluminescent_abyss_expedition_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "underwater": 8.0,
+      "biopunk": 7.5,
+      "fantasy": 6.0,
+      "dark": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "medieval",
+      "neon",
+      "photo",
+      "volcanic",
+      "western"
+    ]
+  },
+  "storybook_woodland_gathering_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "realistic"
+    ]
+  },
+  "storybook_woodland_gathering_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "realistic"
+    ]
+  },
+  "storybook_woodland_gathering_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "realistic"
+    ]
+  },
+  "storybook_woodland_gathering_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "realistic"
+    ]
+  },
+  "storybook_woodland_gathering_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo",
+      "realistic"
+    ]
+  },
+  "storybook_woodland_gathering_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "pixel"
+    ]
+  },
+  "storybook_woodland_gathering_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "storybook_woodland_gathering_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "whimsical": 8.0,
+      "cozy": 7.5,
+      "pastoral": 7.0,
+      "botanical": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic"
+    ]
+  },
+  "noir_neon_midnight_diner_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic"
+    ]
+  },
+  "noir_neon_midnight_diner_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic"
+    ]
+  },
+  "noir_neon_midnight_diner_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic"
+    ]
+  },
+  "noir_neon_midnight_diner_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic"
+    ]
+  },
+  "noir_neon_midnight_diner_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "pixel"
+    ]
+  },
+  "noir_neon_midnight_diner_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "noir_neon_midnight_diner_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "noir": 8.0,
+      "cyberpunk": 7.0,
+      "culinary": 6.5,
+      "neon": 6.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "photo"
+    ]
+  },
+  "solarpunk_sky_conservatory_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "dark",
+      "horror",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "solarpunk_sky_conservatory_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "solarpunk": 8.0,
+      "botanical": 7.5,
+      "architecture": 6.5,
+      "sky": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "dark",
+      "horror",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "gothic_cathedral_symphony_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "realistic",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_cathedral_symphony_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "gothic": 8.0,
+      "stained_glass": 7.5,
+      "architecture": 7.0,
+      "ornate": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "arctic_aurora_caravan_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "realistic",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "jungle",
+      "liminal",
+      "mediterranean",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "jungle",
+      "liminal",
+      "mediterranean",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "jungle",
+      "liminal",
+      "mediterranean",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "jungle",
+      "liminal",
+      "mediterranean",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "jungle",
+      "liminal",
+      "mediterranean",
+      "minimalist",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "clay",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "pixel",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "arctic_aurora_caravan_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "arctic": 8.0,
+      "norse": 7.0,
+      "sky": 6.5,
+      "cozy": 5.5,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "desert",
+      "jungle",
+      "mediterranean",
+      "neon",
+      "photo",
+      "volcanic"
+    ]
+  },
+  "mediterranean_harbor_feast_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "realistic"
+    ]
+  },
+  "mediterranean_harbor_feast_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "realistic"
+    ]
+  },
+  "mediterranean_harbor_feast_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "realistic"
+    ]
+  },
+  "mediterranean_harbor_feast_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "realistic"
+    ]
+  },
+  "mediterranean_harbor_feast_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "anime": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo",
+      "realistic"
+    ]
+  },
+  "mediterranean_harbor_feast_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "liminal",
+      "minimalist",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "anime",
+      "apocalyptic",
+      "clay",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "pixel"
+    ]
+  },
+  "mediterranean_harbor_feast_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "mediterranean_harbor_feast_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "mediterranean": 8.0,
+      "culinary": 7.0,
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "photo"
+    ]
+  },
+  "art_deco_midnight_express_impasto_oil_canvas_chronicle": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_impasto_oil_canvas_crossover": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_impasto_oil_canvas_vignette": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_impasto_oil_canvas_panorama": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_impasto_oil_canvas_edition": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_nineties_cel_anime_chronicle": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_nineties_cel_anime_crossover": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_nineties_cel_anime_vignette": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_nineties_cel_anime_panorama": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_nineties_cel_anime_edition": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "anime": 6.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "photo",
+      "realistic",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_pulp_comic_splash_chronicle": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_pulp_comic_splash_crossover": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_pulp_comic_splash_vignette": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_pulp_comic_splash_panorama": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_pulp_comic_splash_edition": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "pulp": 6.0,
+      "stylized": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "liminal",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_stop_motion_diorama_chronicle": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_stop_motion_diorama_crossover": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_stop_motion_diorama_vignette": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_stop_motion_diorama_panorama": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_stop_motion_diorama_edition": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "clay": 6.0,
+      "stop_motion": 5.5,
+      "miniature": 5.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "ancient",
+      "medieval",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_kodachrome_cinema_still_chronicle": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_kodachrome_cinema_still_crossover": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_kodachrome_cinema_still_vignette": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_kodachrome_cinema_still_panorama": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_kodachrome_cinema_still_edition": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "anime",
+      "clay",
+      "medieval",
+      "pastoral",
+      "pixel",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_ukiyo_e_print_edition_chronicle": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "neon",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_ukiyo_e_print_edition_crossover": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "neon",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_ukiyo_e_print_edition_vignette": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "neon",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_ukiyo_e_print_edition_panorama": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "neon",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
+  },
+  "art_deco_midnight_express_ukiyo_e_print_edition_edition": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.0,
+      "noir": 6.5,
+      "fashion": 6.0,
+      "linocut": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "3d",
+      "ancient",
+      "medieval",
+      "neon",
+      "pastoral",
+      "photo",
+      "witchcraft"
+    ]
   }
 }
