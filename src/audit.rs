@@ -574,6 +574,130 @@ pub fn run_coverage_audit(
     for u in untagged.iter().take(15) {
         println!("   - {}", u);
     }
+
+    // 7. Per-slot tag diversity (slots dominated by <= 2 tags)
+    let mut low_diversity_slots: Vec<(&str, usize, usize)> = Vec::new();
+    for (slot, entries) in &engine.base_vocab {
+        let distinct_tags: HashSet<&str> = entries
+            .iter()
+            .flat_map(|e| e.tags.iter().map(|t| &**t))
+            .collect();
+        if entries.len() >= min_slot_size && distinct_tags.len() <= 2 {
+            low_diversity_slots.push((&**slot, distinct_tags.len(), entries.len()));
+        }
+    }
+    low_diversity_slots.sort_by_key(|(_, d, _)| *d);
+    println!(
+        "\n7. LOW TAG-DIVERSITY SLOTS (<= 2 unique tags): {} found",
+        low_diversity_slots.len()
+    );
+    for (s, d, total) in low_diversity_slots.iter().take(15) {
+        println!("   - {{{}}}: {} unique tags across {} entries", s, d, total);
+    }
+
+    // 8. Overly restrictive themes (> 60% of vocabulary excluded)
+    let mut over_excluded_themes: Vec<(&str, f64)> = Vec::new();
+    if total_entries > 0 {
+        for (t_name, cfg) in &engine.themes {
+            let excluded: HashSet<&str> = cfg.exclude_tags.iter().map(|k| &**k).collect();
+            let surviving = engine
+                .base_vocab
+                .values()
+                .flat_map(|v| v.iter())
+                .filter(|e| !e.tags.iter().any(|t| excluded.contains(&**t)))
+                .count();
+            let pct_surviving = (surviving as f64 / total_entries as f64) * 100.0;
+            if pct_surviving < 40.0 {
+                over_excluded_themes.push((&**t_name, pct_surviving));
+            }
+        }
+    }
+    over_excluded_themes.sort_by(|a, b| a.1.partial_cmp(&b.1).unwrap_or(std::cmp::Ordering::Equal));
+    println!(
+        "\n8. OVER-RESTRICTIVE THEMES (< 40% vocab surviving): {} found",
+        over_excluded_themes.len()
+    );
+    for (name, pct) in over_excluded_themes.iter().take(15) {
+        println!("   - {:<32} {:.1}% vocab surviving", name, pct);
+    }
+
+    // 9. Single-branch grammar rules (rules with only 1 pattern and zero branching)
+    let mut single_branch_rules: Vec<&str> = engine
+        .base_grammar
+        .iter()
+        .filter(|(_, branches)| branches.len() == 1)
+        .map(|(k, _)| &**k)
+        .collect();
+    single_branch_rules.sort_unstable();
+    println!(
+        "\n9. SINGLE-BRANCH GRAMMAR RULES (1 pattern only): {} found",
+        single_branch_rules.len()
+    );
+    for r in single_branch_rules.iter().take(20) {
+        println!("   - <{}>", r);
+    }
+
     println!("\n{}", "=".repeat(72));
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::engine::apply_modifiers;
+    use rand::prelude::*;
+
+    #[test]
+    fn test_embedded_dataset_lint_and_scale() {
+        let engine = PromptEngine::load(None, None, None, 0.55).expect("load embedded");
+        assert!(engine.base_grammar.len() >= 250, "expected >= 250 rules");
+        assert!(engine.base_vocab.len() >= 160, "expected >= 160 slots");
+        assert!(engine.themes.len() >= 7000, "expected >= 7000 themes");
+        let passed = run_lint(&engine, true, false).expect("run strict lint");
+        assert!(passed, "strict lint must pass with 0 errors and 0 warnings");
+    }
+
+    #[test]
+    fn test_inline_modifiers() {
+        assert_eq!(apply_modifiers("ancient owl", &["article", "cap"]), "An ancient owl");
+        assert_eq!(apply_modifiers("fox", &["plural"]), "foxes");
+        assert_eq!(apply_modifiers("wolf", &["plural", "upper"]), "WOLVES");
+        assert_eq!(apply_modifiers("berry", &["plural"]), "berries");
+    }
+
+    #[test]
+    fn test_deterministic_seed_and_theme_blend() {
+        let engine = PromptEngine::load(None, None, None, 0.55).expect("load embedded");
+        let excludes = HashSet::new();
+        let mut rng1 = StdRng::seed_from_u64(12345);
+        let mut rng2 = StdRng::seed_from_u64(12345);
+
+        let p1 = engine
+            .generate(
+                "long",
+                Some("cyberpunk:0.7+feudal_japan:0.3"),
+                None,
+                &excludes,
+                false,
+                false,
+                12345,
+                &mut rng1,
+            )
+            .expect("gen 1");
+        let p2 = engine
+            .generate(
+                "long",
+                Some("cyberpunk:0.7+feudal_japan:0.3"),
+                None,
+                &excludes,
+                false,
+                false,
+                12345,
+                &mut rng2,
+            )
+            .expect("gen 2");
+
+        assert_eq!(p1.prompt, p2.prompt);
+        assert!(p1.word_count >= 35);
+    }
 }
