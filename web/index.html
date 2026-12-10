@@ -342,6 +342,14 @@
             <button id="mashupBtn" class="secondary" style="flex: 2;" disabled>Surprise Mashup</button>
           </div>
           <div class="row">
+            <button id="dailyBtn" class="secondary" style="flex: 1;" disabled>Daily Prompt</button>
+            <button id="seqBtn" class="secondary" style="flex: 1;" disabled>Storyboard (4x)</button>
+          </div>
+          <div class="row">
+            <button id="inspectBtn" class="secondary" style="flex: 1;" disabled>Inspect Theme</button>
+            <button id="similarBtn" class="secondary" style="flex: 1;" disabled>Similar / Contrast</button>
+          </div>
+          <div class="row">
             <button id="copyBtn" class="secondary" style="flex: 1;" disabled>Copy</button>
             <button id="favBtn" class="secondary" style="flex: 1;" disabled>★ Favorite</button>
             <button id="shareBtn" class="secondary" style="flex: 1;" disabled>Share Link</button>
@@ -360,6 +368,7 @@
             <span>Seed: <strong>—</strong></span>
           </div>
           <div class="prompt-box" id="promptOutput">Initializing compressed Wasm dataset…</div>
+          <div id="inspectorDrawer" style="display: none; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.85rem; font-size: 0.84rem; flex-direction: column; gap: 0.5rem;"></div>
           <div id="historyBox" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
           <div id="favoritesSection" style="border-top: 1px solid var(--border); padding-top: 0.75rem; display: none; flex-direction: column; gap: 0.55rem;">
             <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem;">
@@ -406,7 +415,7 @@
 
   <script src="https://jsdelivr.net"></script>
   <script type="module">
-    import init, { list_wasm_themes, generate_wasm_prompt } from "./pkg/promptgen_core.js";
+    import init, { list_wasm_themes, generate_wasm_prompt, inspect_wasm_theme, similar_wasm_themes, generate_wasm_sequence } from "./pkg/promptgen_core.js";
 
     // Tab navigation
     document.querySelectorAll(".tab-btn").forEach(btn => {
@@ -821,6 +830,128 @@
       roll();
     });
 
+    const dailyBtn = document.getElementById("dailyBtn");
+    const seqBtn = document.getElementById("seqBtn");
+    const inspectBtn = document.getElementById("inspectBtn");
+    const similarBtn = document.getElementById("similarBtn");
+    const inspectorDrawer = document.getElementById("inspectorDrawer");
+
+    function getActiveConcreteTheme() {
+      const p = primaryTheme.value;
+      if (p && !p.startsWith("random")) return p;
+      if (history.length > 0 && history[0].themes && history[0].themes.length > 0) {
+        return history[0].themes[0][0];
+      }
+      return allThemes[0] || "cyberpunk";
+    }
+
+    dailyBtn.addEventListener("click", () => {
+      const now = new Date();
+      const y = now.getUTCFullYear();
+      const m = String(now.getUTCMonth() + 1).padStart(2, "0");
+      const d = String(now.getUTCDate()).padStart(2, "0");
+      const dailySeed = Number(`${y}${m}${d}`);
+      themeSearch.value = "";
+      populateThemeSelects("");
+      primaryTheme.value = "random:2";
+      secondaryTheme.value = "";
+      seedInput.value = String(dailySeed);
+      document.querySelectorAll(".preset-pill").forEach(p => p.classList.remove("active"));
+      roll();
+    });
+
+    seqBtn.addEventListener("click", () => {
+      const userSeed = Number(seedInput.value);
+      const seed = userSeed > 0 ? BigInt(userSeed) : BigInt(Math.floor(Math.random() * Number.MAX_SAFE_INTEGER));
+      const spec = buildThemeSpec();
+      try {
+        const raw = generate_wasm_sequence(
+          spec,
+          4,
+          seed,
+          groupOnly.checked,
+          excludeArtists.checked,
+          excludeTags.value
+        );
+        const seq = JSON.parse(raw);
+        const themeSummary = (seq.themes || []).map(([n, w]) => `${n} (${Math.round(w * 100)}%)`).join(" + ");
+        const totalWords = (seq.frames || []).reduce((acc, f) => acc + f.word_count, 0);
+        metaBar.innerHTML = `
+          <span>Storyboard: <strong>${themeSummary}</strong></span>
+          <span>Total Words: <strong>${totalWords}</strong></span>
+          <span>Seed: <strong>${seq.seed}</strong></span>
+        `;
+        promptOutput.textContent = (seq.frames || [])
+          .map(f => `[Frame ${f.frame}/${seq.frames.length} · ${f.word_count}w]\n${f.prompt}`)
+          .join("\n\n");
+      } catch (err) {
+        promptOutput.textContent = `Sequence error: ${err}`;
+      }
+    });
+
+    inspectBtn.addEventListener("click", () => {
+      const target = getActiveConcreteTheme();
+      try {
+        const info = JSON.parse(inspect_wasm_theme(target));
+        const mults = (info.tag_multipliers || []).map(([t, v]) => `${t} (${v.toFixed(2)}×)`).join(", ") || "None";
+        const ex = (info.exclude_tags || []).join(", ") || "None";
+        inspectorDrawer.style.display = "flex";
+        inspectorDrawer.innerHTML = `
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <strong style="color: var(--accent);">Theme Inspector: ${info.theme}</strong>
+            <button class="secondary" id="closeInspectorBtn" style="padding: 0.15rem 0.5rem; font-size: 0.75rem;">✕</button>
+          </div>
+          <div><strong style="color: var(--green);">Boosted Tags:</strong> ${mults}</div>
+          <div><strong style="color: var(--gold);">Excluded Tags:</strong> ${ex}</div>
+          <div><strong style="color: var(--muted);">Rule Overrides:</strong> ${info.rule_overrides_count}</div>
+        `;
+        document.getElementById("closeInspectorBtn").onclick = () => (inspectorDrawer.style.display = "none");
+      } catch (err) {
+        inspectorDrawer.style.display = "flex";
+        inspectorDrawer.textContent = `Inspect error: ${err}`;
+      }
+    });
+
+    similarBtn.addEventListener("click", () => {
+      const target = getActiveConcreteTheme();
+      try {
+        const simData = JSON.parse(similar_wasm_themes(target, 6, false));
+        const conData = JSON.parse(similar_wasm_themes(target, 6, true));
+        const makePills = (items, mode) => items.map(m =>
+          `<button class="preset-pill" data-pick-theme="${m.theme}" data-pick-mode="${mode}" style="font-size: 0.75rem; padding: 0.2rem 0.55rem;">${m.theme} (${m.similarity.toFixed(2)})</button>`
+        ).join(" ");
+        inspectorDrawer.style.display = "flex";
+        inspectorDrawer.innerHTML = `
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <strong style="color: var(--accent);">Cosine Matches for: ${simData.reference}</strong>
+            <button class="secondary" id="closeInspectorBtn" style="padding: 0.15rem 0.5rem; font-size: 0.75rem;">✕</button>
+          </div>
+          <div><strong style="color: var(--green);">Most Similar (Click to Load Primary):</strong><div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.3rem;">${makePills(simData.matches, "primary")}</div></div>
+          <div><strong style="color: var(--gold);">Best Contrasting (Click to Blend 50/50):</strong><div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.3rem;">${makePills(conData.matches, "blend")}</div></div>
+        `;
+        document.getElementById("closeInspectorBtn").onclick = () => (inspectorDrawer.style.display = "none");
+        inspectorDrawer.querySelectorAll("[data-pick-theme]").forEach(btn => {
+          btn.onclick = () => {
+            const chosen = btn.dataset.pickTheme;
+            if (btn.dataset.pickMode === "blend") {
+              primaryTheme.value = simData.reference;
+              secondaryTheme.value = chosen;
+              blendRatio.value = "50";
+              ratioLabel.textContent = "50% / 50%";
+            } else {
+              primaryTheme.value = chosen;
+              secondaryTheme.value = "";
+            }
+            seedInput.value = "0";
+            roll();
+          };
+        });
+      } catch (err) {
+        inspectorDrawer.style.display = "flex";
+        inspectorDrawer.textContent = `Similarity error: ${err}`;
+      }
+    });
+
     async function bootstrap() {
       loadDownloads();
       loadReadme();
@@ -832,6 +963,10 @@
       statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes)`;
       rollBtn.disabled = false;
       mashupBtn.disabled = false;
+      dailyBtn.disabled = false;
+      seqBtn.disabled = false;
+      inspectBtn.disabled = false;
+      similarBtn.disabled = false;
       copyBtn.disabled = false;
       favBtn.disabled = false;
       shareBtn.disabled = false;
