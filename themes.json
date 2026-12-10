@@ -177566,5 +177566,4640 @@
         }
       ]
     }
+  },
+  "biome_basalt_sea_cliffs_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_basalt_sea_cliffs_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "norse": 8.5,
+      "nature": 8.0,
+      "moody": 7.5,
+      "cinematic": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pixel"
+    ]
+  },
+  "biome_subterranean_crystal_lake_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_subterranean_crystal_lake_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "biopunk": 9.0,
+      "fantasy": 8.0,
+      "underwater": 7.5,
+      "dark": 6.5,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "retro",
+      "western"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_yunnan_dawn_terraces_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "nature": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.5,
+      "painterly": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_karst_mist_pinnacles_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon"
+    ]
+  },
+  "biome_karst_mist_pinnacles_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon"
+    ]
+  },
+  "biome_karst_mist_pinnacles_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon"
+    ]
+  },
+  "biome_karst_mist_pinnacles_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon"
+    ]
+  },
+  "biome_karst_mist_pinnacles_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon"
+    ]
+  },
+  "biome_karst_mist_pinnacles_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_karst_mist_pinnacles_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "nature": 8.5,
+      "painterly": 8.0,
+      "traditional": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "biome_sky_archipelago_bridges_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "anime": 6.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "anime": 6.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "anime": 6.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "anime": 6.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sky_archipelago_bridges_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "sky": 8.5,
+      "solarpunk": 8.0,
+      "whimsical": 7.0,
+      "anime": 6.5
+    },
+    "exclude_tags": [
+      "dark",
+      "horror",
+      "noir"
+    ]
+  },
+  "biome_sunken_marble_reef_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_sunken_marble_reef_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "ancient": 8.0,
+      "biopunk": 7.5,
+      "ornate": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "desert",
+      "volcanic",
+      "western"
+    ]
+  },
+  "biome_obsidian_lava_caldera_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_obsidian_lava_caldera_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "volcanic": 9.5,
+      "dark": 8.5,
+      "apocalyptic": 7.5,
+      "fantasy": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "pastel",
+      "underwater"
+    ]
+  },
+  "biome_starlight_salt_mirror_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_starlight_salt_mirror_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "sky": 8.5,
+      "minimalist": 7.5,
+      "surreal": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_redwood_moss_sanctuary_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "botanical": 9.0,
+      "nature": 8.5,
+      "cozy": 8.0,
+      "pastoral": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_kodachrome_expedition_expedition": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_kodachrome_expedition_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_kodachrome_expedition_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_kodachrome_expedition_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_kodachrome_expedition_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_impasto_gallery_canvas_expedition": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_impasto_gallery_canvas_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_impasto_gallery_canvas_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_impasto_gallery_canvas_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_impasto_gallery_canvas_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_woodblock_collector_print_expedition": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_woodblock_collector_print_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_woodblock_collector_print_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_woodblock_collector_print_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_woodblock_collector_print_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_golden_age_pulp_plate_expedition": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_golden_age_pulp_plate_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_golden_age_pulp_plate_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_golden_age_pulp_plate_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_golden_age_pulp_plate_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "pulp": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_anamorphic_cinema_frame_expedition": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_anamorphic_cinema_frame_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_anamorphic_cinema_frame_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_anamorphic_cinema_frame_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_anamorphic_cinema_frame_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "cinematic": 6.5,
+      "scifi": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_studio_anime_background_expedition": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_studio_anime_background_panorama": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_studio_anime_background_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_studio_anime_background_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "biome_tuscan_sunflower_ridge_studio_anime_background_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "botanical": 8.0,
+      "pastoral": 8.0,
+      "culinary": 7.0,
+      "anime": 6.5,
+      "whimsical": 5.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
   }
 }
