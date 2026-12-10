@@ -218460,5 +218460,285 @@
         "pastoral"
       ]
     }
+  ],
+  "CUTAWAY_PERSPECTIVE": [
+    {
+      "value": "an intricate orthographic architectural cross-section slicing cleanly from roof to foundation",
+      "weight": 1.35,
+      "tags": [
+        "architecture",
+        "ornate",
+        "stylized"
+      ]
+    },
+    {
+      "value": "an isometric three-quarter cutaway diorama revealing every interior room at once",
+      "weight": 1.35,
+      "tags": [
+        "isometric",
+        "miniature",
+        "3d",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a vertical geological and structural cross-section showing subterranean vaults beneath upper halls",
+      "weight": 1.25,
+      "tags": [
+        "architecture",
+        "ancient",
+        "medieval"
+      ]
+    },
+    {
+      "value": "an exploded axonometric architectural cutaway with floating roof trusses and timber floors",
+      "weight": 1.15,
+      "tags": [
+        "architecture",
+        "3d",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a finely inked Wes Anderson-style dollhouse front-elevation cutaway",
+      "weight": 1.25,
+      "tags": [
+        "whimsical",
+        "pastel",
+        "cozy",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a technical parchment blueprint cutaway annotated with neat compass lines and scale bars",
+      "weight": 1.2,
+      "tags": [
+        "steampunk",
+        "retro",
+        "architecture",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a translucent holographic architectural section glowing with wireframe structural tiers",
+      "weight": 1.15,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a hand-painted storybook cross-section revealing cozy secret passages behind stone walls",
+      "weight": 1.25,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "whimsical",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a layered naval deck-by-deck cutaway showing cabins, engine rooms, and crow's nest",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "dieselpunk",
+        "norse",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a tilt-shift miniature cross-section model crafted from balsa wood, brass, and sculpted clay",
+      "weight": 1.15,
+      "tags": [
+        "miniature",
+        "clay",
+        "stop_motion",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a multi-story Japanese architectural cutaway exposing tatami rooms, shoji screens, and wooden joinery",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "architecture",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a Gothic cathedral transverse cutaway revealing flying buttresses, vaulted naves, and crypts",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "medieval",
+        "architecture",
+        "stained_glass"
+      ]
+    }
+  ],
+  "CUTAWAY_CHAMBER": [
+    {
+      "value": "a glass-domed rooftop astronomical observatory packed with brass telescopes",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "space",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a bustling ground-floor hearth kitchen steaming with copper pots and hanging herbs",
+      "weight": 1.3,
+      "tags": [
+        "cozy",
+        "culinary",
+        "pastoral",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a spiral timber staircase winding through three stacked levels of bookshelves",
+      "weight": 1.3,
+      "tags": [
+        "cozy",
+        "gothic",
+        "fantasy",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a subterranean stone cellar lined with glowing potion vials and mossy casks",
+      "weight": 1.2,
+      "tags": [
+        "witchcraft",
+        "medieval",
+        "dark",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a roaring basement boiler room filled with riveted pressure tanks and steam pipes",
+      "weight": 1.2,
+      "tags": [
+        "steampunk",
+        "dieselpunk",
+        "industrial"
+      ]
+    },
+    {
+      "value": "an upper sunlit conservatory overflowing with tropical ferns and ceramic planters",
+      "weight": 1.25,
+      "tags": [
+        "botanical",
+        "solarpunk",
+        "pastel",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a neon-lit cybernetic repair bay suspended beneath a rain-lashed rooftop landing pad",
+      "weight": 1.2,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a serene top-floor tea room overlooking misty pines through open shoji screens",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "cozy",
+        "minimalist",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a vaulted treasure crypt guarded by carved stone reliefs and flickering braziers",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "egypt",
+        "fantasy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a grand Art Deco ballroom mezzanine linked by twin gilded elevators",
+      "weight": 1.15,
+      "tags": [
+        "art_deco",
+        "ornate",
+        "architecture",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hidden attic cartography loft cluttered with rolled sea charts and ship models",
+      "weight": 1.2,
+      "tags": [
+        "cozy",
+        "norse",
+        "steampunk",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "an underwater moon-pool docking bay glowing with turquoise bioluminescence",
+      "weight": 1.15,
+      "tags": [
+        "underwater",
+        "scifi",
+        "biopunk",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a cantilevered alpine timber bunkroom warmed by a cast-iron woodstove",
+      "weight": 1.2,
+      "tags": [
+        "alpine",
+        "arctic",
+        "cozy",
+        "nature"
+      ]
+    },
+    {
+      "value": "a sunlit Mediterranean courtyard loggia draped in bougainvillea and terracotta urns",
+      "weight": 1.2,
+      "tags": [
+        "mediterranean",
+        "botanical",
+        "cozy",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "an underground mycelium hydro-garden pulsing with soft cyan light",
+      "weight": 1.15,
+      "tags": [
+        "biopunk",
+        "solarpunk",
+        "botanical",
+        "scifi"
+      ]
+    },
+    {
+      "value": "a clocktower gear-chamber where massive brass escapements turn behind a stained-glass dial",
+      "weight": 1.2,
+      "tags": [
+        "steampunk",
+        "gothic",
+        "ornate",
+        "architecture"
+      ]
+    }
   ]
 }

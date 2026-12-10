@@ -6321,6 +6321,10 @@
     {
       "pattern": "<CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>, <THEMATIC_COLOR_WASH>. <SENSORY_SYNTHESIS>",
       "weight": 0.04
+    },
+    {
+      "pattern": "<ARC_CUTAWAY_ESTABLISHING> <ARC_CUTAWAY_LEVELS> <OPTICAL_HARMONY>",
+      "weight": 0.08
     }
   ],
   "PROMPT_LONG": [
@@ -9447,6 +9451,10 @@
     {
       "pattern": "<ARTIST_VISION_LEAD> <ARC_FOCAL_ACTION> <ARC_ENSEMBLE_DEPTH> <ARC_MATERIAL_LIGHT> <ARC_ATMOSPHERE_OPTICS>",
       "weight": 0.35
+    },
+    {
+      "pattern": "<CUTAWAY_SECTION_STORY>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12301,6 +12309,10 @@
     {
       "pattern": "<RENDER_AND_CRAFT_LEAD> <ARC_FOCAL_ACTION> <ARC_ENSEMBLE_DEPTH> <ARC_MATERIAL_LIGHT> <TACTILE_SURFACE_STORY> <ARC_ATMOSPHERE_OPTICS>",
       "weight": 0.5
+    },
+    {
+      "pattern": "<CUTAWAY_SECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+      "weight": 0.16
     }
   ],
   "SUBJECT_GROUP": [
@@ -15549,6 +15561,58 @@
     {
       "pattern": "Photographed on {FILM_STOCK_OR_PROCESS} with {CAMERA_LENS}, the scene balances <DUAL_COLOR_HARMONY> against {WEATHER_NUANCE}.",
       "weight": 0.33
+    }
+  ],
+  "ARC_CUTAWAY_ESTABLISHING": [
+    {
+      "pattern": "{CUTAWAY_PERSPECTIVE.cap} of {SETTING.article} during {TIME_OF_DAY}, crowned by {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {CUTAWAY_PERSPECTIVE} exposing every floor and hidden passage inside {SETTING.article}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> {CUTAWAY_PERSPECTIVE} slices cleanly through {SETTING.article} beneath {CELESTIAL_SKY}.",
+      "weight": 0.33
+    }
+  ],
+  "ARC_CUTAWAY_LEVELS": [
+    {
+      "pattern": "From top to bottom, the cross-section reveals {CUTAWAY_CHAMBER} above {CUTAWAY_CHAMBER}, linked by {BRIDGE_OR_PASSAGE}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "Upper levels house {CUTAWAY_CHAMBER}, while lower tiers open into {CUTAWAY_CHAMBER} framed by {ARCHITECTURE_ELEMENT}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "Each cutaway compartment is distinct, contrasting {CUTAWAY_CHAMBER} against {CUTAWAY_CHAMBER} along {FLOOR_OR_GROUND}.",
+      "weight": 0.33
+    }
+  ],
+  "ARC_CUTAWAY_INTERIOR_LIFE": [
+    {
+      "pattern": "Inside the upper rooms, <SUBJECT_GROUP> {GAZE_OR_EXPRESSION} while {ACTION} beside {BOOK_OR_DOCUMENT} and {TIMEPIECE_OR_GAUGE}.",
+      "weight": 0.34
+    },
+    {
+      "pattern": "On the main floor, {CROWD_OR_GROUP.article} is {CROWD_ACTIVITY} near {FURNITURE_OR_FIXTURE} and {CERAMIC_OR_VESSEL}.",
+      "weight": 0.33
+    },
+    {
+      "pattern": "Across separate rooms, <SUBJECT_GROUP> stands {DYNAMIC_POSE} in {TEXTILE_DETAIL} while {SECONDARY_SUBJECT.article} tends {INSTRUMENT_OR_ARTIFACT.article} below.",
+      "weight": 0.33
+    }
+  ],
+  "CUTAWAY_SECTION_STORY": [
+    {
+      "pattern": "<ARC_CUTAWAY_ESTABLISHING> <ARC_CUTAWAY_LEVELS> <ARC_CUTAWAY_INTERIOR_LIFE> <ARC_MATERIAL_LIGHT> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARC_CUTAWAY_ESTABLISHING> <ARC_CUTAWAY_INTERIOR_LIFE> <ARC_CUTAWAY_LEVELS> <TACTILE_SURFACE_STORY> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
     }
   ]
 }

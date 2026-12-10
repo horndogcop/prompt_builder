@@ -133576,5 +133576,124 @@
       "volcanic",
       "western"
     ]
+  },
+  "architectural_cutaway_blueprint": {
+    "tag_multipliers": {
+      "architecture": 8.0,
+      "isometric": 6.0,
+      "miniature": 5.5,
+      "ornate": 4.5,
+      "stylized": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "horror"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CUTAWAY_SECTION_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<CUTAWAY_SECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "isometric_dollhouse_cutaway": {
+    "tag_multipliers": {
+      "isometric": 8.0,
+      "miniature": 7.0,
+      "cozy": 6.0,
+      "whimsical": 5.5,
+      "architecture": 5.5,
+      "pastel": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir",
+      "volcanic"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CUTAWAY_SECTION_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<CUTAWAY_SECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "steampunk_clockwork_tower_cutaway": {
+    "tag_multipliers": {
+      "steampunk": 8.0,
+      "architecture": 6.5,
+      "industrial": 5.5,
+      "ornate": 5.0,
+      "retro": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CUTAWAY_SECTION_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<CUTAWAY_SECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "cyberpunk_megablock_cross_section": {
+    "tag_multipliers": {
+      "cyberpunk": 8.0,
+      "architecture": 6.5,
+      "neon": 6.0,
+      "scifi": 5.5,
+      "industrial": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CUTAWAY_SECTION_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<CUTAWAY_SECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }
