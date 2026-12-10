@@ -51,6 +51,12 @@ rust-test:
 manpage:
 	python3 scripts/build_manpage.py README.md dist/man/promptgen.1
 
+ci:
+	./scripts/ci_build.sh all
+
+ci-native:
+	./scripts/ci_build.sh validate && ./scripts/ci_build.sh native && ./scripts/ci_build.sh packages
+
 termux-pkg: rust-build-arc manpage
 	mkdir -p dist/completions
 	./target/release/promptgen completions bash > dist/completions/promptgen.bash
