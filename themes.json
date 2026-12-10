@@ -170653,5 +170653,5705 @@
         }
       ]
     }
+  },
+  "alchemical_observatory_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_impasto_oil_folio": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_risograph_zine_folio": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "alchemical_observatory_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "witchcraft": 8.5,
+      "steampunk": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "velvet_jazz_supper_club_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_impasto_oil_folio": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_risograph_zine_folio": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "velvet_jazz_supper_club_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 8.0,
+      "art_deco": 7.0,
+      "culinary": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pixel"
+    ]
+  },
+  "wisteria_lantern_pavilion_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_impasto_oil_folio": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_risograph_zine_folio": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "wisteria_lantern_pavilion_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "feudal_japan": 9.0,
+      "botanical": 8.0,
+      "pastel": 7.0,
+      "cozy": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial"
+    ]
+  },
+  "abyssal_nautilus_expedition_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_impasto_oil_folio": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_risograph_zine_folio": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "abyssal_nautilus_expedition_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "underwater": 9.0,
+      "biopunk": 8.0,
+      "scifi": 7.0,
+      "dark": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "aurora_fjord_longship_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_impasto_oil_folio": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "painterly": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "linocut": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_risograph_zine_folio": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "aurora_fjord_longship_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "norse": 9.0,
+      "arctic": 8.0,
+      "sky": 7.0,
+      "traditional": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon"
+    ]
+  },
+  "tuscan_harvest_villa_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_impasto_oil_folio": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_risograph_zine_folio": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "tuscan_harvest_villa_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "mediterranean": 9.0,
+      "culinary": 8.0,
+      "botanical": 7.5,
+      "pastoral": 7.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror"
+    ]
+  },
+  "orbital_solar_clipper_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_impasto_oil_folio": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_risograph_zine_folio": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "orbital_solar_clipper_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "solarpunk": 7.5,
+      "cinematic": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "dieselpunk_dune_convoy_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_impasto_oil_folio": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_risograph_zine_folio": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "dieselpunk_dune_convoy_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "dieselpunk": 9.0,
+      "desert": 8.0,
+      "industrial": 7.0,
+      "retro": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "underwater",
+      "whimsical"
+    ]
+  },
+  "art_nouveau_conservatory_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_impasto_oil_folio": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_risograph_zine_folio": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "stylized": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "art_nouveau_conservatory_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "art_nouveau": 9.0,
+      "botanical": 8.5,
+      "ornate": 7.5,
+      "pastel": 6.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "pixel"
+    ]
+  },
+  "gothic_reliquary_cathedral_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_impasto_oil_folio": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_risograph_zine_folio": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "gothic_reliquary_cathedral_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "gothic": 9.0,
+      "medieval": 8.0,
+      "stained_glass": 7.5,
+      "ornate": 7.0,
+      "macro": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "cyber_ramen_alleyway_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_impasto_oil_folio": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_risograph_zine_folio": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "cinematic": 6.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "cyber_ramen_alleyway_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "cyberpunk": 9.0,
+      "neon": 8.5,
+      "culinary": 7.0,
+      "noir": 6.5,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "alpine_winter_express_kodachrome_slide_folio": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_kodachrome_slide_odyssey": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_kodachrome_slide_tableau": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_kodachrome_slide_chronicle": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_kodachrome_slide_anthology": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "analog_photo": 6.5,
+      "photo": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_impasto_oil_folio": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_impasto_oil_odyssey": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_impasto_oil_tableau": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_impasto_oil_chronicle": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_impasto_oil_anthology": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "painterly": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_shin_hanga_woodblock_folio": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_shin_hanga_woodblock_odyssey": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_shin_hanga_woodblock_tableau": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_shin_hanga_woodblock_chronicle": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_shin_hanga_woodblock_anthology": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "linocut": 6.5,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_risograph_zine_folio": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_risograph_zine_odyssey": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_risograph_zine_tableau": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_risograph_zine_chronicle": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_risograph_zine_anthology": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "stylized": 6.5,
+      "pastel": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_technicolor_widescreen_folio": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_technicolor_widescreen_odyssey": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_technicolor_widescreen_tableau": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_technicolor_widescreen_chronicle": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_technicolor_widescreen_anthology": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "cinematic": 6.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_archival_macro_plate_folio": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_archival_macro_plate_odyssey": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_archival_macro_plate_tableau": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_archival_macro_plate_chronicle": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
+  },
+  "alpine_winter_express_archival_macro_plate_anthology": {
+    "tag_multipliers": {
+      "alpine": 9.0,
+      "cozy": 8.0,
+      "retro": 7.0,
+      "steampunk": 6.0,
+      "macro": 6.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "underwater"
+    ]
   }
 }
