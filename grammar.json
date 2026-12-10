@@ -16081,6 +16081,10 @@
     {
       "pattern": "{ASTRONAUTS_AND_COSMONAUTS}",
       "weight": 0.0667
+    },
+    {
+      "pattern": "{NINETIES_KIDS_CHARACTERS}",
+      "weight": 0.12
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [
