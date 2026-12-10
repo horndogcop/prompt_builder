@@ -642,6 +642,31 @@ def print_stats(results: List[Dict[str, Any]], use_ansi: bool = False) -> None:
   print(f"{c_dim}{'=' * 56}{c_reset}")
 
 
+def save_custom_theme(
+    themes_path: Path,
+    new_name: str,
+    resolved_themes: list[tuple[str, float]],
+    all_themes: dict,
+    exclude_tags: set[str],
+) -> None:
+    clean_name = re.sub(r"[^a-zA-Z0-9_-]+", "_", new_name.strip()).strip("_").lower()
+    if not clean_name:
+        raise ValueError("Invalid --save-theme name.")
+    merged_mults: dict[str, float] = {}
+    merged_excludes: set[str] = set(exclude_tags)
+    for t_name, weight in resolved_themes:
+        cfg = all_themes.get(t_name, {})
+        for tag, mult in cfg.get("tag_multipliers", {}).items():
+            merged_mults[tag] = round(merged_mults.get(tag, 0.0) + float(mult) * float(weight), 3)
+        merged_excludes.update(cfg.get("exclude_tags", []))
+    merged_excludes -= set(merged_mults.keys())
+    all_themes[clean_name] = {
+        "tag_multipliers": dict(sorted(merged_mults.items(), key=lambda kv: -kv[1])),
+        "exclude_tags": sorted(merged_excludes),
+    }
+    themes_path.write_text(json.dumps(all_themes, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Saved custom theme '{clean_name}' to {themes_path} ({len(merged_mults)} tag multipliers).", file=sys.stderr)
+
 def main():
   parser = argparse.ArgumentParser(
       description="Grammar-based natural language image prompt builder."
@@ -776,6 +801,7 @@ def main():
 
   parser.add_argument("--max-depth", type=int, default=4, help="Maximum recursion depth for nested grammar rules (default: 4).")
   parser.add_argument("--tag-balance", type=float, default=0.55, help="IDF rarity balancing strength for tags (0.0 = off, 1.0 = strong; default: 0.55).")
+  parser.add_argument("--save-theme", default=None, help="Save the resolved --theme blend into themes.json under this custom name.")
   args = parser.parse_args()
 
   try:
@@ -812,6 +838,10 @@ def main():
           group_only=args.group_only,
           max_recursion_depth=args.max_depth,
       )
+      if getattr(args, "save_theme", None):
+          t_path = Path(args.themes) if getattr(args, "themes", None) else Path("themes.json")
+          save_custom_theme(t_path, args.save_theme, candidate["themes"], builder.themes, exclude_tags)
+          args.save_theme = None
       wc = candidate["word_count"]
       if args.min_words is not None and wc < args.min_words:
         continue

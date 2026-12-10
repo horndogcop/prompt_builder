@@ -285,6 +285,7 @@ fn main() -> Result<()> {
             color,
             clip,
             quiet,
+            save_theme,
         } => {
             let engine = PromptEngine::load(
                 g_path.as_deref(),
