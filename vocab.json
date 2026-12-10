@@ -260484,5 +260484,1095 @@
         "solarpunk"
       ]
     }
+  ],
+  "ANCIENT_AND_SACRED_RELIC": [
+    {
+      "value": "the trilingual granodiorite Rosetta Stone etched with hieroglyphic and Greek decrees",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "egypt",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a hammered gold Mycenaean death mask gleaming with repousse beard curls",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Dead Sea parchment scroll unrolled inside a glass-topped conservation cradle",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an inlaid lapis-lazuli and shell Standard of Ur depicting royal chariots",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a carved jade Mayan royal funerary mask with mother-of-pearl eyes",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Shang dynasty bronze ritual ding cauldron encrusted with malachite patina",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Viking silver-inlaid Ulfberht broadsword resting on a wolfskin cloak",
+      "weight": 1.25,
+      "tags": [
+        "norse",
+        "medieval",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an illuminated Insular vellum gospel book studded with cabochon garnets",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a Byzantine cloisonne enamel reliquary cross lined with gold filigree",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a carved limestone Babylonian kudurru boundary stone crowned with astral symbols",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate"
+      ]
+    },
+    {
+      "value": "an Etruscan bronze liver-divination model engraved with Etruscan deity names",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Khmer sandstone apsara relief fragment draped in temple moss",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "jungle",
+        "botanical"
+      ]
+    },
+    {
+      "value": "an Egyptian faience ushabti figurine glazed in vivid turquoise blue",
+      "weight": 1.25,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Phoenician carved ivory plaque inlaid with gold leaf and carnelian",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Celtic bronze Battersea shield boss swirled with red enamel triskelions",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Roman silver Mithraic tauroctony medallion framed by zodiac signs",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Tibetan gilded copper prayer wheel embossed with six-syllable mantras",
+      "weight": 1.25,
+      "tags": [
+        "traditional",
+        "ornate",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a Scythian beaten-gold stag pectoral ornament gleaming on dark velvet",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an Inca quipu knotted-cord accounting artifact spun from dyed alpaca wool",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "traditional",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a Neolithic carved Scottish stone ball etched with geometric spirals",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "traditional",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a Sumerian lapis-lazuli cylinder seal beside its rolled clay impression",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "desert",
+        "macro"
+      ]
+    },
+    {
+      "value": "a medieval ivory oliphant hunting horn carved with mythical beasts",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a Tang dynasty silver-gilt censer pierced with scrolling phoenixes",
+      "weight": 1.25,
+      "tags": [
+        "traditional",
+        "ornate",
+        "ancient"
+      ]
+    },
+    {
+      "value": "a Chavin carved granite Lanzon monolith rubbing on handmade cotton paper",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "traditional",
+        "desert"
+      ]
+    }
+  ],
+  "ARCANE_AND_OCCULT_ARTIFACT": [
+    {
+      "value": "a brass-clasped fifteenth-century alchemical grimoire open to a illuminated ouroboros",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown Venetian glass alembic dripping luminescent emerald elixir",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a blackened obsidian Aztec scrying mirror mounted in a carved cedar frame",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "ancient",
+        "dark"
+      ]
+    },
+    {
+      "value": "a gilded seventeenth-century tarot deck spread across midnight-blue velvet",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a silver-inlaid astrologer's planisphere astrolabe engraved with lunar mansions",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "medieval",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a carved rowan-wood divining staff topped with a smoky quartz crystal",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a sealed lead Solomon's vessel bound with braided copper wire and wax sigils",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "dark"
+      ]
+    },
+    {
+      "value": "a rotating parchment volvelle wheel predicting eclipses and planetary conjunctions",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "medieval",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a Victorian spirit-board inlaid with mother-of-pearl letters and a brass planchette",
+      "weight": 1.25,
+      "tags": [
+        "gothic",
+        "witchcraft",
+        "retro"
+      ]
+    },
+    {
+      "value": "a blown-glass witch ball swirling with cobalt and silver protective threads",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a bronze Etruscan-style augur's lituus crook wrapped in dried mugwort",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "ancient",
+        "botanical"
+      ]
+    },
+    {
+      "value": "an apothecary's mahogany poison-cabinet stocked with cobalt-blue corked vials",
+      "weight": 1.25,
+      "tags": [
+        "gothic",
+        "witchcraft",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a faceted amethyst crystal pendulum suspended over a hand-inked geomancy chart",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "pastel"
+      ]
+    },
+    {
+      "value": "a carved bone rune-casting set resting inside an embroidered elk-leather pouch",
+      "weight": 1.25,
+      "tags": [
+        "norse",
+        "witchcraft",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a brass-rimmed camera obscura box projecting inverted candlelight onto ground glass",
+      "weight": 1.25,
+      "tags": [
+        "gothic",
+        "steampunk",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "a silver pomander sphere hinged open into six clove-scented spice segments",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "witchcraft",
+        "ornate"
+      ]
+    },
+    {
+      "value": "an iron-gall inkwell sculpted as a winged gargoyle beside a swan-quill pen",
+      "weight": 1.25,
+      "tags": [
+        "gothic",
+        "witchcraft",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a luminous moonstone talisman caged in twisted sterling-silver branches",
+      "weight": 1.25,
+      "tags": [
+        "fantasy",
+        "witchcraft",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a blackened bronze Japanese magic mirror casting hidden Buddha light reflections",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a glass bell-jar terrarium housing glowing bioluminescent ghost-mushrooms",
+      "weight": 1.25,
+      "tags": [
+        "biopunk",
+        "witchcraft",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a brass-bound pocket sundial and nocturnal star-finder from Nuremberg",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed Rosicrucian manifesto scroll tied with crimson silk ribbon",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a carved jade cicada amulet resting beside cinnabar seal paste",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a copper cauldron simmering with star anise, dried lavender, and silver steam",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "cozy",
+        "botanical"
+      ]
+    }
+  ],
+  "SCIENTIFIC_AND_CLOCKWORK_DEVICE": [
+    {
+      "value": "a brass-and-mahogany eighteenth-century orrery solar-system model with ivory planets",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a gleaming copper Nikola Tesla high-frequency resonator coil crackling with violet arcs",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "scifi",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a Victorian brass binocular microscope with a rotating turret and glass slide box",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "retro",
+        "macro"
+      ]
+    },
+    {
+      "value": "an intricate nineteenth-century Babbage difference-engine brass calculating column",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "retro"
+      ]
+    },
+    {
+      "value": "a gimbal-mounted marine chronometer ticking inside a velvet-lined rosewood box",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown glass Crookes radiometer spinning inside a sunlit vacuum bulb",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a brass-and-walnut Edison cylinder phonograph with a flared morning-glory horn",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "steampunk",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass surveyor's theodolite with twin spirit levels and vernier scales",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "architecture",
+        "retro"
+      ]
+    },
+    {
+      "value": "a glass-domed Atmos perpetual-motion torsion pendulum clock gleaming in gold",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "ornate",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "a nineteenth-century brass-and-glass Leyden jar electrostatic capacitor battery",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-cased Wheatstone stereoscope viewer with hand-tinted Alpine glass slides",
+      "weight": 1.25,
+      "tags": [
+        "analog_photo",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a precision brass sextant with colored sun-filters and an engraved silver arc",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "norse",
+        "retro"
+      ]
+    },
+    {
+      "value": "a Victorian brass-and-ebony sliding microtome and botanical specimen press",
+      "weight": 1.25,
+      "tags": [
+        "botanical",
+        "steampunk",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an early brass telegraph key and paper-tape Morse ticker on a walnut base",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "steampunk",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a complex Swiss skeleton pocket watch exposing ruby jewels and blued-steel gears",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "ornate",
+        "macro"
+      ]
+    },
+    {
+      "value": "a brass-bound nineteenth-century aneroid barometer with an engraved porcelain dial",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "a glass-walled Galileo thermoscope filled with floating colored glass bulbs",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-mounted magic-lantern projector with hand-painted astronomical glass slides",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "steampunk",
+        "space"
+      ]
+    },
+    {
+      "value": "a precision brass planimeter and ivory proportional dividers in a fitted case",
+      "weight": 1.25,
+      "tags": [
+        "architecture",
+        "steampunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "a vintage brass-and-leather folding bellows camera with a rapid-rectilinear lens",
+      "weight": 1.25,
+      "tags": [
+        "analog_photo",
+        "photo",
+        "retro"
+      ]
+    },
+    {
+      "value": "an ornate seventeenth-century brass sector and gunner's level from Florence",
+      "weight": 1.25,
+      "tags": [
+        "traditional",
+        "ornate",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a twin-bell brass alarm clock wired to a miniature clockwork tea-maker",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gleaming brass helm binnacle compass flanked by red and green oil lamps",
+      "weight": 1.25,
+      "tags": [
+        "norse",
+        "steampunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "a glass vacuum-tube Theremin instrument with gleaming nickel pitch antennas",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "scifi",
+        "synthwave"
+      ]
+    }
+  ],
+  "SCIFI_AND_CYBER_RELIC": [
+    {
+      "value": "a faceted translucent data-crystal holocron projecting a miniature spinning star-map",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "space",
+        "3d"
+      ]
+    },
+    {
+      "value": "a battle-scarred cybernetic neural-deck console bristling with optical patch cables",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "neon"
+      ]
+    },
+    {
+      "value": "a brushed-titanium zero-gravity stasis canister cradling a glowing alien spore",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "biopunk",
+        "space"
+      ]
+    },
+    {
+      "value": "a retro-futuristic 1950s atomic raygun with copper cooling fins and glass plasma tubes",
+      "weight": 1.25,
+      "tags": [
+        "pulp",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "a salvaged orbital satellite flight-recorder black box scorched by atmospheric reentry",
+      "weight": 1.25,
+      "tags": [
+        "space",
+        "scifi",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a translucent hard-light wrist projector displaying floating cyan geometric glyphs",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon"
+      ]
+    },
+    {
+      "value": "a cracked android synthetic-skin faceplate revealing gold-plated optical sensors",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "noir"
+      ]
+    },
+    {
+      "value": "a pocket-sized quantum chronometer with levitating magnetic liquid-metal hands",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "3d",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a bioluminescent bio-engineered seed pod pulsing inside a glass nutrient cradle",
+      "weight": 1.25,
+      "tags": [
+        "biopunk",
+        "solarpunk",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a heavy dieselpunk brass-and-bakelite Geiger counter clicking beside uranium glass",
+      "weight": 1.25,
+      "tags": [
+        "dieselpunk",
+        "retro",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a floating anti-gravity gyroscope ring humming inside a magnetic containment stand",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "space",
+        "3d"
+      ]
+    },
+    {
+      "value": "a worn cassette-futurism handheld starship diagnostic terminal with amber CRT text",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a synthetic memory-core cartridge etched with microscopic gold circuit mandalas",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "ornate",
+        "macro"
+      ]
+    },
+    {
+      "value": "a sleek chrome exoskeleton gauntlet fitted with hydraulic micro-actuators",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a recovered Martian rover sample-tube rack sealed with titanium end-caps",
+      "weight": 1.25,
+      "tags": [
+        "space",
+        "scifi",
+        "desert"
+      ]
+    },
+    {
+      "value": "a neon-lit street-clinic cyber-optic eye replacement resting in sterile saline",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "neon"
+      ]
+    },
+    {
+      "value": "a solar-sail origami deployment canister crafted from ultra-thin gold Kapton foil",
+      "weight": 1.25,
+      "tags": [
+        "space",
+        "scifi",
+        "solarpunk"
+      ]
+    },
+    {
+      "value": "a mysterious black monolith slab fragment absorbing all ambient light",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "space",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a vintage 1980s cyberdeck keyboard integrated into a ruggedized Pelican case",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "retro",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "a glass containment sphere holding a miniature swirling plasma star",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "space",
+        "3d"
+      ]
+    },
+    {
+      "value": "a tarnished brass-and-chrome time-traveler's chronosphere with spinning rings",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "a holographic vinyl record etched with iridescent laser diffraction grooves",
+      "weight": 1.25,
+      "tags": [
+        "synthwave",
+        "vaporwave",
+        "neon"
+      ]
+    },
+    {
+      "value": "a bio-luminescent coral neural-interface crown grown inside a saltwater tank",
+      "weight": 1.25,
+      "tags": [
+        "biopunk",
+        "underwater",
+        "scifi"
+      ]
+    },
+    {
+      "value": "a salvaged mecha pilot's flight helmet with a cracked HUD visor",
+      "weight": 1.25,
+      "tags": [
+        "anime",
+        "scifi",
+        "cyberpunk"
+      ]
+    }
+  ],
+  "CULTURAL_AND_ROYAL_TREASURE": [
+    {
+      "value": "an imperial jeweled Faberge Easter egg opening to reveal a miniature gold coronation coach",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a Ming dynasty blue-and-white porcelain dragon vase gleaming under gallery spotlights",
+      "weight": 1.25,
+      "tags": [
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a Samurai katana daisho pair resting on a black-lacquered stand with gold family crests",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Venetian Carnival bauta mask trimmed with hand-made Burano lace",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "mediterranean",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an intricate Persian silk Heriz medallion carpet draped across a cedar chest",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a carved ivory-and-ebony Staunton tournament chess set inside a velvet case",
+      "weight": 1.25,
+      "tags": [
+        "cozy",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Stradivarius Cremona violin glowing with deep amber-red varnish on crimson silk",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-leaf Burmese lacquerware betel box inlaid with mirrored glass",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "traditional",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "an Ottoman calligraphic tughra imperial decree illuminated in lapis and gold",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "traditional",
+        "ancient"
+      ]
+    },
+    {
+      "value": "a Tiffany Studios dragonfly leaded-glass table lamp casting jewel-toned light",
+      "weight": 1.25,
+      "tags": [
+        "art_nouveau",
+        "stained_glass",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a carved nephrite jade Chinese scholar's mountain brush-rest",
+      "weight": 1.25,
+      "tags": [
+        "traditional",
+        "minimalist",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a silver-filigree Mughal rosewater sprinkler bottle studded with rubies",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "traditional",
+        "ancient"
+      ]
+    },
+    {
+      "value": "a hand-bound Parisian Art Deco leather book inlaid with geometric gold tooling",
+      "weight": 1.25,
+      "tags": [
+        "art_deco",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a carved Haida argillite totem pipe depicting interlocking raven and bear figures",
+      "weight": 1.25,
+      "tags": [
+        "traditional",
+        "norse",
+        "nature"
+      ]
+    },
+    {
+      "value": "a Dutch seventeenth-century silver-mounted nautilus-shell drinking cup",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "underwater",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a Japanese gilded folding byobu screen painted with pine trees on gold leaf",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "painterly",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Renaissance Limoges painted enamel triptych glowing in cobalt and gold",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "an Art Nouveau Rene Lalique opalescent glass dragonfly pendant",
+      "weight": 1.25,
+      "tags": [
+        "art_nouveau",
+        "pastel",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a carved mahogany grandfather clock with a painted moon-phase dial",
+      "weight": 1.25,
+      "tags": [
+        "cozy",
+        "traditional",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Ethiopian processional cross pierced with intricate geometric latticework",
+      "weight": 1.25,
+      "tags": [
+        "traditional",
+        "ornate",
+        "ancient"
+      ]
+    },
+    {
+      "value": "a hand-painted Russian Palekh lacquer box depicting a firebird on black",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "traditional",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silver-inlaid Damascus steel khanjar dagger in an embossed scabbard",
+      "weight": 1.25,
+      "tags": [
+        "ornate",
+        "traditional",
+        "desert"
+      ]
+    },
+    {
+      "value": "a Wedgwood jasperware blue-and-white neoclassical cameo urn",
+      "weight": 1.25,
+      "tags": [
+        "pastel",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Bavarian cuckoo clock carved with oak leaves and forest birds",
+      "weight": 1.25,
+      "tags": [
+        "cozy",
+        "alpine",
+        "traditional"
+      ]
+    }
   ]
 }
