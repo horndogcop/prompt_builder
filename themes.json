@@ -168957,5 +168957,908 @@
         }
       ]
     }
+  },
+  "artifact_sacred_tomb_relics_curator_macro_study": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "egypt": 7.0,
+      "ornate": 7.0,
+      "macro": 6.5,
+      "realistic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ANCIENT_AND_SACRED_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_sacred_tomb_relics_candlelit_vault_discovery": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "egypt": 7.0,
+      "ornate": 7.0,
+      "macro": 6.5,
+      "cozy": 6.0,
+      "moody": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ANCIENT_AND_SACRED_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_sacred_tomb_relics_illustrated_expedition_plate": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "egypt": 7.0,
+      "ornate": 7.0,
+      "macro": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ANCIENT_AND_SACRED_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_sacred_tomb_relics_archival_photograph": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "egypt": 7.0,
+      "ornate": 7.0,
+      "macro": 6.5,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ANCIENT_AND_SACRED_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_sacred_tomb_relics_cabinet_of_wonders": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "egypt": 7.0,
+      "ornate": 7.0,
+      "macro": 6.5,
+      "whimsical": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ANCIENT_AND_SACRED_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_arcane_grimoire_vault_curator_macro_study": {
+    "tag_multipliers": {
+      "witchcraft": 9.0,
+      "gothic": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "macro": 6.0,
+      "realistic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ARCANE_AND_OCCULT_ARTIFACT}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_arcane_grimoire_vault_candlelit_vault_discovery": {
+    "tag_multipliers": {
+      "witchcraft": 9.0,
+      "gothic": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "moody": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ARCANE_AND_OCCULT_ARTIFACT}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_arcane_grimoire_vault_illustrated_expedition_plate": {
+    "tag_multipliers": {
+      "witchcraft": 9.0,
+      "gothic": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "painterly": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ARCANE_AND_OCCULT_ARTIFACT}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_arcane_grimoire_vault_archival_photograph": {
+    "tag_multipliers": {
+      "witchcraft": 9.0,
+      "gothic": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ARCANE_AND_OCCULT_ARTIFACT}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_arcane_grimoire_vault_cabinet_of_wonders": {
+    "tag_multipliers": {
+      "witchcraft": 9.0,
+      "gothic": 7.5,
+      "ornate": 7.0,
+      "cozy": 6.0,
+      "whimsical": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{ARCANE_AND_OCCULT_ARTIFACT}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_brass_orrery_laboratory_curator_macro_study": {
+    "tag_multipliers": {
+      "steampunk": 9.0,
+      "ornate": 7.5,
+      "retro": 7.0,
+      "macro": 6.5,
+      "realistic": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIENTIFIC_AND_CLOCKWORK_DEVICE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_brass_orrery_laboratory_candlelit_vault_discovery": {
+    "tag_multipliers": {
+      "steampunk": 9.0,
+      "ornate": 7.5,
+      "retro": 7.0,
+      "macro": 6.5,
+      "cozy": 6.0,
+      "moody": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIENTIFIC_AND_CLOCKWORK_DEVICE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_brass_orrery_laboratory_illustrated_expedition_plate": {
+    "tag_multipliers": {
+      "steampunk": 9.0,
+      "ornate": 7.5,
+      "retro": 7.0,
+      "macro": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIENTIFIC_AND_CLOCKWORK_DEVICE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_brass_orrery_laboratory_archival_photograph": {
+    "tag_multipliers": {
+      "steampunk": 9.0,
+      "ornate": 7.5,
+      "retro": 7.0,
+      "macro": 6.5,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIENTIFIC_AND_CLOCKWORK_DEVICE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_brass_orrery_laboratory_cabinet_of_wonders": {
+    "tag_multipliers": {
+      "steampunk": 9.0,
+      "ornate": 7.5,
+      "retro": 7.0,
+      "macro": 6.5,
+      "whimsical": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIENTIFIC_AND_CLOCKWORK_DEVICE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_cyber_and_orbital_relics_curator_macro_study": {
+    "tag_multipliers": {
+      "scifi": 9.0,
+      "cyberpunk": 8.0,
+      "space": 7.5,
+      "neon": 6.5,
+      "macro": 6.0,
+      "realistic": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIFI_AND_CYBER_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_cyber_and_orbital_relics_candlelit_vault_discovery": {
+    "tag_multipliers": {
+      "scifi": 9.0,
+      "cyberpunk": 8.0,
+      "space": 7.5,
+      "neon": 6.5,
+      "cozy": 6.0,
+      "moody": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIFI_AND_CYBER_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_cyber_and_orbital_relics_illustrated_expedition_plate": {
+    "tag_multipliers": {
+      "scifi": 9.0,
+      "cyberpunk": 8.0,
+      "space": 7.5,
+      "neon": 6.5,
+      "painterly": 6.0,
+      "traditional": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIFI_AND_CYBER_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_cyber_and_orbital_relics_archival_photograph": {
+    "tag_multipliers": {
+      "scifi": 9.0,
+      "cyberpunk": 8.0,
+      "space": 7.5,
+      "neon": 6.5,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIFI_AND_CYBER_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_cyber_and_orbital_relics_cabinet_of_wonders": {
+    "tag_multipliers": {
+      "scifi": 9.0,
+      "cyberpunk": 8.0,
+      "space": 7.5,
+      "neon": 6.5,
+      "ornate": 6.0,
+      "whimsical": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{SCIFI_AND_CYBER_RELIC}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_imperial_treasury_collection_curator_macro_study": {
+    "tag_multipliers": {
+      "ornate": 9.0,
+      "traditional": 8.0,
+      "feudal_japan": 7.0,
+      "art_nouveau": 6.5,
+      "macro": 6.0,
+      "realistic": 5.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{CULTURAL_AND_ROYAL_TREASURE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_imperial_treasury_collection_candlelit_vault_discovery": {
+    "tag_multipliers": {
+      "ornate": 9.0,
+      "traditional": 8.0,
+      "feudal_japan": 7.0,
+      "art_nouveau": 6.5,
+      "cozy": 6.0,
+      "moody": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{CULTURAL_AND_ROYAL_TREASURE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_imperial_treasury_collection_illustrated_expedition_plate": {
+    "tag_multipliers": {
+      "ornate": 9.0,
+      "traditional": 8.0,
+      "feudal_japan": 7.0,
+      "art_nouveau": 6.5,
+      "painterly": 6.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{CULTURAL_AND_ROYAL_TREASURE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_imperial_treasury_collection_archival_photograph": {
+    "tag_multipliers": {
+      "ornate": 9.0,
+      "traditional": 8.0,
+      "feudal_japan": 7.0,
+      "art_nouveau": 6.5,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{CULTURAL_AND_ROYAL_TREASURE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_imperial_treasury_collection_cabinet_of_wonders": {
+    "tag_multipliers": {
+      "ornate": 9.0,
+      "traditional": 8.0,
+      "feudal_japan": 7.0,
+      "art_nouveau": 6.5,
+      "whimsical": 5.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "{CULTURAL_AND_ROYAL_TREASURE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_grand_museum_curiosities_curator_macro_study": {
+    "tag_multipliers": {
+      "macro": 8.5,
+      "ornate": 8.0,
+      "traditional": 7.0,
+      "realistic": 6.0
+    },
+    "exclude_tags": [
+      "liminal",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "<CURATED_ARTIFACT_ITEM>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_grand_museum_curiosities_candlelit_vault_discovery": {
+    "tag_multipliers": {
+      "macro": 8.5,
+      "ornate": 8.0,
+      "traditional": 7.0,
+      "realistic": 6.0,
+      "cozy": 6.0,
+      "moody": 5.5
+    },
+    "exclude_tags": [
+      "liminal",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "<CURATED_ARTIFACT_ITEM>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_grand_museum_curiosities_illustrated_expedition_plate": {
+    "tag_multipliers": {
+      "macro": 8.5,
+      "ornate": 8.0,
+      "traditional": 7.0,
+      "realistic": 6.0,
+      "painterly": 6.0
+    },
+    "exclude_tags": [
+      "liminal",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "<CURATED_ARTIFACT_ITEM>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_grand_museum_curiosities_archival_photograph": {
+    "tag_multipliers": {
+      "macro": 8.5,
+      "ornate": 8.0,
+      "traditional": 7.0,
+      "realistic": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "liminal",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "<CURATED_ARTIFACT_ITEM>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "artifact_grand_museum_curiosities_cabinet_of_wonders": {
+    "tag_multipliers": {
+      "macro": 8.5,
+      "ornate": 8.0,
+      "traditional": 7.0,
+      "realistic": 6.0,
+      "whimsical": 5.0
+    },
+    "exclude_tags": [
+      "liminal",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CURATED_ARTIFACT_ITEM": [
+        {
+          "pattern": "<CURATED_ARTIFACT_ITEM>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }

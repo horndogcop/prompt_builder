@@ -3075,6 +3075,14 @@
     {
       "pattern": "<MEDIUM_INTRO> {CENTURY_HISTORICAL_FIGURES} beside {CENTURY_ERA_ARTIFACTS}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "Macro museum study of <CURATED_ARTIFACT_ITEM> on {INSPECTION_SURFACE}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CAST_AND_ARCHETYPE> examining <CURATED_ARTIFACT_ITEM> with {INSPECTION_TOOL}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6441,6 +6449,10 @@
     {
       "pattern": "<CENTURY_CHRONICLE_STORY>",
       "weight": 0.12
+    },
+    {
+      "pattern": "<ARTIFACT_DISCOVERY_STORY>",
+      "weight": 0.14
     }
   ],
   "PROMPT_LONG": [
@@ -9623,6 +9635,10 @@
     {
       "pattern": "<CENTURY_CHRONICLE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
       "weight": 0.14
+    },
+    {
+      "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+      "weight": 0.16
     }
   ],
   "PROMPT_MAX": [
@@ -12529,6 +12545,10 @@
     {
       "pattern": "<CENTURY_CHRONICLE_STORY> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.16
+    },
+    {
+      "pattern": "<ARTIFACT_DISCOVERY_STORY> <ARC_INSPECTION_MACRO_DETAIL> <CELESTIAL_WEATHER_PANORAMA>",
+      "weight": 0.18
     }
   ],
   "SUBJECT_GROUP": [
@@ -16254,6 +16274,38 @@
     },
     {
       "pattern": "<ARTIST_VISION_LEAD> {CENTURY_HISTORICAL_FIGURES} stands {DYNAMIC_POSE} beside {CENTURY_ERA_ARTIFACTS} in {SETTING.article}. <CELESTIAL_WEATHER_PANORAMA> <OPTICAL_LIGHT_SIGNATURE>",
+      "weight": 0.5
+    }
+  ],
+  "CURATED_ARTIFACT_ITEM": [
+    {
+      "pattern": "{ANCIENT_AND_SACRED_RELIC}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{ARCANE_AND_OCCULT_ARTIFACT}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{SCIENTIFIC_AND_CLOCKWORK_DEVICE}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{SCIFI_AND_CYBER_RELIC}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{CULTURAL_AND_ROYAL_TREASURE}",
+      "weight": 0.2
+    }
+  ],
+  "ARTIFACT_DISCOVERY_STORY": [
+    {
+      "pattern": "<MEDIUM_INTRO> <CURATED_ARTIFACT_ITEM> resting upon {INSPECTION_SURFACE} inside {ARCHITECTURAL_INTERIOR}, examined by <CAST_AND_ARCHETYPE> with {INSPECTION_TOOL}. <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <CAST_AND_ARCHETYPE> uncovers <CURATED_ARTIFACT_ITEM> beside <CURATED_ARTIFACT_ITEM> in {SETTING.article}. <ARC_INSPECTION_MACRO_DETAIL> <OPTICAL_LIGHT_SIGNATURE>",
       "weight": 0.5
     }
   ]
