@@ -98,6 +98,7 @@ The TUI automatically adapts between **side-by-side landscape** and **stacked po
 | :--- | :--- |
 | `Space` / `n` | Roll a brand-new sentence structure and populate all unlocked slots |
 | `r` | Keep the sentence structure and reroll all unlocked words |
+| `z` / `y` | Undo (`z`) or Redo (`y`) across the last 25 prompt rolls and edits |
 | `Up` / `Down` (`j` / `k`) | Highlight a specific slot in the prompt |
 | `Enter` | Open the searchable slot browser (type to filter, `Enter` to pick & lock) |
 | `v` | Reroll *only* the highlighted slot |

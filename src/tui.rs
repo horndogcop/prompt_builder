@@ -37,6 +37,14 @@ pub struct PickerEntry {
     pub tags: Vec<Text>,
 }
 
+#[derive(Clone, Debug)]
+struct TuiSnapshot {
+    template: String,
+    slots: Vec<SlotInstance>,
+    prompt_text: String,
+    active_theme_label: String,
+}
+
 pub struct TuiLaunchConfig {
     pub theme: String,
     pub secondary_theme: String,
@@ -90,6 +98,10 @@ pub struct TuiApp<'a> {
     search_secondary_active: bool,
     save_blend_active: bool,
     search_query: String,
+
+    // Undo / Redo History Ring
+    undo_stack: Vec<TuiSnapshot>,
+    redo_stack: Vec<TuiSnapshot>,
 }
 
 impl<'a> TuiApp<'a> {
@@ -160,6 +172,8 @@ impl<'a> TuiApp<'a> {
             search_secondary_active: false,
             save_blend_active: false,
             search_query: String::new(),
+            undo_stack: Vec::new(),
+            redo_stack: Vec::new(),
         };
 
         if let Some(tpl) = cfg.template {
@@ -203,7 +217,64 @@ impl<'a> TuiApp<'a> {
         self.engine.clean_prose(&out)
     }
 
+    fn current_snapshot(&self) -> TuiSnapshot {
+        TuiSnapshot {
+            template: self.template.clone(),
+            slots: self.slots.clone(),
+            prompt_text: self.prompt_text.clone(),
+            active_theme_label: self.active_theme_label.clone(),
+        }
+    }
+
+    fn apply_snapshot(&mut self, snap: TuiSnapshot) {
+        self.template = snap.template;
+        self.slots = snap.slots;
+        self.prompt_text = snap.prompt_text;
+        self.active_theme_label = snap.active_theme_label;
+        if self.slots.is_empty() {
+            self.slot_list_state.select(None);
+        } else {
+            let sel = self.slot_list_state.selected().unwrap_or(0).min(self.slots.len() - 1);
+            self.slot_list_state.select(Some(sel));
+        }
+    }
+
+    fn push_undo(&mut self) {
+        if self.prompt_text.is_empty() {
+            return;
+        }
+        let snap = self.current_snapshot();
+        if self.undo_stack.len() >= 25 {
+            self.undo_stack.remove(0);
+        }
+        self.undo_stack.push(snap);
+        self.redo_stack.clear();
+    }
+
+    fn undo_step(&mut self) {
+        if let Some(prev) = self.undo_stack.pop() {
+            let cur = self.current_snapshot();
+            self.redo_stack.push(cur);
+            self.apply_snapshot(prev);
+            self.status_msg = format!("Undid change ({} left in undo history).", self.undo_stack.len());
+        } else {
+            self.status_msg = "Nothing to undo.".to_string();
+        }
+    }
+
+    fn redo_step(&mut self) {
+        if let Some(next) = self.redo_stack.pop() {
+            let cur = self.current_snapshot();
+            self.undo_stack.push(cur);
+            self.apply_snapshot(next);
+            self.status_msg = format!("Redid change ({} left in redo history).", self.redo_stack.len());
+        } else {
+            self.status_msg = "Nothing to redo.".to_string();
+        }
+    }
+
     fn roll_all(&mut self) {
+        self.push_undo();
         let spec = self.build_theme_spec();
         let weighted = match self.engine.resolve_themes(spec.as_deref(), &mut self.rng) {
             Ok(w) => w,
@@ -229,6 +300,7 @@ impl<'a> TuiApp<'a> {
     }
 
     fn reroll_unlocked(&mut self) {
+        self.push_undo();
         let spec = self.build_theme_spec();
         if let Ok(w) = self.engine.resolve_themes(spec.as_deref(), &mut self.rng) {
             self.reroll_unlocked_with(w);
@@ -341,6 +413,7 @@ impl<'a> TuiApp<'a> {
     }
 
     fn reroll_single_slot(&mut self) {
+        self.push_undo();
         let Some(sel) = self.slot_list_state.selected() else {
             return;
         };
@@ -1170,6 +1243,8 @@ impl<'a> TuiApp<'a> {
             KeyCode::Char('q') | KeyCode::Char('Q') | KeyCode::Esc => return true,
             KeyCode::Char('?') | KeyCode::Char('h') | KeyCode::Char('H') => self.show_help = true,
             KeyCode::Char(' ') | KeyCode::Char('n') | KeyCode::Char('N') => self.roll_all(),
+            KeyCode::Char('z') | KeyCode::Char('Z') => self.undo_step(),
+            KeyCode::Char('y') | KeyCode::Char('Y') => self.redo_step(),
             KeyCode::Char('r') | KeyCode::Char('R') => {
                 self.reroll_unlocked();
                 self.status_msg = "Rerolled unlocked slots.".to_string();
