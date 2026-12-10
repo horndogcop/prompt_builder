@@ -321,8 +321,8 @@ class PromptBuilder:
       extra_exclude_tags: Optional[Set[str]] = None,
       exclude_artists: bool = False,
       group_only: bool = False,
-      max_iterations: int = 50,
-      max_recursion_depth: int = 3,
+      max_iterations: int = 80,
+      max_recursion_depth: int = 4,
   ) -> str:
     """Phase 1: Iteratively expands <GRAMMAR_RULES> into a slot template with bounded recursion."""
     grammar, _ = self._apply_themes(

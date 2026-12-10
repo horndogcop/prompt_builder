@@ -404,7 +404,7 @@ impl PromptEngine {
         let mut used_patterns: HashSet<Text> = HashSet::new();
         let mut rule_counts: HashMap<String, usize> = HashMap::new();
 
-        for _ in 0..50 {
+        for _ in 0..80 {
             let matches: Vec<(usize, usize, String)> = self
                 .rule_re
                 .captures_iter(&template)
@@ -427,7 +427,7 @@ impl PromptEngine {
                 *count += 1;
 
                 let self_ref = format!("<{}>", rule_name);
-                let pool: Vec<&GrammarBranch> = if *count >= 3 {
+                let pool: Vec<&GrammarBranch> = if *count >= 4 {
                     let base: Vec<&GrammarBranch> = candidates
                         .iter()
                         .filter(|c| !c.pattern.contains(&self_ref))

@@ -45,6 +45,9 @@ rust-build:
 rust-build-arc:
 	cargo build --release --features arc-str
 
+rust-test:
+	cargo test --release --features arc-str
+
 rust-install:
 	cargo install --path .
 
