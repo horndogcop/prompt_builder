@@ -7,6 +7,7 @@ PromptGen generates detailed, natural-language prompts for AI image models (Midj
 * **Interactive Playground (`promptgen tui`):** Live terminal workspace to roll prompts, lock favorite phrases, browse alternatives, and blend two themes with a ratio slider.
 * **Multi-Core CLI (`promptgen generate`):** Generate single prompts to your clipboard or export tens of thousands of unique prompts in seconds.
 * **Zero-Config Standalone Binary:** All grammars, vocabulary pools, and 9,512+ themes are compressed directly inside the `promptgen` executable.
+* **WebAssembly Browser Playground:** Run PromptGen directly in your browser with Featured Presets, Surprise Mashups, Storyboard sequences, Theme Inspector, URL hash sharing, and `.txt`/`.jsonl` batch export.
 
 ---
 
@@ -54,8 +55,17 @@ promptgen tui --theme cyberpunk --secondary-theme feudal_japan --ratio 0.75 --le
 # Mash up two random themes at maximum detail
 promptgen generate --theme random:2 --length max --color on
 
-# Search all 9,512+ themes
+# Search, inspect, or find similar/contrasting themes
 promptgen generate --list-themes | grep -i "witch"
+promptgen inspect cyberpunk
+promptgen similar cyberpunk --contrast
+
+# Generate a 4-frame connected storyboard sequence or today's Daily Prompt
+promptgen generate --theme alchemical_observatory_impasto_oil_tableau --sequence 4 --color on
+promptgen generate --daily --length long --color on
+
+# Save a weighted theme blend into themes.json as a reusable custom theme
+promptgen generate --theme "cyberpunk:0.65+feudal_japan:0.35" --save-theme neon_shogunate
 
 # Constrain prompt length to a specific word-count window
 promptgen generate --theme random --length long --min-words 60 --max-words 95
@@ -83,6 +93,8 @@ Includes **22 physical book formats** (1940s pulp magazines, creased 1970s paper
 * **Artifact Inspection:** Macro tabletop studies of relics, watches, and manuscripts under magnifying loupes (`museum_artifact_inspection`, `alchemist_workbench_study`, `cyberpunk_relic_forensics`, `antiquarian_manuscript_closeup`).
 * **Sacred Icons & Manuscripts:** Byzantine gold-leaf panels, isolated museum plates, and medieval vellum codex spreads (`sacred_icon_gold_leaf`, `isolated_museum_object_plate`, `illuminated_manuscript_folio`).
 * **Surrealism & Impossible Nonsense:** Dreamlike oil paintings, Penrose staircases, Klein-bottle teapots, contradictory physics, and chaotic maximalist scenes (`surrealist_dream_canvas`, `impossible_paradox_nonsense`, `maximalist_chaotic_bedlam`).
+* **2,290+ Named Characters & Historical Eras:** Iconic figures from children's stories, 1990s cartoons/books, classic literature, comics & pop culture, global mythologies, and historical politics spanning 25 centuries (5th c. BCE – 21st c. CE) and every decade from the 1920s to 2010s.
+* **Embedded Typography & Storyboards:** In-scene signage, book covers, neon marquees, and comic speech bubbles (`typography_and_signage_showcase`), plus multi-frame `--sequence` continuity.
 
 ### 8 Curated Color Palettes (320 Colors)
 Colors are grouped into 8 mood-matched categories with a natural bias toward classic tones while sprinkling in rare historic pigments:
