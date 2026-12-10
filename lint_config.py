@@ -9,7 +9,7 @@ RULE_PATTERN = re.compile(r"<([A-Z0-9_]+)>")
 SLOT_PATTERN = re.compile(r"\{([A-Z0-9_]+)((?:\.[a-z]+)*)\}")
 VALID_MODIFIERS = {"plural", "article", "cap", "upper", "lower"}
 REQUIRED_START_RULES = {
-    "PROMPT_SHORT",
+    "PROMPT_SIMPLE", "PROMPT_SHORT",
     "PROMPT_MEDIUM",
     "PROMPT_LONG",
     "PROMPT_MAX",

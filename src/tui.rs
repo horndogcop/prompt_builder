@@ -127,7 +127,7 @@ impl<'a> TuiApp<'a> {
             .position(|t| t == &cfg.secondary_theme)
             .unwrap_or(0);
 
-        let lengths = ["short", "medium", "long", "max"];
+        let lengths = ["simple", "short", "medium", "long", "max"];
         let length_idx = lengths
             .iter()
             .position(|l| l.eq_ignore_ascii_case(&cfg.length))
