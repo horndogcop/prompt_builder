@@ -1,0 +1,176 @@
+name: Build & Test Full Matrix
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  validate-configs:
+    name: Validate JSON Dataset & Python Suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Strict Lint & Coverage Audit
+        run: |
+          python3 lint_config.py --strict
+          python3 audit_coverage.py
+      - name: Smoke Test Python CLI
+        run: |
+          python3 prompt_builder.py --theme random:2 --length long --count 25 --stats
+
+  build-desktop:
+    name: Desktop (${{ matrix.name }})
+    needs: validate-configs
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Linux x86_64
+            os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            ext: ""
+          - name: macOS Apple Silicon (aarch64)
+            os: macos-latest
+            target: aarch64-apple-darwin
+            ext: ""
+          - name: macOS Intel (x86_64)
+            os: macos-13
+            target: x86_64-apple-darwin
+            ext: ""
+          - name: Windows x86_64
+            os: windows-latest
+            target: x86_64-pc-windows-msvc
+            ext: ".exe"
+
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.target }}
+
+      - name: Run Rust Unit & Dataset Tests
+        run: cargo test --release --features arc-str
+
+      - name: Build Release Binary (--features arc-str)
+        run: cargo build --release --target ${{ matrix.target }} --features arc-str
+
+      - name: Smoke Test Compiled Binary
+        shell: bash
+        run: |
+          ./target/${{ matrix.target }}/release/promptgen${{ matrix.ext }} --embedded generate --theme random:2 --length long --count 10 --stats
+
+      - name: Upload Desktop Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: promptgen-${{ matrix.target }}
+          path: target/${{ matrix.target }}/release/promptgen${{ matrix.ext }}
+
+  build-android:
+    name: Android (${{ matrix.target }})
+    needs: validate-configs
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        target:
+          - aarch64-linux-android
+          - armv7-linux-androideabi
+          - x86_64-linux-android
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: android-actions/setup-android@v3
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.target }}
+
+      - name: Install NDK & Configure Cargo Linker
+        run: |
+          sdkmanager --install "ndk;27.2.12479018"
+          NDK_BIN="$ANDROID_HOME/ndk/27.2.12479018/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          echo "$NDK_BIN" >> $GITHUB_PATH
+
+          mkdir -p ~/.cargo
+          cat << 'CARGO_CFG' > ~/.cargo/config.toml
+          [target.aarch64-linux-android]
+          ar = "llvm-ar"
+          linker = "aarch64-linux-android24-clang"
+
+          [target.armv7-linux-androideabi]
+          ar = "llvm-ar"
+          linker = "armv7a-linux-androideabi24-clang"
+
+          [target.x86_64-linux-android]
+          ar = "llvm-ar"
+          linker = "x86_64-linux-android24-clang"
+          CARGO_CFG
+
+      - name: Build Android Release Binary
+        env:
+          CC_aarch64_linux_android: aarch64-linux-android24-clang
+          CC_armv7_linux_androideabi: armv7a-linux-androideabi24-clang
+          CC_x86_64_linux_android: x86_64-linux-android24-clang
+          AR_aarch64_linux_android: llvm-ar
+          AR_armv7_linux_androideabi: llvm-ar
+          AR_x86_64_linux_android: llvm-ar
+        run: cargo build --release --target ${{ matrix.target }} --features arc-str
+
+      - name: Upload Android Binary Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: promptgen-${{ matrix.target }}
+          path: target/${{ matrix.target }}/release/promptgen
+
+  build-wasm:
+    name: WebAssembly (${{ matrix.target }})
+    needs: validate-configs
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        target:
+          - wasm32-unknown-unknown
+          - wasm32-wasip1
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.target }}
+
+      - name: Build Wasm Library (--no-default-features --features "wasm arc-str")
+        run: |
+          cargo build --release --lib --target ${{ matrix.target }} --no-default-features --features "wasm arc-str"
+
+      - name: Build Browser Wasm Package (wasm-pack)
+        if: matrix.target == 'wasm32-unknown-unknown'
+        run: |
+          cargo install wasm-pack
+          wasm-pack build --release --target web -- --no-default-features --features "wasm arc-str"
+
+      - name: Upload Wasm Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: promptgen-${{ matrix.target }}
+          path: |
+            target/${{ matrix.target }}/release/*.wasm
+            pkg/
