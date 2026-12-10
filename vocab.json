@@ -256607,5 +256607,2190 @@
         "ornate"
       ]
     }
+  ],
+  "DECADE_CULTURAL_ICONS": [
+    {
+      "value": "Louise Brooks, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Charlie Chaplin, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Buster Keaton, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Clara Bow, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Rudolph Valentino, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Josephine Baker, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "F. Scott Fitzgerald, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Zelda Fitzgerald, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Ernest Hemingway, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Langston Hughes, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Bessie Smith, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Louis Armstrong, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Duke Ellington, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Coco Chanel, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Tamara de Lempicka, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Fritz Lang, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Man Ray, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Al Capone, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Eliot Ness, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Babe Ruth, a Roaring 1920s Jazz Age cinema, literary, or nightlife icon",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Humphrey Bogart, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Ingrid Bergman, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Katharine Hepburn, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Cary Grant, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Fred Astaire, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Ginger Rogers, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Shirley Temple, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Judy Garland, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Orson Welles, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Alfred Hitchcock, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Billie Holiday, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Benny Goodman, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Count Basie, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Glenn Miller, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Dorothea Lange, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Walker Evans, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Edward Hopper, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Diego Rivera, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Frida Kahlo, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Amelia Earhart, a 1930s Golden Age Hollywood, swing-era, or Depression-era icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "Rita Hayworth, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Lauren Bacall, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Veronica Lake, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Bette Davis, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Gene Kelly, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Frank Sinatra, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Ella Fitzgerald, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Nat King Cole, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Charlie Parker, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Dizzy Gillespie, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Rosie the Riveter, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Betty Grable, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Joe DiMaggio, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Jackie Robinson, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Ernie Pyle, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Robert Capa, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Lee Miller, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Weegee, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Raymond Chandler, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Dashiell Hammett, a 1940s wartime, film-noir, or bebop-jazz icon",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Marilyn Monroe, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "James Dean, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Elvis Presley, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Audrey Hepburn, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Grace Kelly, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Marlon Brando, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Elizabeth Taylor, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Chuck Berry, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Little Richard, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Buddy Holly, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Johnny Cash, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Ray Charles, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Miles Davis, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Jack Kerouac, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Allen Ginsberg, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Norman Rockwell, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Frank Lloyd Wright, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Rod Serling, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Lucille Ball, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Bettie Page, a 1950s mid-century rock-and-roll, Beat-generation, or silver-screen icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "analog_photo",
+        "fashion",
+        "cozy"
+      ]
+    },
+    {
+      "value": "The Beatles (John, Paul, George, and Ringo), a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Jimi Hendrix, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Janis Joplin, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Bob Dylan, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Aretha Franklin, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Otis Redding, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "The Supremes, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "James Brown, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Twiggy, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Edie Sedgwick, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Andy Warhol, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Brigitte Bardot, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Jean-Luc Godard, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Francois Truffaut, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Stanley Kubrick, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Sean Connery as 007, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Diana Rigg as Emma Peel, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Muhammed Ali, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Jane Goodall, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Neil Armstrong, a 1960s Swinging Sixties, psychedelic, or New Wave cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "fashion",
+        "analog_photo",
+        "stylized"
+      ]
+    },
+    {
+      "value": "David Bowie, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Stevie Nicks, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Donna Summer, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Marvin Gaye, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Stevie Wonder, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Bruce Lee, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Pam Grier, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Al Pacino, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Robert De Niro, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Jack Nicholson, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Diane Keaton, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Faye Dunaway, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Francis Ford Coppola, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Martin Scorsese, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "George Lucas, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Steven Spielberg, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Debbie Harry, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Patti Smith, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Ramones, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Carl Sagan, a 1970s disco, punk, funk, or New Hollywood cinema icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cinematic",
+        "analog_photo",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Prince, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Madonna, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Michael Jackson, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Grace Jones, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Cyndi Lauper, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Freddie Mercury, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Annie Lennox, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Boy George, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Run-D.M.C., a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "LL Cool J, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Arnold Schwarzenegger, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Sigourney Weaver, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Harrison Ford, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Molly Ringwald, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Michael J. Fox, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Eddie Murphy, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Keith Haring, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Jean-Michel Basquiat, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Steve Jobs, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Syd Mead, a 1980s neon-pop, MTV, synthwave, or blockbuster icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "synthwave",
+        "fashion"
+      ]
+    },
+    {
+      "value": "Kurt Cobain, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Tupac Shakur, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "The Notorious B.I.G., a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Lauryn Hill, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Bjork, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Thom Yorke, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Winona Ryder, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Keanu Reeves, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Gillian Anderson, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "David Duchovny, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Will Smith, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Sarah Michelle Gellar, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Quentin Tarantino, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Wong Kar-wai, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Hayao Miyazaki, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Hideaki Anno, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Shigeru Miyamoto, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Hideo Kojima, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Tim Berners-Lee, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Lisa Frank, a 1990s grunge, golden-era hip-hop, indie-film, or anime icon",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "anime",
+        "cinematic",
+        "modern"
+      ]
+    },
+    {
+      "value": "Beyonce, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Amy Winehouse, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "MF DOOM, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Daft Punk, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Gorillaz, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Gerard Way, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Hayley Williams, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Heath Ledger, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Uma Thurman, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Viggo Mortensen, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Elijah Wood, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Daniel Radcliffe, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Emma Watson, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Natalie Portman, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Christian Bale, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Satoshi Kon, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Makoto Shinkai, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Banksy, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Takashi Murakami, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Hatsune Miku, a 2000s Y2K pop, indie-rock, fantasy-cinema, or digital-art icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "anime",
+        "cinematic",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Lady Gaga, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Kendrick Lamar, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Lana Del Rey, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Tyler, the Creator, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Frank Ocean, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Taylor Swift, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Billie Eilish, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Tame Impala, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Phoebe Bridgers, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Childish Gambino, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Keanu Reeves as John Wick, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Anya Taylor-Joy, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Oscar Isaac, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Lupita Nyong'o, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Guillermo del Toro, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Denis Villeneuve, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Bong Joon-ho, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Greta Gerwig, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Wes Anderson, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Studio Trigger, a 2010s modern pop, neo-noir, prestige-cinema, or vaporwave-era icon",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cinematic",
+        "neon",
+        "stylized"
+      ]
+    }
+  ],
+  "DECADE_ERA_ARTIFACTS": [
+    {
+      "value": "a gleaming brass-horned 1920s Victrola gramophone spinning a shellac 78rpm record",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a beaded 1920s Art Deco speakeasy cocktail shaker beside coupe glasses",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "a 1930s streamlined Bakelite cathedral radio glowing with warm vacuum tubes",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "art_deco",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a 1930s silver-plated Art Deco locomotive nose-cone gleaming in steam",
+      "weight": 1.2,
+      "tags": [
+        "art_deco",
+        "industrial",
+        "retro"
+      ]
+    },
+    {
+      "value": "a 1940s olive-drab field typewriter beside war-correspondent press dispatches",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "a 1940s chrome diner jukebox glowing with warm amber and ruby panels",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "noir",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a 1950s turquoise-and-chrome Bel Air tailfin parked outside a neon drive-in",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "a 1950s atomic-age starburst wall clock above a pastel Formica kitchen counter",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pastel",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a 1960s orange-and-white space-age Tulip chair beside a spinning vinyl turntable",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "space",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a 1960s psychedelic liquid-light projector swirling magenta and acid-yellow oil",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "surreal",
+        "neon"
+      ]
+    },
+    {
+      "value": "a 1970s wood-paneled quadraphonic stereo receiver with glowing VU meters",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "cozy",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "a 1970s mirrored disco ball scattering silver starlight over shag carpet",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "fashion"
+      ]
+    },
+    {
+      "value": "a 1980s Keytar synthesizer and Roland TR-808 drum machine on a chrome stand",
+      "weight": 1.2,
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon"
+      ]
+    },
+    {
+      "value": "a 1980s glowing neon VHS rental store aisle stocked with horror and sci-fi tapes",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "neon",
+        "horror"
+      ]
+    },
+    {
+      "value": "a 1990s translucent iMac G3 computer glowing in bondi blue on a cluttered desk",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "modern",
+        "pastel"
+      ]
+    },
+    {
+      "value": "a 1990s portable Discman CD player tangled with wired headphones and jewel cases",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "modern",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a 2000s silver Motorola Razr flip phone and iPod Click Wheel beside CD-R mixes",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "a 2000s Frutiger Aero glossy glass desktop aquarium screensaver and bubbly UI icons",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "underwater",
+        "pastel"
+      ]
+    },
+    {
+      "value": "a 2010s matte-black mirrorless camera, pour-over Chemex coffee brewer, and vinyl crate",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "cozy",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "a 2010s vaporwave marble statue bust framed by pink palm trees and Windows 95 windows",
+      "weight": 1.2,
+      "tags": [
+        "vaporwave",
+        "synthwave",
+        "surreal",
+        "neon"
+      ]
+    }
   ]
 }
