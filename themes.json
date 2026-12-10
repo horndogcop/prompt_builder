@@ -11553,5 +11553,2135 @@
       "noir",
       "volcanic"
     ]
+  },
+  "orbital_tether_elevator_bay": {
+    "tag_multipliers": {
+      "space": 6.5,
+      "scifi": 6.0,
+      "architecture": 5.0,
+      "industrial": 4.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "clay",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "shibuya_cyber_rain_crosswalk": {
+    "tag_multipliers": {
+      "cyberpunk": 6.5,
+      "neon": 6.0,
+      "modern": 5.0,
+      "photo": 4.5,
+      "moody": 4.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "egypt",
+      "medieval",
+      "norse",
+      "pastoral",
+      "western"
+    ]
+  },
+  "europa_subglacial_ocean_lab": {
+    "tag_multipliers": {
+      "underwater": 6.5,
+      "scifi": 6.0,
+      "arctic": 5.5,
+      "space": 4.5,
+      "biopunk": 4.0
+    },
+    "exclude_tags": [
+      "desert",
+      "medieval",
+      "mediterranean",
+      "pastoral",
+      "volcanic",
+      "western"
+    ]
+  },
+  "solarpunk_bamboo_skybridge": {
+    "tag_multipliers": {
+      "solarpunk": 6.5,
+      "botanical": 6.0,
+      "architecture": 5.0,
+      "feudal_japan": 4.0,
+      "cozy": 4.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "dieselpunk",
+      "horror",
+      "noir",
+      "volcanic"
+    ]
+  },
+  "mercury_terminator_solar_array": {
+    "tag_multipliers": {
+      "space": 6.5,
+      "scifi": 6.0,
+      "industrial": 5.0,
+      "minimalist": 4.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "botanical",
+      "cozy",
+      "jungle",
+      "medieval",
+      "pastoral",
+      "underwater"
+    ]
+  },
+  "retro_cassette_spaceship_galley": {
+    "tag_multipliers": {
+      "retro": 6.5,
+      "scifi": 5.5,
+      "cozy": 5.0,
+      "culinary": 4.5,
+      "analog_photo": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "egypt",
+      "fantasy",
+      "medieval",
+      "norse",
+      "witchcraft"
+    ]
+  },
+  "biomechanical_hive_cathedral": {
+    "tag_multipliers": {
+      "biopunk": 6.5,
+      "gothic": 6.0,
+      "horror": 5.5,
+      "organic": 5.0,
+      "dark": 4.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "culinary",
+      "pastel",
+      "pastoral",
+      "solarpunk",
+      "whimsical"
+    ]
+  },
+  "cyber_ronin_rooftop_duel": {
+    "tag_multipliers": {
+      "cyberpunk": 6.5,
+      "feudal_japan": 6.0,
+      "neon": 5.5,
+      "cinematic": 5.0,
+      "anime": 4.0
+    },
+    "exclude_tags": [
+      "clay",
+      "cozy",
+      "egypt",
+      "norse",
+      "pastoral",
+      "western"
+    ]
+  },
+  "titan_methane_lake_harbor": {
+    "tag_multipliers": {
+      "space": 6.5,
+      "scifi": 6.0,
+      "moody": 5.0,
+      "industrial": 4.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "botanical",
+      "cozy",
+      "medieval",
+      "mediterranean",
+      "pastoral",
+      "western"
+    ]
+  },
+  "neon_ramen_alley_2099": {
+    "tag_multipliers": {
+      "cyberpunk": 6.5,
+      "culinary": 6.0,
+      "neon": 5.5,
+      "feudal_japan": 5.0,
+      "cozy": 4.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "egypt",
+      "medieval",
+      "norse",
+      "pastoral",
+      "western"
+    ]
+  },
+  "quantum_mirror_labyrinth": {
+    "tag_multipliers": {
+      "scifi": 6.0,
+      "surreal": 6.0,
+      "minimalist": 5.0,
+      "architecture": 4.5,
+      "3d": 4.5
+    },
+    "exclude_tags": [
+      "botanical",
+      "cozy",
+      "culinary",
+      "medieval",
+      "pastoral",
+      "western"
+    ]
+  },
+  "asteroid_belt_refinery_tug": {
+    "tag_multipliers": {
+      "space": 6.5,
+      "industrial": 6.0,
+      "scifi": 5.5,
+      "dieselpunk": 4.5,
+      "realistic": 4.0
+    },
+    "exclude_tags": [
+      "botanical",
+      "cozy",
+      "fantasy",
+      "pastel",
+      "pastoral",
+      "whimsical"
+    ]
+  },
+  "holographic_botanical_dome": {
+    "tag_multipliers": {
+      "cyberpunk": 5.5,
+      "botanical": 6.0,
+      "scifi": 5.5,
+      "neon": 5.0,
+      "solarpunk": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "apocalyptic",
+      "horror",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "post_singularity_desert_relay": {
+    "tag_multipliers": {
+      "scifi": 6.5,
+      "desert": 6.0,
+      "apocalyptic": 5.0,
+      "minimalist": 4.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cozy",
+      "culinary",
+      "jungle",
+      "underwater",
+      "witchcraft"
+    ]
+  },
+  "synthwave_coastline_viaduct": {
+    "tag_multipliers": {
+      "synthwave": 6.5,
+      "neon": 6.0,
+      "retro": 5.5,
+      "architecture": 4.5,
+      "sky": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "clay",
+      "linocut",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ]
+  },
+  "android_tea_ceremony_loft": {
+    "tag_multipliers": {
+      "scifi": 6.0,
+      "feudal_japan": 5.5,
+      "cozy": 5.0,
+      "minimalist": 4.5,
+      "traditional": 4.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "dieselpunk",
+      "horror",
+      "volcanic",
+      "western"
+    ]
+  },
+  "deep_space_cryosleep_vault": {
+    "tag_multipliers": {
+      "space": 6.5,
+      "scifi": 6.0,
+      "liminal": 5.0,
+      "dark": 4.5,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "culinary",
+      "mediterranean",
+      "pastoral",
+      "western",
+      "whimsical"
+    ]
+  },
+  "solarpunk_wind_turbine_orchard": {
+    "tag_multipliers": {
+      "solarpunk": 6.5,
+      "pastoral": 6.0,
+      "botanical": 5.5,
+      "nature": 5.0,
+      "sky": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "gothic",
+      "horror",
+      "noir",
+      "volcanic"
+    ]
+  },
+  "cyber_blacksmith_prosthetics": {
+    "tag_multipliers": {
+      "cyberpunk": 6.5,
+      "industrial": 5.5,
+      "scifi": 5.0,
+      "dark": 4.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "botanical",
+      "cozy",
+      "mediterranean",
+      "pastel",
+      "pastoral",
+      "whimsical"
+    ]
+  },
+  "lunar_south_pole_observatory": {
+    "tag_multipliers": {
+      "space": 6.5,
+      "scifi": 6.0,
+      "arctic": 5.0,
+      "architecture": 4.5,
+      "realistic": 4.5
+    },
+    "exclude_tags": [
+      "botanical",
+      "jungle",
+      "medieval",
+      "pastoral",
+      "underwater",
+      "witchcraft"
+    ]
+  },
+  "dragons_hoard_basalt_cavern": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "volcanic": 5.5,
+      "ornate": 5.5,
+      "dark": 5.0,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "modern",
+      "neon",
+      "pastel",
+      "scifi"
+    ]
+  },
+  "elven_silver_canopy_city": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "botanical": 6.0,
+      "architecture": 5.5,
+      "ornate": 4.5,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "dwarven_magma_foundry_hall": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "volcanic": 6.0,
+      "industrial": 5.5,
+      "architecture": 5.0,
+      "ancient": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pastel",
+      "scifi",
+      "solarpunk",
+      "underwater"
+    ]
+  },
+  "cloud_whale_sky_archipelago": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "sky": 6.5,
+      "whimsical": 5.5,
+      "surreal": 5.0,
+      "anime": 4.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "industrial",
+      "noir"
+    ]
+  },
+  "autumn_witch_cottage_kitchen": {
+    "tag_multipliers": {
+      "witchcraft": 6.5,
+      "cozy": 6.5,
+      "culinary": 5.5,
+      "botanical": 5.0,
+      "pastoral": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "coral_palace_abyssal_throne": {
+    "tag_multipliers": {
+      "underwater": 6.5,
+      "fantasy": 6.0,
+      "ornate": 5.5,
+      "organic": 5.0,
+      "biopunk": 4.0
+    },
+    "exclude_tags": [
+      "alpine",
+      "desert",
+      "dieselpunk",
+      "retro",
+      "volcanic",
+      "western"
+    ]
+  },
+  "phoenix_ash_temple_courtyard": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "volcanic": 5.5,
+      "ancient": 5.0,
+      "ornate": 5.0,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "liminal",
+      "modern",
+      "neon",
+      "underwater"
+    ]
+  },
+  "winter_fey_frost_masquerade": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "arctic": 6.0,
+      "fashion": 5.5,
+      "ornate": 5.0,
+      "pastel": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "industrial",
+      "neon",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "sunken_library_kelp_forest": {
+    "tag_multipliers": {
+      "underwater": 6.5,
+      "fantasy": 6.0,
+      "botanical": 5.0,
+      "ancient": 5.0,
+      "moody": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "modern",
+      "neon",
+      "volcanic",
+      "western"
+    ]
+  },
+  "clockwork_aviary_sky_tower": {
+    "tag_multipliers": {
+      "steampunk": 6.5,
+      "fantasy": 5.5,
+      "sky": 5.5,
+      "ornate": 4.5,
+      "architecture": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "modern",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ]
+  },
+  "tanuki_lantern_forest_festival": {
+    "tag_multipliers": {
+      "feudal_japan": 6.5,
+      "fantasy": 6.0,
+      "whimsical": 5.5,
+      "cozy": 5.0,
+      "traditional": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "necromancer_bone_observatory": {
+    "tag_multipliers": {
+      "gothic": 6.5,
+      "witchcraft": 6.0,
+      "dark": 6.0,
+      "horror": 5.0,
+      "fantasy": 4.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "culinary",
+      "pastel",
+      "pastoral",
+      "solarpunk",
+      "whimsical"
+    ]
+  },
+  "sandstorm_sphinx_sanctuary": {
+    "tag_multipliers": {
+      "egypt": 6.5,
+      "desert": 6.0,
+      "fantasy": 5.5,
+      "ancient": 5.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "retro",
+      "underwater"
+    ]
+  },
+  "giant_mushroom_spore_village": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "botanical": 6.0,
+      "whimsical": 5.5,
+      "cozy": 5.0,
+      "organic": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "neon",
+      "noir",
+      "scifi"
+    ]
+  },
+  "storm_valkyrie_fjord_cliff": {
+    "tag_multipliers": {
+      "norse": 6.5,
+      "fantasy": 6.0,
+      "nature": 5.5,
+      "cinematic": 5.0,
+      "moody": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "egypt",
+      "neon",
+      "scifi",
+      "vaporwave"
+    ]
+  },
+  "celestial_astrolabe_citadel": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "space": 5.0,
+      "ornate": 5.5,
+      "architecture": 5.0,
+      "ancient": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "liminal",
+      "modern",
+      "western"
+    ]
+  },
+  "enchanted_glassblower_atelier": {
+    "tag_multipliers": {
+      "fantasy": 6.0,
+      "cozy": 5.5,
+      "ornate": 5.0,
+      "whimsical": 5.0,
+      "volcanic": 3.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "liminal",
+      "neon",
+      "scifi"
+    ]
+  },
+  "briar_rose_overgrown_keep": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "botanical": 6.0,
+      "gothic": 5.0,
+      "medieval": 5.0,
+      "moody": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "griffin_rider_alpine_aerie": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "alpine": 6.0,
+      "sky": 5.5,
+      "cinematic": 5.0,
+      "medieval": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "neon",
+      "retro",
+      "scifi",
+      "underwater"
+    ]
+  },
+  "alchemist_distillery_greenhouse": {
+    "tag_multipliers": {
+      "witchcraft": 6.5,
+      "botanical": 6.0,
+      "steampunk": 5.0,
+      "cozy": 4.5,
+      "organic": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi",
+      "space",
+      "vaporwave"
+    ]
+  },
+  "jade_dragon_mist_waterfall": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "ancient": 5.5,
+      "nature": 5.5,
+      "traditional": 5.0,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "modern",
+      "neon",
+      "scifi",
+      "western"
+    ]
+  },
+  "starlight_carousel_fey_market": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "whimsical": 6.5,
+      "pastel": 5.0,
+      "cozy": 5.0,
+      "ornate": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "industrial",
+      "noir"
+    ]
+  },
+  "bog_lantern_will_o_wisp": {
+    "tag_multipliers": {
+      "witchcraft": 6.5,
+      "fantasy": 5.5,
+      "moody": 5.5,
+      "dark": 5.0,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "art_deco",
+      "cyberpunk",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "sunstone_mesa_sky_shrine": {
+    "tag_multipliers": {
+      "fantasy": 6.0,
+      "desert": 6.0,
+      "ancient": 5.5,
+      "sky": 5.0,
+      "architecture": 4.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "modern",
+      "neon",
+      "retro",
+      "underwater"
+    ]
+  },
+  "goblin_clock_repair_bazaar": {
+    "tag_multipliers": {
+      "fantasy": 6.5,
+      "steampunk": 5.5,
+      "whimsical": 5.5,
+      "cozy": 5.0,
+      "ornate": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "heian_court_moon_viewing": {
+    "tag_multipliers": {
+      "feudal_japan": 6.5,
+      "traditional": 6.0,
+      "fashion": 5.5,
+      "ornate": 5.0,
+      "painterly": 4.0
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "industrial",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "minoan_knossos_dolphin_hall": {
+    "tag_multipliers": {
+      "mediterranean": 6.5,
+      "ancient": 6.5,
+      "architecture": 5.5,
+      "ornate": 4.5,
+      "underwater": 3.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "industrial",
+      "modern",
+      "neon",
+      "scifi"
+    ]
+  },
+  "hanseatic_winter_harbor_cog": {
+    "tag_multipliers": {
+      "medieval": 6.5,
+      "norse": 5.5,
+      "architecture": 5.0,
+      "realistic": 4.5,
+      "moody": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "mughal_marble_moonlit_garden": {
+    "tag_multipliers": {
+      "ornate": 6.5,
+      "architecture": 6.0,
+      "botanical": 5.5,
+      "ancient": 5.0,
+      "traditional": 4.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dieselpunk",
+      "modern",
+      "neon",
+      "scifi"
+    ]
+  },
+  "belle_epoque_parisian_arcade": {
+    "tag_multipliers": {
+      "art_nouveau": 6.5,
+      "ornate": 6.0,
+      "architecture": 5.5,
+      "fashion": 5.0,
+      "retro": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "clay",
+      "cyberpunk",
+      "horror",
+      "pixel"
+    ]
+  },
+  "inca_machu_cloud_terraces": {
+    "tag_multipliers": {
+      "ancient": 6.5,
+      "alpine": 6.5,
+      "architecture": 5.5,
+      "nature": 5.0,
+      "sky": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "modern",
+      "neon",
+      "scifi",
+      "underwater"
+    ]
+  },
+  "edo_sumo_lantern_pavilion": {
+    "tag_multipliers": {
+      "feudal_japan": 6.5,
+      "traditional": 6.0,
+      "architecture": 5.0,
+      "linocut": 4.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "scifi",
+      "space",
+      "western"
+    ]
+  },
+  "byzantine_gold_dome_basilica": {
+    "tag_multipliers": {
+      "ornate": 6.5,
+      "ancient": 6.0,
+      "architecture": 6.0,
+      "stained_glass": 4.5,
+      "medieval": 4.5
+    },
+    "exclude_tags": [
+      "clay",
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "old_west_silver_mine_canyon": {
+    "tag_multipliers": {
+      "western": 6.5,
+      "desert": 6.0,
+      "industrial": 5.0,
+      "realistic": 4.5,
+      "analog_photo": 4.0
+    },
+    "exclude_tags": [
+      "anime",
+      "cyberpunk",
+      "neon",
+      "scifi",
+      "space",
+      "underwater"
+    ]
+  },
+  "regency_botanical_ballroom": {
+    "tag_multipliers": {
+      "fashion": 6.5,
+      "ornate": 5.5,
+      "botanical": 5.0,
+      "architecture": 5.0,
+      "pastel": 4.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "phoenician_cedar_merchant_galley": {
+    "tag_multipliers": {
+      "mediterranean": 6.5,
+      "ancient": 6.5,
+      "traditional": 5.0,
+      "nature": 4.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "song_dynasty_celadon_kiln": {
+    "tag_multipliers": {
+      "ancient": 6.5,
+      "traditional": 6.0,
+      "cozy": 5.0,
+      "organic": 4.5,
+      "painterly": 4.0
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "modern",
+      "neon",
+      "scifi",
+      "space",
+      "western"
+    ]
+  },
+  "scottish_highland_peat_hearth": {
+    "tag_multipliers": {
+      "pastoral": 6.5,
+      "cozy": 6.0,
+      "medieval": 5.0,
+      "moody": 4.5,
+      "traditional": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "modern",
+      "neon",
+      "scifi"
+    ]
+  },
+  "mesopotamian_hanging_gardens": {
+    "tag_multipliers": {
+      "ancient": 6.5,
+      "botanical": 6.5,
+      "architecture": 6.0,
+      "ornate": 5.0,
+      "desert": 4.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dieselpunk",
+      "modern",
+      "neon",
+      "scifi"
+    ]
+  },
+  "1950s_route_66_neon_diner": {
+    "tag_multipliers": {
+      "retro": 6.5,
+      "culinary": 6.0,
+      "neon": 5.5,
+      "analog_photo": 5.0,
+      "western": 4.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "egypt",
+      "fantasy",
+      "medieval",
+      "norse",
+      "witchcraft"
+    ]
+  },
+  "kamakura_bronze_buddha_maple": {
+    "tag_multipliers": {
+      "feudal_japan": 6.5,
+      "ancient": 6.0,
+      "botanical": 5.5,
+      "traditional": 5.5,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "venetian_glass_carnival_canal": {
+    "tag_multipliers": {
+      "mediterranean": 6.5,
+      "ornate": 6.0,
+      "fashion": 5.5,
+      "painterly": 4.5,
+      "architecture": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "polynesian_star_navigator_outrigger": {
+    "tag_multipliers": {
+      "nature": 6.5,
+      "ancient": 5.5,
+      "sky": 5.5,
+      "traditional": 5.0,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "gothic",
+      "industrial",
+      "modern",
+      "neon",
+      "scifi"
+    ]
+  },
+  "tudor_timber_apothecary_lane": {
+    "tag_multipliers": {
+      "medieval": 6.5,
+      "witchcraft": 5.0,
+      "architecture": 5.5,
+      "cozy": 4.5,
+      "botanical": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "scifi",
+      "space",
+      "vaporwave"
+    ]
+  },
+  "art_deco_chrysler_cloud_spire": {
+    "tag_multipliers": {
+      "art_deco": 6.5,
+      "architecture": 6.0,
+      "sky": 5.5,
+      "retro": 5.0,
+      "ornate": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "clay",
+      "jungle",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ]
+  },
+  "nubian_sandstone_pyramid_dawn": {
+    "tag_multipliers": {
+      "egypt": 6.5,
+      "ancient": 6.5,
+      "desert": 6.0,
+      "architecture": 5.0,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "retro",
+      "underwater"
+    ]
+  },
+  "medieval_tapestry_weaving_guild": {
+    "tag_multipliers": {
+      "medieval": 6.5,
+      "traditional": 6.0,
+      "ornate": 5.5,
+      "cozy": 4.5,
+      "fashion": 4.5
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "1920s_jazz_harlem_speakeasy": {
+    "tag_multipliers": {
+      "art_deco": 6.0,
+      "retro": 6.5,
+      "noir": 5.0,
+      "fashion": 5.0,
+      "analog_photo": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "clay",
+      "fantasy",
+      "jungle",
+      "medieval",
+      "pastoral"
+    ]
+  },
+  "norman_coastal_keep_cliff": {
+    "tag_multipliers": {
+      "medieval": 6.5,
+      "architecture": 5.5,
+      "nature": 5.0,
+      "moody": 4.5,
+      "cinematic": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "modern",
+      "neon",
+      "scifi",
+      "vaporwave"
+    ]
+  },
+  "kyoto_autumn_bamboo_ryokan": {
+    "tag_multipliers": {
+      "feudal_japan": 6.5,
+      "cozy": 6.5,
+      "traditional": 6.0,
+      "botanical": 5.0,
+      "architecture": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "cotswold_honey_stone_bakery": {
+    "tag_multipliers": {
+      "pastoral": 6.5,
+      "cozy": 6.5,
+      "culinary": 6.5,
+      "architecture": 4.5,
+      "botanical": 4.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "scifi"
+    ]
+  },
+  "hokkaido_lavender_milk_bar": {
+    "tag_multipliers": {
+      "pastel": 6.5,
+      "culinary": 6.0,
+      "pastoral": 5.5,
+      "cozy": 5.5,
+      "botanical": 5.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "noir",
+      "volcanic"
+    ]
+  },
+  "lisbon_tram_pastel_de_nata": {
+    "tag_multipliers": {
+      "mediterranean": 6.5,
+      "culinary": 6.0,
+      "cozy": 5.5,
+      "retro": 4.5,
+      "architecture": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "industrial"
+    ]
+  },
+  "rainy_attic_vinyl_listening_nook": {
+    "tag_multipliers": {
+      "cozy": 6.5,
+      "retro": 6.0,
+      "analog_photo": 5.0,
+      "moody": 4.5,
+      "modern": 4.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "apocalyptic",
+      "desert",
+      "horror",
+      "medieval",
+      "volcanic"
+    ]
+  },
+  "normandy_orchard_galette_picnic": {
+    "tag_multipliers": {
+      "pastoral": 6.5,
+      "culinary": 6.5,
+      "cozy": 6.0,
+      "botanical": 5.0,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "scifi"
+    ]
+  },
+  "seoul_hanok_persimmon_courtyard": {
+    "tag_multipliers": {
+      "traditional": 6.5,
+      "cozy": 6.0,
+      "culinary": 5.0,
+      "architecture": 5.0,
+      "botanical": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "scifi",
+      "western"
+    ]
+  },
+  "vermont_maple_sugarhouse_snow": {
+    "tag_multipliers": {
+      "cozy": 6.5,
+      "culinary": 6.0,
+      "arctic": 5.0,
+      "pastoral": 5.5,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "horror",
+      "jungle",
+      "neon",
+      "scifi"
+    ]
+  },
+  "mallorca_citrus_courtyard_lunch": {
+    "tag_multipliers": {
+      "mediterranean": 6.5,
+      "culinary": 6.5,
+      "botanical": 5.5,
+      "cozy": 5.5,
+      "pastel": 4.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "industrial"
+    ]
+  },
+  "japanese_kissaten_cherry_parfait": {
+    "tag_multipliers": {
+      "retro": 6.5,
+      "culinary": 6.5,
+      "cozy": 6.0,
+      "pastel": 5.0,
+      "analog_photo": 4.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "medieval",
+      "volcanic"
+    ]
+  },
+  "beekeeper_wildflower_apiary": {
+    "tag_multipliers": {
+      "pastoral": 6.5,
+      "botanical": 6.0,
+      "cozy": 5.5,
+      "nature": 5.5,
+      "culinary": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "scifi"
+    ]
+  },
+  "canal_boat_floating_bookshop": {
+    "tag_multipliers": {
+      "cozy": 6.5,
+      "whimsical": 5.5,
+      "pastoral": 5.0,
+      "retro": 4.5,
+      "botanical": 4.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "scifi",
+      "volcanic"
+    ]
+  },
+  "moroccan_mint_tea_rooftop_dusk": {
+    "tag_multipliers": {
+      "mediterranean": 6.0,
+      "culinary": 6.0,
+      "ornate": 5.5,
+      "cozy": 5.5,
+      "desert": 4.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "underwater"
+    ]
+  },
+  "alpine_wild_blueberry_patisserie": {
+    "tag_multipliers": {
+      "alpine": 6.0,
+      "culinary": 6.5,
+      "cozy": 6.0,
+      "pastoral": 5.0,
+      "pastel": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "pottery_studio_sunlit_kiln_shelf": {
+    "tag_multipliers": {
+      "cozy": 6.5,
+      "organic": 5.5,
+      "minimalist": 5.0,
+      "traditional": 4.5,
+      "photo": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "volcanic"
+    ]
+  },
+  "oaxacan_hot_chocolate_plaza": {
+    "tag_multipliers": {
+      "culinary": 6.5,
+      "cozy": 6.0,
+      "traditional": 5.5,
+      "ornate": 4.5,
+      "mediterranean": 4.0
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "horror",
+      "liminal",
+      "neon",
+      "scifi"
+    ]
+  },
+  "english_rose_garden_conservatory": {
+    "tag_multipliers": {
+      "botanical": 6.5,
+      "pastel": 5.5,
+      "cozy": 6.0,
+      "pastoral": 5.5,
+      "architecture": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "noir",
+      "volcanic"
+    ]
+  },
+  "taiwanese_night_market_lanterns": {
+    "tag_multipliers": {
+      "culinary": 6.5,
+      "cozy": 5.5,
+      "traditional": 5.0,
+      "neon": 4.5,
+      "photo": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "arctic",
+      "medieval",
+      "minimalist",
+      "pastoral",
+      "western"
+    ]
+  },
+  "nordic_sauna_fjord_birch_dock": {
+    "tag_multipliers": {
+      "norse": 6.0,
+      "cozy": 6.5,
+      "minimalist": 5.5,
+      "nature": 5.5,
+      "arctic": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "horror",
+      "jungle",
+      "neon",
+      "scifi"
+    ]
+  },
+  "sundrenched_vineyard_harvest_table": {
+    "tag_multipliers": {
+      "mediterranean": 6.5,
+      "pastoral": 6.5,
+      "culinary": 6.5,
+      "cozy": 5.5,
+      "botanical": 4.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "neon",
+      "scifi"
+    ]
+  },
+  "paper_lantern_riverside_teahouse": {
+    "tag_multipliers": {
+      "feudal_japan": 6.5,
+      "cozy": 6.5,
+      "culinary": 5.5,
+      "traditional": 5.5,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "scifi"
+    ]
+  },
+  "blood_moon_gothic_belfry": {
+    "tag_multipliers": {
+      "gothic": 6.5,
+      "horror": 6.0,
+      "dark": 6.0,
+      "moody": 5.5,
+      "medieval": 4.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "culinary",
+      "pastel",
+      "pastoral",
+      "solarpunk",
+      "whimsical"
+    ]
+  },
+  "liminal_mall_fountain_1994": {
+    "tag_multipliers": {
+      "liminal": 6.5,
+      "vaporwave": 5.5,
+      "retro": 5.5,
+      "moody": 4.5,
+      "analog_photo": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "jungle",
+      "medieval",
+      "norse",
+      "witchcraft"
+    ]
+  },
+  "sunken_victorian_ballroom_mire": {
+    "tag_multipliers": {
+      "gothic": 6.5,
+      "horror": 5.5,
+      "apocalyptic": 5.0,
+      "dark": 5.0,
+      "ornate": 4.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "culinary",
+      "pastel",
+      "pastoral",
+      "solarpunk",
+      "whimsical"
+    ]
+  },
+  "foggy_lighthouse_cliff_keeper": {
+    "tag_multipliers": {
+      "moody": 6.5,
+      "noir": 5.5,
+      "dark": 5.0,
+      "nature": 5.0,
+      "analog_photo": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "neon",
+      "pastel",
+      "scifi",
+      "whimsical"
+    ]
+  },
+  "cursed_mirror_gallery_manor": {
+    "tag_multipliers": {
+      "gothic": 6.5,
+      "horror": 6.0,
+      "ornate": 5.0,
+      "dark": 5.5,
+      "moody": 5.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "pastoral",
+      "scifi",
+      "solarpunk",
+      "whimsical"
+    ]
+  },
+  "empty_indoor_waterpark_twilight": {
+    "tag_multipliers": {
+      "liminal": 6.5,
+      "surreal": 5.5,
+      "moody": 5.0,
+      "modern": 4.5,
+      "pastel": 4.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "egypt",
+      "fantasy",
+      "medieval",
+      "norse",
+      "witchcraft"
+    ]
+  },
+  "witch_trial_winter_birch_woods": {
+    "tag_multipliers": {
+      "witchcraft": 6.5,
+      "horror": 6.0,
+      "dark": 5.5,
+      "moody": 5.5,
+      "arctic": 4.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "mediterranean",
+      "modern",
+      "neon",
+      "pastel",
+      "scifi"
+    ]
+  },
+  "noir_detective_rain_fire_escape": {
+    "tag_multipliers": {
+      "noir": 6.5,
+      "dark": 5.5,
+      "moody": 5.5,
+      "analog_photo": 5.0,
+      "retro": 4.5
+    },
+    "exclude_tags": [
+      "clay",
+      "fantasy",
+      "mediterranean",
+      "pastel",
+      "pastoral",
+      "whimsical"
+    ]
+  },
+  "rust_belt_abandoned_steel_mill": {
+    "tag_multipliers": {
+      "apocalyptic": 6.0,
+      "industrial": 6.0,
+      "liminal": 5.5,
+      "moody": 5.0,
+      "photo": 4.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "fantasy",
+      "mediterranean",
+      "pastel",
+      "pastoral",
+      "whimsical"
+    ]
+  },
+  "candlelit_crypt_reliquary_vault": {
+    "tag_multipliers": {
+      "gothic": 6.5,
+      "medieval": 6.0,
+      "dark": 5.5,
+      "ornate": 5.0,
+      "horror": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pastel",
+      "scifi",
+      "solarpunk"
+    ]
+  },
+  "midnight_diner_highway_overpass": {
+    "tag_multipliers": {
+      "noir": 6.0,
+      "liminal": 6.0,
+      "moody": 5.5,
+      "culinary": 4.5,
+      "modern": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "jungle",
+      "medieval",
+      "norse",
+      "pastoral"
+    ]
+  },
+  "mycelium_horror_root_cellar": {
+    "tag_multipliers": {
+      "horror": 6.5,
+      "biopunk": 6.0,
+      "organic": 5.5,
+      "dark": 5.5,
+      "botanical": 4.5
+    },
+    "exclude_tags": [
+      "art_deco",
+      "cozy",
+      "fashion",
+      "pastel",
+      "space",
+      "whimsical"
+    ]
+  },
+  "gothic_stained_glass_mausoleum": {
+    "tag_multipliers": {
+      "gothic": 6.5,
+      "stained_glass": 6.0,
+      "dark": 5.5,
+      "architecture": 5.0,
+      "moody": 5.0
+    },
+    "exclude_tags": [
+      "culinary",
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pastel",
+      "scifi"
+    ]
+  },
+  "deserted_subway_carousel_station": {
+    "tag_multipliers": {
+      "liminal": 6.5,
+      "apocalyptic": 5.5,
+      "moody": 5.5,
+      "modern": 4.5,
+      "dark": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "cozy",
+      "jungle",
+      "medieval",
+      "mediterranean",
+      "pastoral"
+    ]
+  },
+  "wax_museum_midnight_corridor": {
+    "tag_multipliers": {
+      "horror": 6.5,
+      "gothic": 5.5,
+      "dark": 5.5,
+      "moody": 5.0,
+      "retro": 4.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "pastoral",
+      "solarpunk",
+      "space",
+      "whimsical"
+    ]
+  },
+  "claymation_woodland_post_office": {
+    "tag_multipliers": {
+      "clay": 6.5,
+      "stop_motion": 6.5,
+      "cozy": 6.0,
+      "whimsical": 5.5,
+      "pastoral": 4.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "apocalyptic",
+      "biopunk",
+      "cyberpunk",
+      "horror",
+      "noir"
+    ]
+  },
+  "papercraft_diorama_alpine_train": {
+    "tag_multipliers": {
+      "papercraft": 6.5,
+      "alpine": 5.5,
+      "whimsical": 5.5,
+      "miniature": 5.0,
+      "3d": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "dark",
+      "horror",
+      "noir",
+      "volcanic"
+    ]
+  },
+  "linocut_nordic_lighthouse_waves": {
+    "tag_multipliers": {
+      "linocut": 6.5,
+      "norse": 5.5,
+      "traditional": 5.5,
+      "minimalist": 4.5,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "3d",
+      "analog_photo",
+      "cyberpunk",
+      "neon",
+      "photo",
+      "vaporwave"
+    ]
+  },
+  "isometric_pottery_village_kiln": {
+    "tag_multipliers": {
+      "isometric": 6.5,
+      "3d": 6.0,
+      "cozy": 5.5,
+      "miniature": 5.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "dark",
+      "horror",
+      "noir",
+      "photo",
+      "realistic"
+    ]
+  },
+  "art_nouveau_dragonfly_pond": {
+    "tag_multipliers": {
+      "art_nouveau": 6.5,
+      "botanical": 6.0,
+      "organic": 5.5,
+      "ornate": 5.0,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "dieselpunk",
+      "industrial",
+      "liminal",
+      "pixel"
+    ]
+  },
+  "stained_glass_phoenix_rose_window": {
+    "tag_multipliers": {
+      "stained_glass": 6.5,
+      "ornate": 6.0,
+      "gothic": 5.5,
+      "fantasy": 5.0,
+      "traditional": 4.0
+    },
+    "exclude_tags": [
+      "clay",
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "photo",
+      "pixel",
+      "scifi"
+    ]
+  },
+  "pixel_art_rainy_train_platform": {
+    "tag_multipliers": {
+      "pixel": 6.5,
+      "retro": 6.0,
+      "cozy": 5.0,
+      "moody": 5.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "linocut",
+      "painterly",
+      "photo",
+      "realistic"
+    ]
+  },
+  "tilt_shift_tulip_windmill_canal": {
+    "tag_multipliers": {
+      "miniature": 6.5,
+      "pastoral": 6.0,
+      "botanical": 5.5,
+      "photo": 5.5,
+      "whimsical": 4.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "dark",
+      "gothic",
+      "horror",
+      "noir"
+    ]
+  },
+  "vaporwave_dolphin_mall_atrium": {
+    "tag_multipliers": {
+      "vaporwave": 6.5,
+      "pastel": 6.0,
+      "retro": 5.5,
+      "surreal": 5.5,
+      "3d": 4.5
+    },
+    "exclude_tags": [
+      "alpine",
+      "apocalyptic",
+      "jungle",
+      "medieval",
+      "western",
+      "witchcraft"
+    ]
+  },
+  "pulp_mars_crystal_canyon_skiff": {
+    "tag_multipliers": {
+      "pulp": 6.5,
+      "retro": 6.0,
+      "scifi": 5.5,
+      "desert": 5.5,
+      "painterly": 4.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "cozy",
+      "liminal",
+      "linocut",
+      "medieval",
+      "minimalist"
+    ]
+  },
+  "dieselpunk_ironclad_icebreaker": {
+    "tag_multipliers": {
+      "dieselpunk": 6.5,
+      "arctic": 6.0,
+      "industrial": 6.0,
+      "retro": 4.5,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "clay",
+      "cozy",
+      "mediterranean",
+      "pastel",
+      "pastoral",
+      "whimsical"
+    ]
+  },
+  "anime_cloud_summer_water_tower": {
+    "tag_multipliers": {
+      "anime": 6.5,
+      "sky": 6.0,
+      "cozy": 5.5,
+      "pastel": 5.0,
+      "nature": 4.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "horror",
+      "photo",
+      "realistic",
+      "stop_motion"
+    ]
+  },
+  "macro_dewdrop_moss_terrarium": {
+    "tag_multipliers": {
+      "macro": 6.5,
+      "botanical": 6.5,
+      "nature": 6.0,
+      "organic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "architecture",
+      "cyberpunk",
+      "industrial",
+      "neon",
+      "scifi",
+      "space"
+    ]
+  },
+  "namib_red_dune_camel_caravan": {
+    "tag_multipliers": {
+      "desert": 6.5,
+      "nature": 6.0,
+      "photo": 5.5,
+      "realistic": 5.0,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "alpine",
+      "arctic",
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "underwater"
+    ]
+  },
+  "dolomites_alpenglow_chapel_ridge": {
+    "tag_multipliers": {
+      "alpine": 6.5,
+      "nature": 6.0,
+      "pastoral": 5.0,
+      "photo": 5.0,
+      "cinematic": 4.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "desert",
+      "jungle",
+      "neon",
+      "scifi",
+      "underwater"
+    ]
+  },
+  "borneo_cloud_forest_canopy_bridge": {
+    "tag_multipliers": {
+      "jungle": 6.5,
+      "nature": 6.0,
+      "botanical": 6.0,
+      "organic": 5.0,
+      "photo": 4.5
+    },
+    "exclude_tags": [
+      "alpine",
+      "arctic",
+      "cyberpunk",
+      "desert",
+      "neon",
+      "space"
+    ]
+  },
+  "kelp_cathedral_sea_otter_sunbeams": {
+    "tag_multipliers": {
+      "underwater": 6.5,
+      "nature": 6.5,
+      "botanical": 5.5,
+      "organic": 5.5,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "alpine",
+      "desert",
+      "industrial",
+      "medieval",
+      "volcanic",
+      "western"
+    ]
+  },
+  "kamchatka_geyser_volcanic_steam": {
+    "tag_multipliers": {
+      "volcanic": 6.5,
+      "arctic": 5.5,
+      "nature": 6.0,
+      "cinematic": 5.0,
+      "moody": 4.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "cyberpunk",
+      "jungle",
+      "neon",
+      "pastel",
+      "pastoral"
+    ]
+  },
+  "atacama_milky_way_salt_flats": {
+    "tag_multipliers": {
+      "desert": 6.5,
+      "space": 5.5,
+      "nature": 6.0,
+      "minimalist": 5.0,
+      "photo": 5.0
+    },
+    "exclude_tags": [
+      "architecture",
+      "cozy",
+      "culinary",
+      "jungle",
+      "medieval",
+      "underwater"
+    ]
+  },
+  "monet_waterlily_willow_bridge": {
+    "tag_multipliers": {
+      "painterly": 6.5,
+      "botanical": 6.5,
+      "pastoral": 5.5,
+      "pastel": 5.0,
+      "nature": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "horror",
+      "industrial",
+      "neon",
+      "pixel",
+      "scifi"
+    ]
   }
 }

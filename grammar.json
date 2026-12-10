@@ -243,6 +243,66 @@
     {
       "pattern": "<ARCHITECTURAL_TEXTILE> <FEAST_AND_TABLE>.",
       "weight": 0.08
+    },
+    {
+      "pattern": "<FRAMED_VIGNETTE>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <LIVELY_CROWD_VIGNETTE>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> <LORE_AND_SCHOLARSHIP> <BOTANICAL_SANCTUARY>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <SCENE_COMPACT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {ADJECTIVE.article} {SUBJECT} <ATTIRE_AND_PROP>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} style <FRAMED_VIGNETTE>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} inspired {PHOTO_STYLE} portrait of {ADJECTIVE.article} {SUBJECT} <PORTRAIT_NUANCE>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} style {ART_STYLE} scene of <ENSEMBLE_FESTIVAL>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} inspired {RENDER_STYLE} render of <SUBJECT_GROUP> <BOTANICAL_SANCTUARY>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Directed like {CINEMA_DIRECTOR_STYLE}, <FRAMED_VIGNETTE>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> {DYNAMIC_POSE} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{CROWD_OR_GROUP.article.cap} {CROWD_ACTIVITY} <BOTANICAL_SANCTUARY>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> <PORTRAIT_NUANCE>.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -541,6 +601,78 @@
     {
       "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> <CLOTHING_DETAIL> {ACTION} <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
       "weight": 0.06
+    },
+    {
+      "pattern": "<FRAMED_VIGNETTE> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <SENSORY_ATMOSPHERE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SKYLINE_AND_WEATHER> <SUBJECT_GROUP> <ATTIRE_AND_PROP> {ACTION}. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MULTI_LAYER_DEPTH> <TACTILE_SURFACE_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <CINEMATIC_CHARACTER_STUDY>. <ATMOSPHERIC_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <GROUP_GATHERING> <FEAST_AND_TABLE>. <SENSORY_ATMOSPHERE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> <LORE_AND_SCHOLARSHIP> <BOTANICAL_SANCTUARY>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} and {ARTIST_INFLUENCE_STYLE} inspire <FRAMED_VIGNETTE>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} style {PHOTO_STYLE} capture on {FILM_STOCK_OR_PROCESS}: <CINEMATIC_CHARACTER_STUDY>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} channeled in {ART_STYLE} tableau of <ENSEMBLE_FESTIVAL>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} style {RENDER_STYLE} world-scene of <LIVELY_CROWD_VIGNETTE>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Composed with the symmetry of {CINEMA_DIRECTOR_STYLE}, <FRAMED_VIGNETTE>. <SENSORY_ATMOSPHERE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <SUBJECT_GROUP> <PORTRAIT_NUANCE> <INTERIOR_VIGNETTE>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <LIVELY_CROWD_VIGNETTE>. <SKYLINE_AND_WEATHER> <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <SUBJECT_GROUP> <ATTIRE_AND_PROP> <BOTANICAL_SANCTUARY>. <SENSORY_ATMOSPHERE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ENSEMBLE_FESTIVAL>. <PARTICLE_LIGHT_MAGIC>",
+      "weight": 0.07
     }
   ],
   "PROMPT_LONG": [
@@ -855,6 +987,78 @@
     {
       "pattern": "<TEMPORAL_FRAME> <SUBJECT_GROUP> <CLOTHING_DETAIL> <ACTION_SEQUENCE> inside <ENVIRONMENT_NESTED>. <OPTICAL_HARMONY>",
       "weight": 0.06
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <FRAMED_VIGNETTE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<MULTI_LAYER_DEPTH> <LIVELY_CROWD_VIGNETTE> <FEAST_AND_TABLE>. <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SKYLINE_AND_WEATHER> <MEDIUM_INTRO> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <SENSORY_ATMOSPHERE> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <FRAMED_VIGNETTE> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <SKYLINE_AND_WEATHER> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ENSEMBLE_FESTIVAL> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Channeling {PAINTER_ARTIST}, {TRADITIONAL_MEDIUM} masterwork portrays <FRAMED_VIGNETTE> <BOTANICAL_SANCTUARY>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Photographed in the style of {PHOTOGRAPHER_ARTIST} on {FILM_STOCK_OR_PROCESS}, <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Illustrated with the intricate linework of {ILLUSTRATOR_ARTIST}, <ENSEMBLE_FESTIVAL> unfolds <TERRAIN_AND_WATER>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Crafted as {RENDER_STYLE} scene inspired by {DIGITAL_3D_ARTIST}, <LIVELY_CROWD_VIGNETTE> <BOTANICAL_SANCTUARY>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Directed with the visual storytelling of {CINEMA_DIRECTOR_STYLE}, <MULTI_LAYER_DEPTH> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <SUBJECT_GROUP> <ATTIRE_AND_PROP> <LORE_AND_SCHOLARSHIP> <BOTANICAL_SANCTUARY>. <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <SENSORY_ATMOSPHERE> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <CINEMATIC_CHARACTER_STUDY> <TERRAIN_AND_WATER>. <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <LIVELY_CROWD_VIGNETTE> <INTERIOR_VIGNETTE>. <TACTILE_SURFACE_STORY> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <FRAMED_VIGNETTE> <FEAST_AND_TABLE>. <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY>",
+      "weight": 0.06
     }
   ],
   "PROMPT_MAX": [
@@ -1164,6 +1368,78 @@
     },
     {
       "pattern": "Through {WEATHER} during {SEASON_OR_CLIMATE}, <MEDIUM_INTRO> <CHARACTER_ENSEMBLE_DETAIL> beside {VEHICLE_OR_VESSEL.article} <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
+      "weight": 0.05
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MULTI_LAYER_DEPTH> <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <FRAMED_VIGNETTE> <FEAST_AND_TABLE> inside <ENVIRONMENT_NESTED>. <MULTI_GROUP_PANORAMA> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <MEDIUM_INTRO> <ENSEMBLE_FESTIVAL> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <TEMPORAL_FRAME> <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <MEDIUM_INTRO> <SUBJECT_GROUP> <ATTIRE_AND_PROP> <LORE_AND_SCHOLARSHIP> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <LIVELY_CROWD_VIGNETTE> beside {VEHICLE_OR_VESSEL.article} <TERRAIN_AND_WATER>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Set during {SEASON_OR_CLIMATE} beneath {CELESTIAL_SKY}, <FRAMED_VIGNETTE> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <CINEMATIC_CHARACTER_STUDY> <FEAST_AND_TABLE> <INTERIOR_VIGNETTE>. <LIVELY_CROWD_VIGNETTE.cap>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} meets {CINEMA_DIRECTOR_STYLE} in {TRADITIONAL_MEDIUM} masterwork depicting <FRAMED_VIGNETTE> <BOTANICAL_SANCTUARY>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} inspired {PHOTO_STYLE} panorama on {FILM_STOCK_OR_PROCESS} with {CAMERA_LENS}, capturing <CINEMATIC_CHARACTER_STUDY> <INTERIOR_VIGNETTE>. <MULTI_GROUP_PANORAMA> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} and {ARTIST_INFLUENCE_STYLE} echo through {ART_STYLE} tableau of <ENSEMBLE_FESTIVAL> <TERRAIN_AND_WATER>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} channeled in {RENDER_STYLE} world-building render of <LIVELY_CROWD_VIGNETTE> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <ARCHITECTURAL_TEXTILE> <ENSEMBLE_FESTIVAL> <FEAST_AND_TABLE>. <SKYLINE_AND_WEATHER> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<OBJECT_LEAD>, <CLIMATE_AND_SKY> <MULTI_LAYER_DEPTH> <LIVELY_CROWD_VIGNETTE> <TERRAIN_AND_WATER>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <FRAMED_VIGNETTE> <INTERIOR_VIGNETTE> while <ENSEMBLE_FESTIVAL>. <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <OPTICAL_TECH_CLAUSE> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.05
+    },
+    {
+      "pattern": "Anchored by {FOCAL_ELEMENT} and {SYMBOL_OR_MOTIF}, <CINEMATIC_CHARACTER_STUDY> <BOTANICAL_SANCTUARY>. <MULTI_GROUP_PANORAMA> <SKYLINE_AND_WEATHER> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
+      "weight": 0.05
+    },
+    {
+      "pattern": "Through {WEATHER} during {SEASON_OR_CLIMATE}, <FRAMED_VIGNETTE> beside {VEHICLE_OR_VESSEL.article} <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <TACTILE_SURFACE_STORY> <PARTICLE_LIGHT_MAGIC> <ATMOSPHERIC_CLOSE>",
       "weight": 0.05
     }
   ],
@@ -2036,6 +2312,146 @@
     },
     {
       "pattern": "{CROWD_OR_GROUP.article} dressed in {TEXTILE_PATTERN}, {GESTURE_OR_INTERACTION}",
+      "weight": 0.5
+    }
+  ],
+  "SENSORY_ATMOSPHERE": [
+    {
+      "pattern": "The scene evokes {SCENT_OR_ATMOSPHERE}, accompanied by {SOUND_OR_AMBIENCE}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Thick with {SCENT_OR_ATMOSPHERE}, the air carries {SOUND_OR_AMBIENCE}.",
+      "weight": 0.5
+    }
+  ],
+  "PORTRAIT_NUANCE": [
+    {
+      "pattern": "{GAZE_OR_EXPRESSION}, {DYNAMIC_POSE}, wearing {FOOTWEAR_OR_ATTIRE_DETAIL}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{DYNAMIC_POSE} {GAZE_OR_EXPRESSION}, clad in {TEXTILE_DETAIL} and {FOOTWEAR_OR_ATTIRE_DETAIL}",
+      "weight": 0.5
+    }
+  ],
+  "TACTILE_SURFACE_STORY": [
+    {
+      "pattern": "Every surface showcases {SURFACE_PATINA} paired with {TEXTILE_DETAIL}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Weathered {SURFACE_PATINA} contrasts against {TEXTILE_DETAIL} and {BOTANICAL_DETAIL}.",
+      "weight": 0.5
+    }
+  ],
+  "SKYLINE_AND_WEATHER": [
+    {
+      "pattern": "Beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}, {WEATHER_NUANCE} sweeps through the frame.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Framed against {ARCHITECTURAL_ROOF_OR_SKYLINE}, {WEATHER_NUANCE} fills the distance.",
+      "weight": 0.5
+    }
+  ],
+  "LORE_AND_SCHOLARSHIP": [
+    {
+      "pattern": "studying {BOOK_OR_DOCUMENT} beside {INSTRUMENT_OR_ARTIFACT.article}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "annotating {BOOK_OR_DOCUMENT} surrounded by {BOTANICAL_DETAIL}",
+      "weight": 0.5
+    }
+  ],
+  "FRAMED_VIGNETTE": [
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <SUBJECT_GROUP> <PORTRAIT_NUANCE>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <SOCIAL_DYNAMIC> amid {BOTANICAL_DETAIL}",
+      "weight": 0.5
+    }
+  ],
+  "PARTICLE_LIGHT_MAGIC": [
+    {
+      "pattern": "{LIGHT_SOURCE.cap} illuminates {LIGHT_ACCENT}, {LIGHT_BEHAVIOR}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Caught in {LIGHTING}, {LIGHT_ACCENT} drifts across {SURFACE_PATINA}.",
+      "weight": 0.5
+    }
+  ],
+  "LIVELY_CROWD_VIGNETTE": [
+    {
+      "pattern": "{CROWD_OR_GROUP.article} {CROWD_ACTIVITY} while <SUBJECT_GROUP> {ACTION}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> <LORE_AND_SCHOLARSHIP> while {CROWD_OR_GROUP.article} is {CROWD_ACTIVITY} nearby",
+      "weight": 0.5
+    }
+  ],
+  "BOTANICAL_SANCTUARY": [
+    {
+      "pattern": "surrounded by {BOTANICAL_DETAIL}, {FLORA}, and {SURFACE_PATINA}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "nestled among {BOTANICAL_DETAIL} beside {WATER_FEATURE.article}",
+      "weight": 0.5
+    }
+  ],
+  "MULTI_LAYER_DEPTH": [
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, the eye travels past <SUBJECT_GROUP> toward {ARCHITECTURAL_ROOF_OR_SKYLINE}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <LIVELY_CROWD_VIGNETTE> unfolds <TERRAIN_AND_WATER>.",
+      "weight": 0.5
+    }
+  ],
+  "ATTIRE_AND_PROP": [
+    {
+      "pattern": "dressed in {TEXTILE_DETAIL} and {FOOTWEAR_OR_ATTIRE_DETAIL}, holding {BOOK_OR_DOCUMENT}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "wearing {HEADWEAR_OR_ACCESSORY.article} with {FOOTWEAR_OR_ATTIRE_DETAIL}, <ARTIFACT_FOCUS>",
+      "weight": 0.5
+    }
+  ],
+  "ATMOSPHERIC_CLOSE": [
+    {
+      "pattern": "<SENSORY_ATMOSPHERE> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<PARTICLE_LIGHT_MAGIC> <SENSORY_ATMOSPHERE>",
+      "weight": 0.5
+    }
+  ],
+  "ENSEMBLE_FESTIVAL": [
+    {
+      "pattern": "{CROWD_OR_GROUP.article} in {TEXTILE_DETAIL} {CROWD_ACTIVITY} beneath {ARCHITECTURAL_ROOF_OR_SKYLINE}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<GROUP_GATHERING> while {CROWD_OR_GROUP.article} is {CROWD_ACTIVITY}",
+      "weight": 0.5
+    }
+  ],
+  "CINEMATIC_CHARACTER_STUDY": [
+    {
+      "pattern": "<MEDIUM_INTRO> {ADJECTIVE.article} {SUBJECT} <PORTRAIT_NUANCE>, <LORE_AND_SCHOLARSHIP>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{FOREGROUND_FRAME.cap}, <MEDIUM_INLINE> captures {ADJECTIVE.article} {SUBJECT} <ATTIRE_AND_PROP>",
       "weight": 0.5
     }
   ]
