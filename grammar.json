@@ -3067,6 +3067,10 @@
     {
       "pattern": "<CAST_AND_ARCHETYPE> surrounded by {SEASONAL_FESTIVAL_DETAIL}, rendered in {TEXTURE_AND_BRUSHWORK}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {DECADE_CULTURAL_ICONS} beside {DECADE_ERA_ARTIFACTS}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6425,6 +6429,10 @@
     {
       "pattern": "<CAST_AND_ARCHETYPE> stands {DYNAMIC_POSE} beside {POP_CULTURE_ICON_NOUN}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <ARTISAN_SURFACE_FINISH>",
       "weight": 0.12
+    },
+    {
+      "pattern": "<DECADE_TIME_CAPSULE_STORY>",
+      "weight": 0.12
     }
   ],
   "PROMPT_LONG": [
@@ -9599,6 +9607,10 @@
     {
       "pattern": "<RICH_STORY_ESTABLISHING> <TWO_CHARACTER_ENCOUNTER>. <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12496,6 +12508,10 @@
     },
     {
       "pattern": "<ARC_ESTABLISHING> <TWO_CHARACTER_ENCOUNTER>. <FESTIVAL_AND_EFFECT_BEAT> <POP_AND_CLASSIC_STILL_LIFE.cap>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<DECADE_TIME_CAPSULE_STORY> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.16
     }
   ],
@@ -16125,6 +16141,10 @@
     {
       "pattern": "{POP_CULTURE_LEGENDS}",
       "weight": 0.14
+    },
+    {
+      "pattern": "{DECADE_CULTURAL_ICONS}",
+      "weight": 0.14
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [
@@ -16194,6 +16214,16 @@
     },
     {
       "pattern": "<ARTIST_VISION_LEAD> <TWO_CHARACTER_ENCOUNTER>. <FESTIVAL_AND_EFFECT_BEAT> <CELESTIAL_WEATHER_PANORAMA> <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.5
+    }
+  ],
+  "DECADE_TIME_CAPSULE_STORY": [
+    {
+      "pattern": "<MEDIUM_INTRO> {DECADE_CULTURAL_ICONS} inside {ARCHITECTURAL_INTERIOR} during {TIME_OF_DAY}, beside {DECADE_ERA_ARTIFACTS}. <FESTIVAL_AND_EFFECT_BEAT> <ARTISAN_SURFACE_FINISH>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> {DECADE_CULTURAL_ICONS} and <CAST_AND_ARCHETYPE> {DIALOGUE_ACTION} near {DECADE_ERA_ARTIFACTS}. <CELESTIAL_WEATHER_PANORAMA> <OPTICAL_LIGHT_SIGNATURE>",
       "weight": 0.5
     }
   ]

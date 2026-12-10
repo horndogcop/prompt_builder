@@ -165024,5 +165024,1425 @@
       "photo",
       "witchcraft"
     ]
+  },
+  "decade_1920s_jazz_age_nightlife_and_music": {
+    "tag_multipliers": {
+      "art_deco": 8.5,
+      "retro": 7.5,
+      "fashion": 6.5,
+      "analog_photo": 5.5,
+      "neon": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1920s_jazz_age_street_photography": {
+    "tag_multipliers": {
+      "art_deco": 8.5,
+      "retro": 7.5,
+      "fashion": 6.5,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1920s_jazz_age_cinema_and_television": {
+    "tag_multipliers": {
+      "art_deco": 8.5,
+      "retro": 7.5,
+      "fashion": 6.5,
+      "analog_photo": 5.5,
+      "cinematic": 6.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1920s_jazz_age_interiors_and_design": {
+    "tag_multipliers": {
+      "art_deco": 8.5,
+      "retro": 7.5,
+      "fashion": 6.5,
+      "analog_photo": 5.5,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1920s_jazz_age_magazine_cover_edition": {
+    "tag_multipliers": {
+      "art_deco": 8.5,
+      "retro": 7.5,
+      "fashion": 6.5,
+      "analog_photo": 5.5,
+      "pulp": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1920s_jazz_age_time_capsule_anthology": {
+    "tag_multipliers": {
+      "art_deco": 8.5,
+      "retro": 7.5,
+      "fashion": 6.5,
+      "analog_photo": 5.5,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1930s_streamline_deco_nightlife_and_music": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.5,
+      "noir": 6.5,
+      "pulp": 6.0,
+      "neon": 5.0,
+      "fashion": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1930s_streamline_deco_street_photography": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.5,
+      "noir": 6.5,
+      "pulp": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1930s_streamline_deco_cinema_and_television": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.5,
+      "noir": 6.5,
+      "pulp": 6.0,
+      "cinematic": 6.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1930s_streamline_deco_interiors_and_design": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.5,
+      "noir": 6.5,
+      "pulp": 6.0,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1930s_streamline_deco_magazine_cover_edition": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.5,
+      "noir": 6.5,
+      "pulp": 6.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1930s_streamline_deco_time_capsule_anthology": {
+    "tag_multipliers": {
+      "art_deco": 8.0,
+      "retro": 7.5,
+      "noir": 6.5,
+      "pulp": 6.0,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1940s_wartime_noir_nightlife_and_music": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "moody": 6.0,
+      "neon": 5.0,
+      "fashion": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "fantasy",
+      "pastel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1940s_wartime_noir_street_photography": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "moody": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "fantasy",
+      "neon",
+      "pastel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1940s_wartime_noir_cinema_and_television": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "moody": 6.0,
+      "cinematic": 6.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "fantasy",
+      "neon",
+      "pastel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1940s_wartime_noir_interiors_and_design": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "moody": 6.0,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "fantasy",
+      "neon",
+      "pastel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1940s_wartime_noir_magazine_cover_edition": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "moody": 6.0,
+      "pulp": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "fantasy",
+      "neon",
+      "pastel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1940s_wartime_noir_time_capsule_anthology": {
+    "tag_multipliers": {
+      "noir": 8.5,
+      "retro": 7.5,
+      "analog_photo": 6.5,
+      "moody": 6.0,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "fantasy",
+      "neon",
+      "pastel",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1950s_atomic_rockabilly_nightlife_and_music": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "pastel": 6.5,
+      "space": 6.0,
+      "analog_photo": 6.0,
+      "neon": 5.0,
+      "fashion": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1950s_atomic_rockabilly_street_photography": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "pastel": 6.5,
+      "space": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1950s_atomic_rockabilly_cinema_and_television": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "pastel": 6.5,
+      "space": 6.0,
+      "analog_photo": 6.0,
+      "cinematic": 6.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1950s_atomic_rockabilly_interiors_and_design": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "pastel": 6.5,
+      "space": 6.0,
+      "analog_photo": 6.0,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1950s_atomic_rockabilly_magazine_cover_edition": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "pastel": 6.5,
+      "space": 6.0,
+      "analog_photo": 6.0,
+      "pulp": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1950s_atomic_rockabilly_time_capsule_anthology": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "pastel": 6.5,
+      "space": 6.0,
+      "analog_photo": 6.0,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1960s_mod_psychedelic_nightlife_and_music": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "fashion": 7.0,
+      "surreal": 6.5,
+      "space": 6.0,
+      "neon": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "dark",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1960s_mod_psychedelic_street_photography": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "fashion": 7.0,
+      "surreal": 6.5,
+      "space": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "dark",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1960s_mod_psychedelic_cinema_and_television": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "fashion": 7.0,
+      "surreal": 6.5,
+      "space": 6.0,
+      "cinematic": 6.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "dark",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1960s_mod_psychedelic_interiors_and_design": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "fashion": 7.0,
+      "surreal": 6.5,
+      "space": 6.0,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "dark",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1960s_mod_psychedelic_magazine_cover_edition": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "fashion": 7.0,
+      "surreal": 6.5,
+      "space": 6.0,
+      "pulp": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "dark",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1960s_mod_psychedelic_time_capsule_anthology": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "fashion": 7.0,
+      "surreal": 6.5,
+      "space": 6.0,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "dark",
+      "horror",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1970s_disco_and_analog_nightlife_and_music": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "analog_photo": 7.0,
+      "cinematic": 6.5,
+      "cozy": 6.0,
+      "neon": 5.0,
+      "fashion": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "medieval",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1970s_disco_and_analog_street_photography": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "analog_photo": 7.0,
+      "cinematic": 6.5,
+      "cozy": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "medieval",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1970s_disco_and_analog_cinema_and_television": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "analog_photo": 7.0,
+      "cinematic": 6.5,
+      "cozy": 6.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "medieval",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1970s_disco_and_analog_interiors_and_design": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "analog_photo": 7.0,
+      "cinematic": 6.5,
+      "cozy": 6.0,
+      "architecture": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "medieval",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1970s_disco_and_analog_magazine_cover_edition": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "analog_photo": 7.0,
+      "cinematic": 6.5,
+      "cozy": 6.0,
+      "pulp": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "medieval",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1970s_disco_and_analog_time_capsule_anthology": {
+    "tag_multipliers": {
+      "retro": 8.5,
+      "analog_photo": 7.0,
+      "cinematic": 6.5,
+      "cozy": 6.0,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "cyberpunk",
+      "medieval",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1980s_neon_synthwave_nightlife_and_music": {
+    "tag_multipliers": {
+      "synthwave": 8.5,
+      "neon": 8.0,
+      "retro": 7.5,
+      "pixel": 6.0,
+      "fashion": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1980s_neon_synthwave_street_photography": {
+    "tag_multipliers": {
+      "synthwave": 8.5,
+      "neon": 8.0,
+      "retro": 7.5,
+      "pixel": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1980s_neon_synthwave_cinema_and_television": {
+    "tag_multipliers": {
+      "synthwave": 8.5,
+      "neon": 8.0,
+      "retro": 7.5,
+      "pixel": 6.0,
+      "cinematic": 6.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1980s_neon_synthwave_interiors_and_design": {
+    "tag_multipliers": {
+      "synthwave": 8.5,
+      "neon": 8.0,
+      "retro": 7.5,
+      "pixel": 6.0,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1980s_neon_synthwave_magazine_cover_edition": {
+    "tag_multipliers": {
+      "synthwave": 8.5,
+      "neon": 8.0,
+      "retro": 7.5,
+      "pixel": 6.0,
+      "pulp": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1980s_neon_synthwave_time_capsule_anthology": {
+    "tag_multipliers": {
+      "synthwave": 8.5,
+      "neon": 8.0,
+      "retro": 7.5,
+      "pixel": 6.0,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1990s_grunge_and_cel_nightlife_and_music": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "anime": 7.5,
+      "whimsical": 6.5,
+      "modern": 6.0,
+      "neon": 5.0,
+      "fashion": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1990s_grunge_and_cel_street_photography": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "anime": 7.5,
+      "whimsical": 6.5,
+      "modern": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1990s_grunge_and_cel_cinema_and_television": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "anime": 7.5,
+      "whimsical": 6.5,
+      "modern": 6.0,
+      "cinematic": 6.0,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1990s_grunge_and_cel_interiors_and_design": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "anime": 7.5,
+      "whimsical": 6.5,
+      "modern": 6.0,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1990s_grunge_and_cel_magazine_cover_edition": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "anime": 7.5,
+      "whimsical": 6.5,
+      "modern": 6.0,
+      "pulp": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_1990s_grunge_and_cel_time_capsule_anthology": {
+    "tag_multipliers": {
+      "retro": 8.0,
+      "anime": 7.5,
+      "whimsical": 6.5,
+      "modern": 6.0,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2000s_y2k_and_frutiger_nightlife_and_music": {
+    "tag_multipliers": {
+      "modern": 8.0,
+      "anime": 7.0,
+      "pastel": 6.5,
+      "stylized": 6.0,
+      "neon": 5.0,
+      "fashion": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2000s_y2k_and_frutiger_street_photography": {
+    "tag_multipliers": {
+      "modern": 8.0,
+      "anime": 7.0,
+      "pastel": 6.5,
+      "stylized": 6.0,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2000s_y2k_and_frutiger_cinema_and_television": {
+    "tag_multipliers": {
+      "modern": 8.0,
+      "anime": 7.0,
+      "pastel": 6.5,
+      "stylized": 6.0,
+      "cinematic": 6.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2000s_y2k_and_frutiger_interiors_and_design": {
+    "tag_multipliers": {
+      "modern": 8.0,
+      "anime": 7.0,
+      "pastel": 6.5,
+      "stylized": 6.0,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2000s_y2k_and_frutiger_magazine_cover_edition": {
+    "tag_multipliers": {
+      "modern": 8.0,
+      "anime": 7.0,
+      "pastel": 6.5,
+      "stylized": 6.0,
+      "pulp": 5.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2000s_y2k_and_frutiger_time_capsule_anthology": {
+    "tag_multipliers": {
+      "modern": 8.0,
+      "anime": 7.0,
+      "pastel": 6.5,
+      "stylized": 6.0,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "art_deco",
+      "medieval",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2010s_vapor_and_indie_nightlife_and_music": {
+    "tag_multipliers": {
+      "vaporwave": 8.0,
+      "modern": 7.5,
+      "cinematic": 7.0,
+      "neon": 6.5,
+      "fashion": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2010s_vapor_and_indie_street_photography": {
+    "tag_multipliers": {
+      "vaporwave": 8.0,
+      "modern": 7.5,
+      "cinematic": 7.0,
+      "neon": 6.5,
+      "analog_photo": 6.0,
+      "photo": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2010s_vapor_and_indie_cinema_and_television": {
+    "tag_multipliers": {
+      "vaporwave": 8.0,
+      "modern": 7.5,
+      "cinematic": 7.0,
+      "neon": 6.5,
+      "stylized": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2010s_vapor_and_indie_interiors_and_design": {
+    "tag_multipliers": {
+      "vaporwave": 8.0,
+      "modern": 7.5,
+      "cinematic": 7.0,
+      "neon": 6.5,
+      "architecture": 6.0,
+      "cozy": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2010s_vapor_and_indie_magazine_cover_edition": {
+    "tag_multipliers": {
+      "vaporwave": 8.0,
+      "modern": 7.5,
+      "cinematic": 7.0,
+      "neon": 6.5,
+      "pulp": 5.5,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "decade_2010s_vapor_and_indie_time_capsule_anthology": {
+    "tag_multipliers": {
+      "vaporwave": 8.0,
+      "modern": 7.5,
+      "cinematic": 7.0,
+      "neon": 6.5,
+      "ornate": 5.0,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "pulp"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<DECADE_TIME_CAPSULE_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }
