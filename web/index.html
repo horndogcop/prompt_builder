@@ -338,8 +338,12 @@
           </div>
 
           <div class="row">
-            <button id="rollBtn" class="primary" style="flex: 2;" disabled>Generate Prompt (Space)</button>
+            <button id="rollBtn" class="primary" style="flex: 2;" disabled>Generate (Space)</button>
+            <button id="mashupBtn" class="secondary" style="flex: 2;" disabled>Surprise Mashup</button>
+          </div>
+          <div class="row">
             <button id="copyBtn" class="secondary" style="flex: 1;" disabled>Copy</button>
+            <button id="favBtn" class="secondary" style="flex: 1;" disabled>★ Favorite</button>
             <button id="shareBtn" class="secondary" style="flex: 1;" disabled>Share Link</button>
           </div>
           <div class="row">
@@ -357,6 +361,17 @@
           </div>
           <div class="prompt-box" id="promptOutput">Initializing compressed Wasm dataset…</div>
           <div id="historyBox" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
+          <div id="favoritesSection" style="border-top: 1px solid var(--border); padding-top: 0.75rem; display: none; flex-direction: column; gap: 0.55rem;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem;">
+              <strong style="font-size: 0.85rem; color: var(--gold);">★ Saved Favorites (<span id="favCount">0</span>)</strong>
+              <div class="row">
+                <button id="exportFavTxtBtn" class="secondary" style="padding: 0.3rem 0.65rem; font-size: 0.78rem;">Export .txt</button>
+                <button id="exportFavJsonlBtn" class="secondary" style="padding: 0.3rem 0.65rem; font-size: 0.78rem;">Export .jsonl</button>
+                <button id="clearFavBtn" class="secondary" style="padding: 0.3rem 0.65rem; font-size: 0.78rem;">Clear</button>
+              </div>
+            </div>
+            <div id="favoritesList" style="display: flex; flex-direction: column; gap: 0.45rem;"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -704,16 +719,121 @@
     exportTxtBtn.addEventListener("click", () => runBrowserBatch("txt"));
     exportJsonlBtn.addEventListener("click", () => runBrowserBatch("jsonl"));
 
+    const mashupBtn = document.getElementById("mashupBtn");
+    const favBtn = document.getElementById("favBtn");
+    const favoritesSection = document.getElementById("favoritesSection");
+    const favCount = document.getElementById("favCount");
+    const favoritesList = document.getElementById("favoritesList");
+    const exportFavTxtBtn = document.getElementById("exportFavTxtBtn");
+    const exportFavJsonlBtn = document.getElementById("exportFavJsonlBtn");
+    const clearFavBtn = document.getElementById("clearFavBtn");
+
+    const FAV_KEY = "promptgen_wasm_favorites_v1";
+    let savedFavorites = [];
+    try {
+      savedFavorites = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+    } catch {
+      savedFavorites = [];
+    }
+
+    function persistFavorites() {
+      try {
+        localStorage.setItem(FAV_KEY, JSON.stringify(savedFavorites));
+      } catch {}
+      renderFavorites();
+    }
+
+    function renderFavorites() {
+      favCount.textContent = String(savedFavorites.length);
+      if (savedFavorites.length === 0) {
+        favoritesSection.style.display = "none";
+        return;
+      }
+      favoritesSection.style.display = "flex";
+      favoritesList.innerHTML = savedFavorites.map((item, idx) => `
+        <div class="history-item mono" style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem;">
+          <div data-fav-load="${idx}" style="flex: 1;">
+            <strong>[${item.word_count}w · seed ${item.seed}]</strong> ${item.prompt.slice(0, 145)}…
+          </div>
+          <button class="secondary" data-fav-del="${idx}" style="padding: 0.15rem 0.45rem; font-size: 0.75rem;" title="Remove">✕</button>
+        </div>
+      `).join("");
+    }
+
+    favBtn.addEventListener("click", () => {
+      if (history.length === 0) return;
+      const current = history[0];
+      if (!savedFavorites.some(f => f.prompt === current.prompt)) {
+        savedFavorites.unshift(current);
+        persistFavorites();
+      }
+      favBtn.textContent = "★ Saved!";
+      setTimeout(() => (favBtn.textContent = "★ Favorite"), 1200);
+    });
+
+    favoritesList.addEventListener("click", (e) => {
+      const delBtn = e.target.closest("[data-fav-del]");
+      if (delBtn) {
+        savedFavorites.splice(Number(delBtn.dataset.favDel), 1);
+        persistFavorites();
+        return;
+      }
+      const loadDiv = e.target.closest("[data-fav-load]");
+      if (loadDiv) {
+        const item = savedFavorites[Number(loadDiv.dataset.favLoad)];
+        if (item) {
+          promptOutput.textContent = item.prompt;
+          seedInput.value = item.seed;
+        }
+      }
+    });
+
+    exportFavTxtBtn.addEventListener("click", () => {
+      if (!savedFavorites.length) return;
+      downloadFile("promptgen_favorites.txt", savedFavorites.map(f => f.prompt).join("\n") + "\n", "text/plain;charset=utf-8");
+    });
+
+    exportFavJsonlBtn.addEventListener("click", () => {
+      if (!savedFavorites.length) return;
+      downloadFile("promptgen_favorites.jsonl", savedFavorites.map(f => JSON.stringify(f)).join("\n") + "\n", "application/json;charset=utf-8");
+    });
+
+    clearFavBtn.addEventListener("click", () => {
+      savedFavorites = [];
+      persistFavorites();
+    });
+
+    mashupBtn.addEventListener("click", () => {
+      if (allThemes.length < 2) return;
+      themeSearch.value = "";
+      populateThemeSelects("");
+      const idx1 = Math.floor(Math.random() * allThemes.length);
+      let idx2 = Math.floor(Math.random() * (allThemes.length - 1));
+      if (idx2 >= idx1) idx2 += 1;
+      const ratios = [60, 65, 70, 75];
+      const chosenRatio = ratios[Math.floor(Math.random() * ratios.length)];
+      primaryTheme.value = allThemes[idx1];
+      secondaryTheme.value = allThemes[idx2];
+      blendRatio.value = String(chosenRatio);
+      ratioLabel.textContent = `${chosenRatio}% / ${100 - chosenRatio}%`;
+      seedInput.value = "0";
+      document.querySelectorAll(".preset-pill").forEach(p => p.classList.remove("active"));
+      roll();
+    });
+
     async function bootstrap() {
       loadDownloads();
       loadReadme();
+      renderFavorites();
       await init();
       allThemes = JSON.parse(list_wasm_themes());
       populateThemeSelects();
       applyHashParams();
       statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes)`;
       rollBtn.disabled = false;
+      mashupBtn.disabled = false;
       copyBtn.disabled = false;
+      favBtn.disabled = false;
       shareBtn.disabled = false;
       exportTxtBtn.disabled = false;
       exportJsonlBtn.disabled = false;
