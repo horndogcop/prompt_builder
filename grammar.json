@@ -3019,6 +3019,22 @@
     {
       "pattern": "Close-up study on {INSPECTION_SURFACE}: <SUBJECT_GROUP> uses {INSPECTION_TOOL} to inspect {INSTRUMENT_OR_ARTIFACT.article}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {ICON_SUBJECT_AND_FRAME} in <DUAL_COLOR_HARMONY>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Overhead study of {MANUSCRIPT_LAYOUT} beside {INSPECTION_TOOL}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Surrealist painting of {SURREAL_JUXTAPOSITION}, {CONTRADICTORY_DETAIL}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "Absurd busy scene: {CHAOTIC_BUSY_EVENT} around {IMPOSSIBLE_PARADOX}.",
+      "weight": 0.04
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6333,6 +6349,26 @@
     {
       "pattern": "<ARC_INSPECTION_ESTABLISHING> <ARC_INSPECTION_SUBJECT_FOCUS> <OPTICAL_HARMONY>",
       "weight": 0.1
+    },
+    {
+      "pattern": "<ICON_DEVOTIONAL_STUDY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ISOLATED_OBJECT_PLATE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<MANUSCRIPT_FOLIO_STUDY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SURREAL_PAINTING_STORY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<NONSENSE_PARADOX_BEDLAM>",
+      "weight": 0.06
     }
   ],
   "PROMPT_LONG": [
@@ -9467,6 +9503,26 @@
     {
       "pattern": "<ARTIFACT_INSPECTION_STORY>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<ICON_DEVOTIONAL_STUDY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ISOLATED_OBJECT_PLATE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MANUSCRIPT_FOLIO_STUDY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SURREAL_PAINTING_STORY>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<NONSENSE_PARADOX_BEDLAM>",
+      "weight": 0.08
     }
   ],
   "PROMPT_MAX": [
@@ -12329,6 +12385,22 @@
     {
       "pattern": "<ARTIFACT_INSPECTION_STORY> <ARC_ENSEMBLE_DEPTH>",
       "weight": 0.16
+    },
+    {
+      "pattern": "<SURREAL_PAINTING_STORY> <ARC_ENSEMBLE_DEPTH>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<NONSENSE_PARADOX_BEDLAM> <ARC_ENSEMBLE_DEPTH>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MANUSCRIPT_FOLIO_STUDY> <ARC_INSPECTION_SUBJECT_FOCUS>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ICON_DEVOTIONAL_STUDY> <TACTILE_SURFACE_STORY>",
+      "weight": 0.07
     }
   ],
   "SUBJECT_GROUP": [
@@ -15680,6 +15752,56 @@
     },
     {
       "pattern": "<ARC_INSPECTION_ESTABLISHING> <ARC_INSPECTION_MACRO_DETAIL> <ARC_INSPECTION_SUBJECT_FOCUS> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    }
+  ],
+  "ICON_DEVOTIONAL_STUDY": [
+    {
+      "pattern": "<MEDIUM_INTRO> {ICON_SUBJECT_AND_FRAME}, centered symmetrically against {SURFACE_PATINA}. Intricate gilding, {JEWELRY_OR_TALISMAN}, and {SYMBOL_OR_MOTIF} border the composition, <THEMATIC_COLOR_WASH>. <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> {ICON_SUBJECT_AND_FRAME} rests upon {INSPECTION_SURFACE}, illuminated by {LANTERN_OR_LAMP}. Every engraved halo line and {TEXTILE_DETAIL} fold gleams in <DUAL_COLOR_HARMONY>. <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "ISOLATED_OBJECT_PLATE": [
+    {
+      "pattern": "Studio-lit archival plate of {ADJECTIVE.article} {OBJECT} and {INSTRUMENT_OR_ARTIFACT.article} arranged cleanly on {INSPECTION_SURFACE}. Raking light from {LIGHT_SOURCE} accentuates {SURFACE_PATINA} and {CERAMIC_OR_VESSEL} textures with zero background clutter. <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> a solitary, museum-grade study of {OBJECT.article} beside {TIMEPIECE_OR_GAUGE} and {MASK_OR_DISGUISE}. Crisp macro focus isolates every rivet, thread of {TEXTILE_DETAIL}, and glint of {COLOR_METALLIC_GEM}. <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "MANUSCRIPT_FOLIO_STUDY": [
+    {
+      "pattern": "Overhead flat-lay study of {MANUSCRIPT_LAYOUT} resting open on {INSPECTION_SURFACE} beside {INSPECTION_TOOL}. Gold-leaf initials, {BOTANICAL_DETAIL} border illuminations, and {BOOK_OR_DOCUMENT} annotations shimmer under {LANTERN_OR_LAMP}. <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {MANUSCRIPT_LAYOUT} photographed at close range, revealing textured vellum grain, {COLOR_HISTORIC_PIGMENT} inks, and tiny marginalia creatures. <ARC_INSPECTION_MACRO_DETAIL> <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "SURREAL_PAINTING_STORY": [
+    {
+      "pattern": "<ARTIST_VISION_LEAD> a dreamlike surrealist oil painting depicting {SURREAL_JUXTAPOSITION} inside {SETTING.article}. <SUBJECT_GROUP> stands {DYNAMIC_POSE} nearby while {WEATHER_NUANCE} drifts through {WINDOW_OR_OPENING}. <ARC_MATERIAL_LIGHT> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> a Magritte-and-Dali-inspired surrealist canvas where {SURREAL_JUXTAPOSITION} emerges from {FLOOR_OR_GROUND}. <THEMATIC_COLOR_WASH.cap>, the scene blends hyper-realistic {SURFACE_PATINA} with impossible dream logic. <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    }
+  ],
+  "NONSENSE_PARADOX_BEDLAM": [
+    {
+      "pattern": "<MEDIUM_INTRO> a delightfully impossible visual paradox featuring {IMPOSSIBLE_PARADOX}, {CONTRADICTORY_DETAIL}. In the middle of it all, {CHAOTIC_BUSY_EVENT} unfolds while <SUBJECT_GROUP> {GAZE_OR_EXPRESSION} holding {SURREAL_JUXTAPOSITION}. <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "An absurd, brain-bending tableau set {CONTRADICTORY_DETAIL}: {CHAOTIC_BUSY_EVENT} surrounds {IMPOSSIBLE_PARADOX}. Every corner contradicts itself with <DUAL_COLOR_HARMONY>, upside-down gravity, and {SURREAL_JUXTAPOSITION}. <OPTICAL_HARMONY>",
       "weight": 0.5
     }
   ]

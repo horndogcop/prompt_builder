@@ -218978,5 +218978,479 @@
         "macro"
       ]
     }
+  ],
+  "ICON_SUBJECT_AND_FRAME": [
+    {
+      "value": "a Byzantine gold-leaf icon panel with burnished halo punchwork and lapis robes",
+      "weight": 1.35,
+      "tags": [
+        "ornate",
+        "medieval",
+        "ancient",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an octagonal cloisonné enamel talisman framed in filigree silver",
+      "weight": 1.3,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a circular stained-glass astrological medallion set in dark lead cames",
+      "weight": 1.3,
+      "tags": [
+        "stained_glass",
+        "gothic",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a carved cedar shrine ema plaque painted with vermilion fox spirits",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "an Egyptian faience scarab and winged solar-disk pectoral emblem",
+      "weight": 1.25,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered tarot-card woodcut icon bordered by celestial phases",
+      "weight": 1.3,
+      "tags": [
+        "witchcraft",
+        "linocut",
+        "medieval",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a glowing holographic guild crest projected inside a brass reliquary ring",
+      "weight": 1.15,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Russian lacquer-box miniature icon gleaming with mother-of-pearl inlay",
+      "weight": 1.2,
+      "tags": [
+        "ornate",
+        "traditional",
+        "painterly",
+        "dark"
+      ]
+    }
+  ],
+  "MANUSCRIPT_LAYOUT": [
+    {
+      "value": "a double-page illuminated vellum codex spread with burnished gold drop-caps",
+      "weight": 1.35,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "macro"
+      ]
+    },
+    {
+      "value": "dense rubricated Latin calligraphy surrounded by whimsical marginalia of jousting snails",
+      "weight": 1.3,
+      "tags": [
+        "medieval",
+        "whimsical",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a rotating paper astronomical volvelle diagram pinned with silk threads",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "steampunk",
+        "space",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an accordion-folded Japanese emakimono handscroll with ink brush storytelling",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a pressed-flower botanical herbarium folio annotated in iron-gall script",
+      "weight": 1.3,
+      "tags": [
+        "botanical",
+        "pastoral",
+        "cozy",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an alchemical cipher scroll covered in geometric planetary sigils and marginal sketches",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Nile papyrus Book of the Dead vignette painted in ochre, malachite, and kohl",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a worn leather-bound explorer's field ledger tipped with watercolor coastal profiles",
+      "weight": 1.25,
+      "tags": [
+        "steampunk",
+        "norse",
+        "painterly",
+        "cozy"
+      ]
+    }
+  ],
+  "SURREAL_JUXTAPOSITION": [
+    {
+      "value": "a grand piano overflowing with cascading autumn waterfalls inside a desert canyon",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "painterly",
+        "fantasy",
+        "nature"
+      ]
+    },
+    {
+      "value": "an arched mahogany doorway standing alone on a mirror-still ocean horizon",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "minimalist",
+        "sky",
+        "liminal"
+      ]
+    },
+    {
+      "value": "a giant pocket watch melting languidly over the branches of a fossilized olive tree",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "painterly",
+        "desert",
+        "retro"
+      ]
+    },
+    {
+      "value": "a floating Victorian greenhouse suspended beneath cumulus clouds by silk ribbons",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "whimsical",
+        "botanical",
+        "sky"
+      ]
+    },
+    {
+      "value": "a cello carved from translucent sea-ice with glowing koi swimming inside its soundbox",
+      "weight": 1.25,
+      "tags": [
+        "surreal",
+        "underwater",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a library staircase spiraling upward directly into a starry midnight ceiling",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "space",
+        "cozy",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a porcelain teacup holding a miniature stormy sea complete with a tiny clipper ship",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "whimsical",
+        "miniature",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an umbrella inverted into a glowing terrarium floating above rain-slicked cobbles",
+      "weight": 1.2,
+      "tags": [
+        "surreal",
+        "botanical",
+        "noir",
+        "whimsical"
+      ]
+    }
+  ],
+  "IMPOSSIBLE_PARADOX": [
+    {
+      "value": "a Penrose endless staircase where figures climb upward in all four directions only to arrive back at the bottom",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "architecture",
+        "minimalist",
+        "stylized"
+      ]
+    },
+    {
+      "value": "a glass Klein-bottle teapot pouring steaming tea out of its own handle into its own spout",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "whimsical",
+        "culinary",
+        "3d"
+      ]
+    },
+    {
+      "value": "a hollow cube made of solid transparent lead floating weightlessly upward like a helium balloon",
+      "weight": 1.25,
+      "tags": [
+        "surreal",
+        "minimalist",
+        "3d"
+      ]
+    },
+    {
+      "value": "a wooden frame whose interior is visibly three times wider than its exterior perimeter",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "architecture",
+        "liminal"
+      ]
+    },
+    {
+      "value": "a four-sided equilateral triangle casting a circular shadow with five corners",
+      "weight": 1.25,
+      "tags": [
+        "surreal",
+        "minimalist",
+        "stylized"
+      ]
+    },
+    {
+      "value": "a mirror reflecting the back of a person's head while they face directly into the glass",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "noir",
+        "gothic",
+        "portrait"
+      ]
+    },
+    {
+      "value": "a waterfall flowing briskly uphill into a cloud that rains upward into the ground",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "nature",
+        "whimsical",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a clock with thirteen hours whose hands move clockwise and counterclockwise simultaneously",
+      "weight": 1.25,
+      "tags": [
+        "surreal",
+        "steampunk",
+        "whimsical"
+      ]
+    }
+  ],
+  "CONTRADICTORY_DETAIL": [
+    {
+      "value": "drenched in pitch-black blinding sunlight that casts glowing white shadows",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "dark",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "amid bone-dry underwater rain falling upward through a cloudless midnight noon",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "underwater",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "covered in freezing white-hot snow that scorches stone while remaining solid ice",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "arctic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "filled with silent deafening thunder echoing inside a completely empty crowded room",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "liminal",
+        "moody"
+      ]
+    },
+    {
+      "value": "painted in vibrant monochrome neon-grey and transparent opaque glass",
+      "weight": 1.25,
+      "tags": [
+        "surreal",
+        "neon",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "perched on a motionless speeding train standing still at ninety miles an hour",
+      "weight": 1.25,
+      "tags": [
+        "surreal",
+        "steampunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "under a subterranean open sky packed with square full moons and dark stars",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "space",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "wrapped in weightless heavy granite feathers and brittle liquid iron",
+      "weight": 1.25,
+      "tags": [
+        "surreal",
+        "industrial",
+        "organic"
+      ]
+    }
+  ],
+  "CHAOTIC_BUSY_EVENT": [
+    {
+      "value": "forty jugglers on unicycles tossing flaming teapots over a parade of clockwork geese",
+      "weight": 1.35,
+      "tags": [
+        "whimsical",
+        "steampunk",
+        "surreal"
+      ]
+    },
+    {
+      "value": "a hundred tiny wizards arguing furiously over a single oversized wooden soup spoon",
+      "weight": 1.35,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "miniature",
+        "culinary"
+      ]
+    },
+    {
+      "value": "sixteen brass bands playing different marches simultaneously while cats parachute from hot-air balloons",
+      "weight": 1.3,
+      "tags": [
+        "whimsical",
+        "retro",
+        "surreal",
+        "sky"
+      ]
+    },
+    {
+      "value": "an overcrowded Victorian conservatory where sentient topiaries play chess with runaway teacups",
+      "weight": 1.3,
+      "tags": [
+        "whimsical",
+        "botanical",
+        "surreal",
+        "cozy"
+      ]
+    },
+    {
+      "value": "dozens of acrobats, street chefs, and robotic pigeons tangled in floating noodle ribbons",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "culinary",
+        "whimsical",
+        "modern"
+      ]
+    },
+    {
+      "value": "a bustling medieval market square where knights joust on giant snails beside pancake catapults",
+      "weight": 1.3,
+      "tags": [
+        "medieval",
+        "whimsical",
+        "fantasy",
+        "culinary"
+      ]
+    },
+    {
+      "value": "three hundred penguins in bowties auditing tax ledgers inside a flooded Art Deco ballroom",
+      "weight": 1.25,
+      "tags": [
+        "art_deco",
+        "whimsical",
+        "surreal",
+        "underwater"
+      ]
+    },
+    {
+      "value": "a dense Where's-Waldo-style cross-section of fifty overlapping workshops, runaway ladders, and spilled paint buckets",
+      "weight": 1.35,
+      "tags": [
+        "whimsical",
+        "stylized",
+        "cozy",
+        "architecture"
+      ]
+    }
   ]
 }

@@ -133816,5 +133816,180 @@
         }
       ]
     }
+  },
+  "sacred_icon_gold_leaf": {
+    "tag_multipliers": {
+      "ornate": 8.0,
+      "medieval": 6.5,
+      "traditional": 6.0,
+      "stained_glass": 5.5,
+      "ancient": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ICON_DEVOTIONAL_STUDY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<ICON_DEVOTIONAL_STUDY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "isolated_museum_object_plate": {
+    "tag_multipliers": {
+      "macro": 8.0,
+      "ornate": 6.5,
+      "realistic": 6.0,
+      "photo": 5.5,
+      "minimalist": 5.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "horror",
+      "neon",
+      "vaporwave"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<ISOLATED_OBJECT_PLATE>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<ISOLATED_OBJECT_PLATE> <ARC_INSPECTION_MACRO_DETAIL>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "illuminated_manuscript_folio": {
+    "tag_multipliers": {
+      "medieval": 8.0,
+      "ornate": 6.5,
+      "traditional": 6.5,
+      "macro": 6.0,
+      "botanical": 5.0
+    },
+    "exclude_tags": [
+      "3d",
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MANUSCRIPT_FOLIO_STUDY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<MANUSCRIPT_FOLIO_STUDY> <ARC_INSPECTION_SUBJECT_FOCUS>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "surrealist_dream_canvas": {
+    "tag_multipliers": {
+      "surreal": 9.0,
+      "painterly": 6.5,
+      "whimsical": 6.0,
+      "fantasy": 5.0,
+      "sky": 4.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "industrial",
+      "photo",
+      "realistic"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<SURREAL_PAINTING_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<SURREAL_PAINTING_STORY> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "impossible_paradox_nonsense": {
+    "tag_multipliers": {
+      "surreal": 9.0,
+      "whimsical": 8.0,
+      "stylized": 5.5,
+      "miniature": 4.5
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "photo",
+      "realistic"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<NONSENSE_PARADOX_BEDLAM>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<NONSENSE_PARADOX_BEDLAM> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "maximalist_chaotic_bedlam": {
+    "tag_multipliers": {
+      "whimsical": 9.0,
+      "surreal": 7.5,
+      "culinary": 5.5,
+      "steampunk": 5.0,
+      "fantasy": 5.0
+    },
+    "exclude_tags": [
+      "liminal",
+      "minimalist"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<NONSENSE_PARADOX_BEDLAM>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<NONSENSE_PARADOX_BEDLAM> <ARC_ENSEMBLE_DEPTH>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }
