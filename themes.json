@@ -133991,5 +133991,158 @@
         }
       ]
     }
+  },
+  "pulp_sff_paperback_cover": {
+    "tag_multipliers": {
+      "pulp": 9.0,
+      "scifi": 7.0,
+      "space": 6.5,
+      "retro": 6.5,
+      "fantasy": 5.5,
+      "painterly": 5.0
+    },
+    "exclude_tags": [
+      "clay",
+      "liminal",
+      "minimalist",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "vintage_childrens_storybook_cover": {
+    "tag_multipliers": {
+      "whimsical": 8.5,
+      "cozy": 7.0,
+      "pastoral": 6.5,
+      "botanical": 6.0,
+      "pastel": 5.5,
+      "painterly": 5.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "gothic_horror_novel_jacket": {
+    "tag_multipliers": {
+      "horror": 9.0,
+      "gothic": 8.0,
+      "dark": 7.0,
+      "moody": 6.0,
+      "retro": 5.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "culinary",
+      "pastel",
+      "pastoral",
+      "solarpunk",
+      "whimsical"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "retro_pinup_magazine_cover": {
+    "tag_multipliers": {
+      "fashion": 8.5,
+      "retro": 8.0,
+      "art_deco": 6.5,
+      "art_nouveau": 6.0,
+      "pastel": 5.0,
+      "painterly": 5.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "horror",
+      "industrial",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "classic_anime_artbook_plate": {
+    "tag_multipliers": {
+      "anime": 9.0,
+      "sky": 6.5,
+      "stylized": 6.0,
+      "fantasy": 5.5,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "clay",
+      "photo",
+      "realistic"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }

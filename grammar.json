@@ -3035,6 +3035,14 @@
     {
       "pattern": "Absurd busy scene: {CHAOTIC_BUSY_EVENT} around {IMPOSSIBLE_PARADOX}.",
       "weight": 0.04
+    },
+    {
+      "pattern": "Cover art for {BOOK_COVER_FORMAT}: {BOOK_COVER_GENRE} in <ILLUSTRATOR_BY_GENRE>.",
+      "weight": 0.05
+    },
+    {
+      "pattern": "Illustrated in <ILLUSTRATOR_BY_GENRE>, <SUBSCENE_CHARACTER_TABLEAU>.",
+      "weight": 0.05
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6369,6 +6377,10 @@
     {
       "pattern": "<NONSENSE_PARADOX_BEDLAM>",
       "weight": 0.06
+    },
+    {
+      "pattern": "<ARC_BOOK_COVER_ESTABLISHING> <ARC_BOOK_COVER_COMPOSITION> <OPTICAL_HARMONY>",
+      "weight": 0.08
     }
   ],
   "PROMPT_LONG": [
@@ -9523,6 +9535,10 @@
     {
       "pattern": "<NONSENSE_PARADOX_BEDLAM>",
       "weight": 0.08
+    },
+    {
+      "pattern": "<BOOK_COVER_STORY>",
+      "weight": 0.1
     }
   ],
   "PROMPT_MAX": [
@@ -12401,6 +12417,10 @@
     {
       "pattern": "<ICON_DEVOTIONAL_STUDY> <TACTILE_SURFACE_STORY>",
       "weight": 0.07
+    },
+    {
+      "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+      "weight": 0.1
     }
   ],
   "SUBJECT_GROUP": [
@@ -13521,6 +13541,10 @@
     {
       "pattern": "Directed with the iconic framing of {CINEMA_DIRECTOR_STYLE},",
       "weight": 0.25
+    },
+    {
+      "pattern": "Illustrated in the iconic style of <ILLUSTRATOR_BY_GENRE>,",
+      "weight": 0.3
     }
   ],
   "RENDER_AND_CRAFT_LEAD": [
@@ -15802,6 +15826,54 @@
     },
     {
       "pattern": "An absurd, brain-bending tableau set {CONTRADICTORY_DETAIL}: {CHAOTIC_BUSY_EVENT} surrounds {IMPOSSIBLE_PARADOX}. Every corner contradicts itself with <DUAL_COLOR_HARMONY>, upside-down gravity, and {SURREAL_JUXTAPOSITION}. <OPTICAL_HARMONY>",
+      "weight": 0.5
+    }
+  ],
+  "ILLUSTRATOR_BY_GENRE": [
+    {
+      "pattern": "{CHILDRENS_BOOK_ILLUSTRATOR}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{ANIME_MANGA_ARTIST}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{HORROR_ILLUSTRATOR}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{PINUP_GLAMOUR_ARTIST}",
+      "weight": 0.25
+    }
+  ],
+  "ARC_BOOK_COVER_ESTABLISHING": [
+    {
+      "pattern": "Front cover design for {BOOK_COVER_FORMAT}, illustrating {BOOK_COVER_GENRE} in the signature style of <ILLUSTRATOR_BY_GENRE>.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Rendered in <ILLUSTRATOR_BY_GENRE>, {BOOK_COVER_FORMAT} depicts {BOOK_COVER_GENRE} set within {SETTING.article}.",
+      "weight": 0.5
+    }
+  ],
+  "ARC_BOOK_COVER_COMPOSITION": [
+    {
+      "pattern": "The cover illustration centers on <SUBJECT_GROUP> standing {DYNAMIC_POSE} in {TEXTILE_DETAIL}, holding {INSTRUMENT_OR_ARTIFACT.article} beneath {SIGNAGE_OR_BANNER}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Dramatic cover composition frames <SUBJECT_GROUP> {GAZE_OR_EXPRESSION} against {ARCHITECTURAL_ROOF_OR_SKYLINE} and {CELESTIAL_SKY}, surrounded by {BOTANICAL_DETAIL}.",
+      "weight": 0.5
+    }
+  ],
+  "BOOK_COVER_STORY": [
+    {
+      "pattern": "<ARC_BOOK_COVER_ESTABLISHING> <ARC_BOOK_COVER_COMPOSITION> <ARC_MATERIAL_LIGHT> <ARC_ATMOSPHERE_OPTICS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARC_BOOK_COVER_ESTABLISHING> <ARC_BOOK_COVER_COMPOSITION> <ARC_ENSEMBLE_DEPTH> <ARC_ATMOSPHERE_OPTICS>",
       "weight": 0.5
     }
   ]

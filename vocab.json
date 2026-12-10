@@ -219452,5 +219452,687 @@
         "architecture"
       ]
     }
+  ],
+  "CHILDRENS_BOOK_ILLUSTRATOR": [
+    {
+      "value": "Quentin Blake's energetic ink-and-watercolor wash",
+      "weight": 1.35,
+      "tags": [
+        "whimsical",
+        "painterly",
+        "cozy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Beatrix Potter's delicate woodland watercolor and fine penwork",
+      "weight": 1.35,
+      "tags": [
+        "pastoral",
+        "botanical",
+        "cozy",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Maurice Sendak's cross-hatched storybook fantasy linework",
+      "weight": 1.3,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "traditional",
+        "moody"
+      ]
+    },
+    {
+      "value": "Richard Scarry's bustling, richly detailed anthropomorphic townscape style",
+      "weight": 1.3,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Tove Jansson's atmospheric Nordic ink-and-gouache Moominvalley style",
+      "weight": 1.3,
+      "tags": [
+        "norse",
+        "whimsical",
+        "cozy",
+        "nature"
+      ]
+    },
+    {
+      "value": "Arthur Rackham's gnarled fairytale silhouettes and muted autumn watercolors",
+      "weight": 1.35,
+      "tags": [
+        "fantasy",
+        "gothic",
+        "botanical",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Kay Nielsen's elongated Art Nouveau Nordic folklore illustration",
+      "weight": 1.25,
+      "tags": [
+        "art_nouveau",
+        "fantasy",
+        "ornate",
+        "norse"
+      ]
+    },
+    {
+      "value": "Mary Blair's mid-century gouache color-blocking and whimsical geometry",
+      "weight": 1.3,
+      "tags": [
+        "pastel",
+        "whimsical",
+        "retro",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Elsa Beskow's gentle Scandinavian botanical fairy-tale illustration",
+      "weight": 1.25,
+      "tags": [
+        "botanical",
+        "pastoral",
+        "norse",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Eric Carle's hand-painted tissue-paper collage texture",
+      "weight": 1.25,
+      "tags": [
+        "papercraft",
+        "whimsical",
+        "stylized",
+        "organic"
+      ]
+    },
+    {
+      "value": "John Tenniel's classic Victorian wood-engraved Wonderland linework",
+      "weight": 1.25,
+      "tags": [
+        "linocut",
+        "whimsical",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Brian Froud's earthy faerie-lore pencil and watercolor naturalism",
+      "weight": 1.25,
+      "tags": [
+        "fantasy",
+        "botanical",
+        "organic",
+        "whimsical"
+      ]
+    }
+  ],
+  "ANIME_MANGA_ARTIST": [
+    {
+      "value": "Hayao Miyazaki's hand-painted gouache clouds and pastoral sky-world animation",
+      "weight": 1.45,
+      "tags": [
+        "anime",
+        "sky",
+        "pastoral",
+        "cozy",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Makoto Shinkai's hyper-luminous twilight lens flares and detailed urban skies",
+      "weight": 1.4,
+      "tags": [
+        "anime",
+        "sky",
+        "modern",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Katsuhiro Otomo's dense, hyper-detailed architectural cyberpunk manga linework",
+      "weight": 1.35,
+      "tags": [
+        "anime",
+        "cyberpunk",
+        "scifi",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Satoshi Kon's surreal psychological montage and crisp theatrical realism",
+      "weight": 1.3,
+      "tags": [
+        "anime",
+        "surreal",
+        "modern",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Yoshitaka Amano's ethereal, flowing ink-and-watercolor high-fantasy elegance",
+      "weight": 1.35,
+      "tags": [
+        "anime",
+        "fantasy",
+        "ornate",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "CLAMP's ornate, starry-eyed shojo filigree and flowing drapery",
+      "weight": 1.25,
+      "tags": [
+        "anime",
+        "ornate",
+        "fashion",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Masamune Shirow's intricate mechanical cybernetic cutaway manga styling",
+      "weight": 1.3,
+      "tags": [
+        "anime",
+        "cyberpunk",
+        "scifi",
+        "industrial"
+      ]
+    },
+    {
+      "value": "Rumiko Takahashi's warm, expressive classic 1980s cel-animated charm",
+      "weight": 1.25,
+      "tags": [
+        "anime",
+        "retro",
+        "cozy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Naoko Takeuchi's pastel watercolor celestial shojo aesthetic",
+      "weight": 1.25,
+      "tags": [
+        "anime",
+        "pastel",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Taiyo Matsumoto's expressive, distorted fish-eye urban ink sketching",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "modern",
+        "noir"
+      ]
+    },
+    {
+      "value": "Mamoru Hosoda's crisp, sunlit summer-cloud background animation style",
+      "weight": 1.25,
+      "tags": [
+        "anime",
+        "sky",
+        "cozy",
+        "modern"
+      ]
+    },
+    {
+      "value": "Range Murata's sleek retro-futuristic dieselpunk character design",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "dieselpunk",
+        "steampunk",
+        "fashion"
+      ]
+    }
+  ],
+  "HORROR_ILLUSTRATOR": [
+    {
+      "value": "Zdzislaw Beksinski's dystopian surrealist bone-and-ash oil painting",
+      "weight": 1.4,
+      "tags": [
+        "horror",
+        "surreal",
+        "dark",
+        "apocalyptic",
+        "painterly"
+      ]
+    },
+    {
+      "value": "H.R. Giger's monochromatic biomechanical airbrush surrealism",
+      "weight": 1.4,
+      "tags": [
+        "horror",
+        "biopunk",
+        "scifi",
+        "dark",
+        "organic"
+      ]
+    },
+    {
+      "value": "Junji Ito's obsessive, spiraled black-and-white manga horror cross-hatching",
+      "weight": 1.4,
+      "tags": [
+        "horror",
+        "anime",
+        "dark",
+        "surreal"
+      ]
+    },
+    {
+      "value": "Edward Gorey's macabre Victorian pen-and-ink cross-hatched gloom",
+      "weight": 1.35,
+      "tags": [
+        "horror",
+        "gothic",
+        "linocut",
+        "whimsical",
+        "dark"
+      ]
+    },
+    {
+      "value": "Bernie Wrightson's lush, dramatic gothic Frankenstein ink-brush linework",
+      "weight": 1.35,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Gustave Dore's monumental, apocalyptic wood-engraved shadow and light",
+      "weight": 1.35,
+      "tags": [
+        "horror",
+        "gothic",
+        "medieval",
+        "linocut",
+        "dark"
+      ]
+    },
+    {
+      "value": "Stephen Gammell's eerie, dripping charcoal-and-soot nightmare illustration",
+      "weight": 1.3,
+      "tags": [
+        "horror",
+        "dark",
+        "moody",
+        "surreal"
+      ]
+    },
+    {
+      "value": "Francisco Goya's haunting Black Paintings chiaroscuro brushwork",
+      "weight": 1.3,
+      "tags": [
+        "horror",
+        "dark",
+        "painterly",
+        "moody"
+      ]
+    },
+    {
+      "value": "Kentaro Miura's monumental dark-fantasy ink engraving and eclipse dread",
+      "weight": 1.35,
+      "tags": [
+        "horror",
+        "fantasy",
+        "dark",
+        "medieval",
+        "anime"
+      ]
+    },
+    {
+      "value": "Gerald Brom's gritty, weathered gothic dark-fantasy oil realism",
+      "weight": 1.25,
+      "tags": [
+        "horror",
+        "gothic",
+        "fantasy",
+        "dark",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Wayne Barlowe's infernal extraterrestrial natural-history painting",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "scifi",
+        "surreal",
+        "volcanic",
+        "dark"
+      ]
+    },
+    {
+      "value": "Harry Clarke's decadent, jewel-toned stained-glass macabre illustration",
+      "weight": 1.25,
+      "tags": [
+        "horror",
+        "gothic",
+        "stained_glass",
+        "art_nouveau",
+        "ornate"
+      ]
+    }
+  ],
+  "PINUP_GLAMOUR_ARTIST": [
+    {
+      "value": "Gil Elvgren's sunlit mid-century oil-painted Americana pinup charm",
+      "weight": 1.4,
+      "tags": [
+        "retro",
+        "fashion",
+        "painterly",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Alberto Vargas's airbrushed Art Deco watercolor-and-pastel glamour elegance",
+      "weight": 1.4,
+      "tags": [
+        "art_deco",
+        "fashion",
+        "retro",
+        "pastel"
+      ]
+    },
+    {
+      "value": "Alphonse Mucha's gilded Art Nouveau floral halo and flowing silk drapery",
+      "weight": 1.4,
+      "tags": [
+        "art_nouveau",
+        "fashion",
+        "ornate",
+        "botanical"
+      ]
+    },
+    {
+      "value": "J.C. Leyendecker's crisp, sculptural Arrow-Collar oil-brushstroke glamour",
+      "weight": 1.35,
+      "tags": [
+        "art_deco",
+        "fashion",
+        "retro",
+        "painterly"
+      ]
+    },
+    {
+      "value": "George Petty's sleek, elongated 1930s airbrush magazine pinup line",
+      "weight": 1.3,
+      "tags": [
+        "art_deco",
+        "retro",
+        "fashion",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "Frank Frazetta's dynamic, heroic sword-and-sorcery pulp oil brushwork",
+      "weight": 1.35,
+      "tags": [
+        "pulp",
+        "fantasy",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Boris Vallejo's luminous, hyper-detailed fantasy glamour oil painting",
+      "weight": 1.3,
+      "tags": [
+        "pulp",
+        "fantasy",
+        "painterly",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Patrick Nagel's high-contrast 1980s silkscreen neo-noir glamour minimalism",
+      "weight": 1.3,
+      "tags": [
+        "retro",
+        "fashion",
+        "minimalist",
+        "noir"
+      ]
+    },
+    {
+      "value": "Olivia De Berardinis's glossy, theatrical acrylic-and-airbrush cheesecake glamour",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "fashion",
+        "noir",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Hajime Sorayama's hyper-reflective liquid-chrome retro-futuristic pinup airbrush",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "retro",
+        "3d",
+        "fashion"
+      ]
+    }
+  ],
+  "BOOK_COVER_FORMAT": [
+    {
+      "value": "a weathered 1940s pulp sci-fi magazine cover with bold distressed serif masthead typography and yellowed deckle edges",
+      "weight": 1.4,
+      "tags": [
+        "pulp",
+        "retro",
+        "scifi",
+        "space"
+      ]
+    },
+    {
+      "value": "a creased 1970s mass-market paperback SFF cover with wrap-around painted artwork and vintage spine creases",
+      "weight": 1.4,
+      "tags": [
+        "pulp",
+        "retro",
+        "fantasy",
+        "scifi"
+      ]
+    },
+    {
+      "value": "a clothbound Victorian fairy-tale hardcover stamped with embossed gold-leaf Art Nouveau border filigree",
+      "weight": 1.35,
+      "tags": [
+        "art_nouveau",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a chilled 1980s horror paperback dust jacket featuring foil-embossed gothic lettering and eerie chiaroscuro art",
+      "weight": 1.35,
+      "tags": [
+        "horror",
+        "gothic",
+        "retro",
+        "dark"
+      ]
+    },
+    {
+      "value": "a hardcover children's picture-book dust jacket with hand-lettered whimsical title typography and full-bleed gouache art",
+      "weight": 1.35,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "pastel",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a gritty 1950s hardboiled noir dime-novel cover with dramatic diagonal spotlighting and stark pulp typography",
+      "weight": 1.3,
+      "tags": [
+        "noir",
+        "pulp",
+        "retro",
+        "moody"
+      ]
+    },
+    {
+      "value": "a gilded leather-bound antique grimoire cover inlaid with brass corner clasps and occult celestial diagrams",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a sleek 1960s New Wave speculative-fiction paperback cover with bold geometric Op-Art typography",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "retro",
+        "minimalist",
+        "stylized"
+      ]
+    },
+    {
+      "value": "a deluxe Japanese manga tankobon collector's cover with vibrant obi strip and glossy spot-UV title calligraphy",
+      "weight": 1.25,
+      "tags": [
+        "anime",
+        "modern",
+        "stylized",
+        "fashion"
+      ]
+    },
+    {
+      "value": "a gilded Art Deco glamour magazine cover framed by geometric gold-and-black stepped borders",
+      "weight": 1.25,
+      "tags": [
+        "art_deco",
+        "fashion",
+        "retro",
+        "ornate"
+      ]
+    }
+  ],
+  "BOOK_COVER_GENRE": [
+    {
+      "value": "a Golden Age space-opera adventure of rocket-ships, ringed gas giants, and raygun explorers",
+      "weight": 1.4,
+      "tags": [
+        "pulp",
+        "space",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "a sword-and-planet planetary romance set among crumbling Martian crystal citadels",
+      "weight": 1.35,
+      "tags": [
+        "pulp",
+        "fantasy",
+        "desert",
+        "ancient"
+      ]
+    },
+    {
+      "value": "a Weird Tales cosmic-horror anthology of cyclopean ruins and eldritch starlight",
+      "weight": 1.35,
+      "tags": [
+        "horror",
+        "pulp",
+        "gothic",
+        "dark",
+        "space"
+      ]
+    },
+    {
+      "value": "a cozy woodland animal storybook tale of teapot cottages and lantern-lit forest paths",
+      "weight": 1.35,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "pastoral",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a Victorian gothic ghost story set inside a mist-shrouded moorland manor",
+      "weight": 1.35,
+      "tags": [
+        "gothic",
+        "horror",
+        "moody",
+        "medieval"
+      ]
+    },
+    {
+      "value": "a cyberpunk dystopian thriller of rain-slicked neon megacities and rogue androids",
+      "weight": 1.3,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon",
+        "noir"
+      ]
+    },
+    {
+      "value": "a steampunk aerial expedition aboard brass-ribbed dirigibles above cloud-choked peaks",
+      "weight": 1.3,
+      "tags": [
+        "steampunk",
+        "sky",
+        "alpine",
+        "retro"
+      ]
+    },
+    {
+      "value": "a lush high-fantasy epic of ancient dragon-guarded passes and starlit elven spires",
+      "weight": 1.3,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "ornate",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a sun-drenched mid-century glamour romance set on a Riviera yacht terrace",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "fashion",
+        "mediterranean",
+        "pastel"
+      ]
+    },
+    {
+      "value": "a feudal Japanese yokai folklore anthology illustrated with moonlit shrine spirits",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "fantasy",
+        "traditional",
+        "whimsical"
+      ]
+    }
   ]
 }
