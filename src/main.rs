@@ -358,6 +358,57 @@ fn main() -> Result<()> {
             let theme = effective_theme;
             let extra_excludes = parse_excludes(exclude.as_deref());
 
+            if let Some(ref custom_name) = save_theme {
+                let mut probe_rng = StdRng::seed_from_u64(actual_seed);
+                let resolved_pairs = engine.resolve_themes(theme.as_deref(), &mut probe_rng)?;
+                let target_themes_path = t_path.clone().unwrap_or_else(|| PathBuf::from("themes.json"));
+                let mut on_disk: serde_json::Map<String, serde_json::Value> = if target_themes_path.exists() {
+                    serde_json::from_str(&fs::read_to_string(&target_themes_path)?)?
+                } else {
+                    serde_json::Map::new()
+                };
+                let clean_name: String = custom_name
+                    .trim()
+                    .to_ascii_lowercase()
+                    .chars()
+                    .map(|c| if c.is_ascii_alphanumeric() || c == '_' || c == '-' { c } else { '_' })
+                    .collect::<String>()
+                    .trim_matches('_')
+                    .to_string();
+                if !clean_name.is_empty() {
+                    let mut mults: std::collections::BTreeMap<String, f64> = std::collections::BTreeMap::new();
+                    let mut ex_set: std::collections::BTreeSet<String> = extra_excludes.iter().cloned().collect();
+                    for (t_name, w) in &resolved_pairs {
+                        if let Some(cfg) = engine.themes.get(t_name.as_str()) {
+                            for (tag, val) in &cfg.tag_multipliers {
+                                *mults.entry(tag.to_string()).or_insert(0.0) += val * w;
+                            }
+                            for ex in &cfg.exclude_tags {
+                                ex_set.insert(ex.to_string());
+                            }
+                        }
+                    }
+                    for k in mults.keys() {
+                        ex_set.remove(k);
+                    }
+                    let rounded_mults: serde_json::Map<String, serde_json::Value> = mults
+                        .into_iter()
+                        .map(|(k, v)| (k, serde_json::json!((v * 1000.0).round() / 1000.0)))
+                        .collect();
+                    let ex_vec: Vec<String> = ex_set.into_iter().collect();
+                    on_disk.insert(
+                        clean_name.clone(),
+                        serde_json::json!({
+                            "tag_multipliers": rounded_mults,
+                            "exclude_tags": ex_vec,
+                        }),
+                    );
+                    fs::write(&target_themes_path, serde_json::to_string_pretty(&on_disk)? + "\n")?;
+                    eprintln!("Saved custom theme '{}' to {}", clean_name, target_themes_path.display());
+                }
+            }
+
+
             // Pre-warm the theme cache once on the main thread when using a deterministic non-random theme
             if let Some(ref t_spec) = theme {
                 if !t_spec.to_ascii_lowercase().contains("random") {
