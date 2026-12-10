@@ -258792,5 +258792,1697 @@
         "neon"
       ]
     }
+  ],
+  "CENTURY_HISTORICAL_FIGURES": [
+    {
+      "value": "Pericles of Athens, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Herodotus, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Sophocles, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Euripides, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Phidias, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Confucius, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Siddhartha Gautama, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Cyrus the Great, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Darius I, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Sun Tzu, a 5th- or 6th-century BCE classical statesman, philosopher, or chronicler",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Alexander the Great, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Aristotle, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Plato, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Diogenes of Sinope, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Praxiteles, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Mencius, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Zhuangzi, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Chandragupta Maurya, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Chanakya, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Pytheas of Massalia, a 4th-century BCE Hellenistic or Warring States figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "traditional",
+        "architecture"
+      ]
+    },
+    {
+      "value": "Hannibal Barca, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Scipio Africanus, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Archimedes, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Qin Shi Huang, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ashoka the Great, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Eratosthenes, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Apollonius of Rhodes, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Plautus, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Liu Bang, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Hamilcar Barca, a 3rd-century BCE Mediterranean or imperial Asian figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Julius Caesar, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Cleopatra VII, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Cicero, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Augustus Caesar, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Virgil, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Horace, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Ovid, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Vitruvius, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Sima Qian, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Emperor Wu of Han, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Marcus Aurelius, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Hadrian, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Trajan, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Plutarch, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Ban Zhao, a 1st-century BCE to 2nd-century CE Roman or Han dynasty figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Zenobia of Palmyra, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Constantine the Great, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Hypatia of Alexandria, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Saint Augustine, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Tao Yuanming, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Wang Xizhi, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Kalidasa, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Aryabhata, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Bodhidharma, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Justinian I, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Empress Theodora, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Belisarius, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Procopius, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "King Arthur of legend, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Taliesin, a 3rd- to 6th-century CE late-antique or early-medieval figure",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Emperor Taizong of Tang, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Empress Wu Zetian, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Xuanzang, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Li Bai, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Du Fu, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Charlemagne, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Harun al-Rashid, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Al-Khwarizmi, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Alfred the Great, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Egil Skallagrimsson, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Lady Murasaki Shikibu, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sei Shonagon, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ibn Sina (Avicenna), a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Alhazen (Ibn al-Haytham), a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Leif Erikson, a 7th- to 10th-century CE Tang, Abbasid, Heian, or Viking Age figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "traditional"
+      ]
+    },
+    {
+      "value": "William the Conqueror, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "El Cid, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Omar Khayyam, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Su Song, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Hildegard von Bingen, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Eleanor of Aquitaine, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Saladin, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Richard the Lionheart, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Minamoto no Yoritomo, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Averroes (Ibn Rushd), an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Genghis Khan, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Kublai Khan, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Marco Polo, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Rumi, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Dante Alighieri, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Giotto di Bondone, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Roger Bacon, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Mansa Musa, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Ibn Battuta, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Geoffrey Chaucer, an 11th- to 14th-century CE medieval, Song/Yuan, or Gothic-era figure",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Joan of Arc, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Johannes Gutenberg, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Filippo Brunelleschi, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Lorenzo de' Medici, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sandro Botticelli, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Zheng He, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Christine de Pizan, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Leonardo da Vinci, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Michelangelo, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Nicolaus Copernicus, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Queen Elizabeth I, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "William Shakespeare, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Oda Nobunaga, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Toyotomi Hideyoshi, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Akbar the Great, a 15th- or 16th-century CE Renaissance, Ming, or Sengoku figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Galileo Galilei, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Rembrandt van Rijn, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Johannes Vermeer, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Matsuo Basho, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Isaac Newton, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Rene Descartes, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Artemisia Gentileschi, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Shah Jahan, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Louis XIV, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Moliere, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Voltaire, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Wolfgang Amadeus Mozart, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Benjamin Franklin, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Catherine the Great, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Katsushika Hokusai, a 17th- or 18th-century CE Baroque, Edo, or Enlightenment figure",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "painterly",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Jane Austen, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Lord Byron, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Mary Shelley, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Ludwig van Beethoven, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Ada Lovelace, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Charles Darwin, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Abraham Lincoln, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Queen Victoria, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Jules Verne, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Vincent van Gogh, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Nikola Tesla, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Marie Curie, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Alphonse Mucha, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Georges Melies, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Claude Monet, a 19th-century CE Regency, Romantic, or Victorian-era figure",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "steampunk",
+        "painterly",
+        "art_nouveau"
+      ]
+    },
+    {
+      "value": "Albert Einstein, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Pablo Picasso, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Amelia Earhart, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Frida Kahlo, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Alan Turing, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Hayao Miyazaki, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Carl Sagan, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jane Goodall, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Tim Berners-Lee, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Mae Jemison, a 20th- or 21st-century CE modern pioneer",
+      "weight": 1.2,
+      "tags": [
+        "modern",
+        "retro",
+        "scifi",
+        "cinematic"
+      ]
+    }
+  ],
+  "CENTURY_ERA_ARTIFACTS": [
+    {
+      "value": "a 5th-century BCE Athenian red-figure amphora painted with chariot racers",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a 2nd-century BCE bronze Antikythera astronomical gear mechanism",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a 1st-century CE Roman blown-glass unguentarium beside marble mosaic tiles",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a 3rd-century CE Palmyrene carved limestone relief framed by desert colonnades",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "desert",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a 6th-century CE Byzantine gold-ground mosaic icon shimmering with glass tesserae",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "an 8th-century CE Tang dynasty glazed tri-color ceramic camel figurine",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "ornate",
+        "ancient"
+      ]
+    },
+    {
+      "value": "a 9th-century CE Carolingian jeweled gospel cover inlaid with ivory panels",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a 10th-century CE Viking silver Thor's hammer amulet beside carved rune-stones",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an 11th-century CE Heian period gold-sprinkled maki-e lacquer writing box",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a 12th-century CE Chartres-style stained-glass lancet glowing in cobalt blue",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "stained_glass"
+      ]
+    },
+    {
+      "value": "a 13th-century CE Gothic flying-buttress cathedral rose window at dusk",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "medieval",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a 14th-century CE illuminated Book of Hours open on a carved oak lectern",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a 15th-century CE Gutenberg movable-type wooden printing press with inked galleys",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a 16th-century CE brass armillary sphere and Mercator terrestrial globe",
+      "weight": 1.2,
+      "tags": [
+        "steampunk",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a 17th-century CE Dutch Golden Age brass telescope and Delftware tulip vase",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "botanical",
+        "painterly"
+      ]
+    },
+    {
+      "value": "an 18th-century CE Rococo gilded automaton clockwork songbird cage",
+      "weight": 1.2,
+      "tags": [
+        "ornate",
+        "steampunk",
+        "pastel"
+      ]
+    },
+    {
+      "value": "an 1810s Regency rosewood pianoforte beside candlelight sheet music",
+      "weight": 1.2,
+      "tags": [
+        "cozy",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an 1880s Victorian brass stereoscope viewer with sepia glass-plate slides",
+      "weight": 1.2,
+      "tags": [
+        "steampunk",
+        "analog_photo",
+        "retro"
+      ]
+    },
+    {
+      "value": "an 1890s Belle Epoque Art Nouveau wrought-iron Paris Metro entrance arch",
+      "weight": 1.2,
+      "tags": [
+        "art_nouveau",
+        "architecture",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a 1900s Edwardian mahogany-and-brass bellows field camera on a wooden tripod",
+      "weight": 1.2,
+      "tags": [
+        "analog_photo",
+        "retro",
+        "photo"
+      ]
+    },
+    {
+      "value": "a 1910s canvas-winged biplane resting beside a timber hangar at dawn",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "dieselpunk",
+        "sky"
+      ]
+    },
+    {
+      "value": "a 21st-century CE orbital greenhouse module suspended above Earth's blue limb",
+      "weight": 1.2,
+      "tags": [
+        "space",
+        "scifi",
+        "solarpunk"
+      ]
+    }
   ]
 }
