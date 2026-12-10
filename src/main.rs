@@ -427,11 +427,18 @@ fn main() -> Result<()> {
 
                 let anchor_slots = [
                     "CAST_AND_ARCHETYPE",
+                    "FRANCHISE_ENSEMBLE_CAST",
                     "SUBJECT",
+                    "COSTUME_AND_ARMOR_CRAFT",
                     "SETTING",
                     "ARCHITECTURAL_INTERIOR",
                     "REGIONAL_ARCHITECTURE",
+                    "MICRO_SETTING",
+                    "BIOME_AND_GEOGRAPHIC_MARVEL",
+                    "VEHICLE_AND_CRAFT_TYPE",
+                    "CURATED_ARTIFACT_ITEM",
                     "LIGHTING_SIGNATURE",
+                    "ATMOSPHERIC_AND_OPTICAL_EFFECT",
                     "TIME_OF_DAY",
                 ];
                 let mut pinned: std::collections::HashMap<String, String> = std::collections::HashMap::new();
