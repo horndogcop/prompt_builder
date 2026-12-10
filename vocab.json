@@ -265065,6 +265065,46 @@
         "retro",
         "cozy"
       ]
+    },
+    {
+      "value": "The Caterpillar, The Cheshire Cat, and Alice Liddell",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "The White Knight, Alice Liddell, The White Queen, and The Red Queen",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "The Knave of Hearts, The King of Hearts, The Queen of Hearts, and The White Rabbit",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Humpty Dumpty, Tweedledum, Tweedledee, and Alice Liddell",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "cozy"
+      ]
     }
   ],
   "GROUP_OZ_CAST": [
@@ -265100,6 +265140,46 @@
     },
     {
       "value": "The Wizard of Oz, Dorothy Gale, The Tin Woodman, The Cowardly Lion, and Billina",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "Princess Ozma, The Patchwork Girl, The Sawhorse, and Jack Pumpkinhead",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "Glinda the Good Witch, The Wicked Witch of the West, and Dorothy Gale",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "Tik-Tok of Oz, Billina, The Shaggy Man, and Dorothy Gale",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "The Cowardly Lion, The Tin Woodman, The Scarecrow of Oz, Toto, and Dorothy Gale",
       "weight": 1.2,
       "tags": [
         "whimsical",
@@ -265149,6 +265229,46 @@
         "sky",
         "cozy"
       ]
+    },
+    {
+      "value": "Tinker Bell, Tiger Lily, and Wendy Darling",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "sky",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Captain James Hook, Mr. Smee, Starkey, and Tick-Tock the Crocodile",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "sky",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Peter Pan, Wendy Darling, John Darling, Michael Darling, and Nana the Newfoundland",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "sky",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Tootles, Nibs, Slightly, Curly, Peter Pan, and Tinker Bell",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "sky",
+        "cozy"
+      ]
     }
   ],
   "GROUP_NARNIA_CAST": [
@@ -265184,6 +265304,46 @@
     },
     {
       "value": "Mr. Beaver, Mrs. Beaver, Lucy Pevensie, Peter Pevensie, and Aslan",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "whimsical",
+        "arctic"
+      ]
+    },
+    {
+      "value": "Digory Kirke, Polly Plummer, and Aslan",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "whimsical",
+        "arctic"
+      ]
+    },
+    {
+      "value": "Lucy Pevensie, Edmund Pevensie, Eustace Scrubb, and Reepicheep",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "whimsical",
+        "arctic"
+      ]
+    },
+    {
+      "value": "Jadis the White Witch, Mr. Tumnus, and Edmund Pevensie",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "whimsical",
+        "arctic"
+      ]
+    },
+    {
+      "value": "King Peter Pevensie, Queen Susan Pevensie, King Edmund Pevensie, Queen Lucy Pevensie, and Aslan",
       "weight": 1.2,
       "tags": [
         "fantasy",
@@ -265233,6 +265393,46 @@
         "gothic",
         "cozy"
       ]
+    },
+    {
+      "value": "Sherlock Holmes, Dr. John Watson, and Mrs. Hudson",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Professor James Moriarty, Colonel Sebastian Moran, and Irene Adler",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Mycroft Holmes, Sherlock Holmes, Dr. John Watson, and Inspector Lestrade",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Sherlock Holmes, Dr. John Watson, Mary Morstan, and Tobias Gregson",
+      "weight": 1.2,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "cozy"
+      ]
     }
   ],
   "GROUP_DC_HEROES_CAST": [
@@ -265268,6 +265468,66 @@
     },
     {
       "value": "John Constantine, Zatanna, Swamp Thing, and Dream of the Endless",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Batman, Catwoman, and Nightwing",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "The Joker, Harley Quinn, Poison Ivy, and The Riddler",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Green Arrow, Black Canary, The Flash, and Green Lantern",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Superman, Supergirl, Martian Manhunter, Hawkman, Hawkgirl, and Wonder Woman",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Doctor Fate, Zatanna, John Constantine, Etrigan, and Swamp Thing",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Rorschach, Nite Owl, Silk Spectre, and Doctor Manhattan",
       "weight": 1.2,
       "tags": [
         "pulp",
@@ -265317,6 +265577,66 @@
         "scifi",
         "stylized"
       ]
+    },
+    {
+      "value": "Spider-Man, Black Cat, and Venom",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Captain America, Black Widow, Hawkeye, and Bucky Barnes",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Thor Odinson, Loki, Valkyrie, and Heimdall",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Daredevil, Jessica Jones, Luke Cage, and Iron Fist",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Star-Lord, Gamora, Drax, Rocket Raccoon, and Groot",
+      "weight": 1.2,
+      "tags": [
+        "pulp",
+        "cinematic",
+        "scifi",
+        "stylized"
+      ]
     }
   ],
   "GROUP_ANIME_LEGENDS_CAST": [
@@ -265359,6 +265679,66 @@
         "fantasy",
         "retro"
       ]
+    },
+    {
+      "value": "Shotaro Kaneda, Kei, and Tetsuo Shima",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "Motoko Kusanagi, Batou, Togusa, and Tachikoma",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "Vash the Stampede, Nicholas D. Wolfwood, Meryl Stryfe, and Milly Thompson",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "Inuyasha, Kagome Higurashi, Miroku, Sango, and Shippo",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "Tanjiro Kamado, Nezuko Kamado, Zenitsu Agatsuma, and Inosuke Hashibira",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "Guts the Black Swordsman, Casca, Puck, and Schierke",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "fantasy",
+        "cyberpunk"
+      ]
     }
   ],
   "GROUP_SCIFI_CREW_CAST": [
@@ -265394,6 +265774,66 @@
     },
     {
       "value": "Malcolm Reynolds, Kaylee Frye, River Tam, and Jayne Cobb",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Ellen Ripley, Corporal Hicks, Bishop, and Newt",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Rick Deckard, Rachael, and Roy Batty",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Neo, Trinity, and Morpheus",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Paul Atreides, Chani, Duncan Idaho, and Gurney Halleck",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "The Mandalorian, Grogu, Ahsoka Tano, and Boba Fett",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Kara Thrace (Starbuck), Lee Adama, William Adama, and Gaius Baltar",
       "weight": 1.2,
       "tags": [
         "scifi",
@@ -265443,6 +265883,66 @@
         "stylized",
         "anime"
       ]
+    },
+    {
+      "value": "Dexter, Dee Dee, and Mandark",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    },
+    {
+      "value": "Arnold Shortman, Helga G. Pataki, Gerald Johanssen, and Phoebe Heyerdahl",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    },
+    {
+      "value": "T.J. Detweiler, Ashley Spinelli, Vince LaSalle, Gretchen Grundler, Mikey Blumberg, and Gus Griswald",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    },
+    {
+      "value": "Darkwing Duck, Launchpad McQuack, and Gosalyn Mallard",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    },
+    {
+      "value": "Scrooge McDuck, Huey, Dewey, and Louie, and Webby Vanderquack",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
+    },
+    {
+      "value": "Chip, Dale, Gadget Hackwrench, Monterey Jack, and Zipper",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "whimsical",
+        "stylized",
+        "anime"
+      ]
     }
   ],
   "GROUP_OLYMPUS_GODS_CAST": [
@@ -265485,6 +265985,46 @@
         "ornate",
         "fantasy"
       ]
+    },
+    {
+      "value": "Athena, Nike, and Hermes",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Apollo, Artemis, and Leto",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hephaestus, Aphrodite, and Ares",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hades, Persephone, Cerberus, and Charon",
+      "weight": 1.2,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
     }
   ],
   "GROUP_NORSE_ASGARD_CAST": [
@@ -265520,6 +266060,46 @@
     },
     {
       "value": "Thor, Loki Laufeyson, Heimdall, Skadi, and Mimir",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Odin Allfather, Huginn and Muninn, and Mimir",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Freyja, Freyr, and Idunn",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Loki Laufeyson, Fenrir, Jormungandr, and Hel",
+      "weight": 1.2,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Thor, Sif, Tyr, and Valkyrie Brynhildr",
       "weight": 1.2,
       "tags": [
         "norse",
@@ -265682,6 +266262,1646 @@
         "ornate",
         "painterly",
         "pulp"
+      ]
+    }
+  ],
+  "GROUP_MIDDLE_EARTH_FELLOWSHIP": [
+    {
+      "value": "Frodo Baggins, Samwise Gamgee, Merry Brandybuck, and Pippin Took",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "pastoral",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Aragorn, Legolas, and Gimli",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "pastoral",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gandalf the Grey, Bilbo Baggins, and Thorin Oakenshield",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "pastoral",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Frodo Baggins, Samwise Gamgee, Aragorn, Gandalf the Grey, Legolas, Gimli, Boromir, Merry, and Pippin",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "pastoral",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Galadriel, Elrond, and Arwen Undomiel",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "pastoral",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Eowyn, Faramir, and King Theoden",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "pastoral",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Bilbo Baggins, Gollum, and Smaug",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "pastoral",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Treebeard, Merry Brandybuck, and Pippin Took",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "medieval",
+        "pastoral",
+        "cinematic"
+      ]
+    }
+  ],
+  "GROUP_STAR_WARS_GALAXY": [
+    {
+      "value": "Luke Skywalker, Princess Leia Organa, and Han Solo",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Obi-Wan Kenobi, Anakin Skywalker, and Ahsoka Tano",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "R2-D2, C-3PO, Chewbacca, and Han Solo",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Darth Vader, Emperor Palpatine, and Grand Moff Tarkin",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Yoda, Mace Windu, and Obi-Wan Kenobi",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Din Djarin (The Mandalorian), Grogu, Bo-Katan Kryze, and Cara Dune",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Rey, Finn, Poe Dameron, and BB-8",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    },
+    {
+      "value": "Hera Syndulla, Kanan Jarrus, Sabine Wren, Ezra Bridger, and Chopper",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "retro"
+      ]
+    }
+  ],
+  "GROUP_ARTHURIAN_ROUND_TABLE": [
+    {
+      "value": "King Arthur, Queen Guinevere, and Sir Lancelot",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Merlin, Morgan le Fay, and The Lady of the Lake",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sir Gawain, Sir Galahad, Sir Percival, and Sir Tristan",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "King Arthur, Merlin, Sir Lancelot, Sir Gawain, Sir Kay, and Sir Bedivere",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sir Tristan, Iseult, and King Mark",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Sir Gawain and The Green Knight",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "King Arthur, Excalibur, and The Knights of the Round Table",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Merlin, Young Arthur, and Sir Ector",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    }
+  ],
+  "GROUP_THREE_MUSKETEERS_AND_DUMAS": [
+    {
+      "value": "d'Artagnan, Athos, Porthos, and Aramis",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "d'Artagnan, Constance Bonacieux, and Athos",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Cardinal Richelieu, Milady de Winter, and Rochefort",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Edmond Dantes, Abbe Faria, and Mercedes Herrera",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Athos, Porthos, Aramis, d'Artagnan, and Planchet",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "The Count of Monte Cristo, Haydee, and Maximilien Morrel",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "King Louis XIII, Queen Anne of Austria, and d'Artagnan",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "d'Artagnan and Cyrano de Bergerac",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic",
+        "traditional"
+      ]
+    }
+  ],
+  "GROUP_SHAKESPEARE_CAST": [
+    {
+      "value": "Hamlet, Horatio, and Ophelia",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Macbeth, Lady Macbeth, and The Three Weird Sisters",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Oberon, Titania, Puck, and Bottom",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Prospero, Miranda, Ariel, and Caliban",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Romeo Montague, Juliet Capulet, Mercutio, and Tybalt",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Sir John Falstaff, Prince Hal, and Bardolph",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "Beatrice, Benedick, Claudio, and Hero",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "King Lear, Cordelia, Kent, and The Fool",
+      "weight": 1.2,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate",
+        "painterly"
+      ]
+    }
+  ],
+  "GROUP_DICKENS_VICTORIAN_CAST": [
+    {
+      "value": "Ebenezer Scrooge, Bob Cratchit, and Tiny Tim",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Oliver Twist, The Artful Dodger, and Fagin",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Pip Pirrip, Miss Havisham, and Estella",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Sydney Carton, Charles Darnay, and Lucie Manette",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "David Copperfield, Wilkins Micawber, and Uriah Heep",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Ebenezer Scrooge and The Ghosts of Christmas Past, Present, and Yet to Come",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Mr. Pickwick, Sam Weller, and Mr. Winkle",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    },
+    {
+      "value": "Bill Sikes, Nancy, and Bull's-eye",
+      "weight": 1.2,
+      "tags": [
+        "gothic",
+        "retro",
+        "cozy",
+        "moody"
+      ]
+    }
+  ],
+  "GROUP_GHIBLI_AND_MIYAZAKI_CAST": [
+    {
+      "value": "Totoro, Satsuki Kusakabe, Mei Kusakabe, and The Catbus",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "whimsical",
+        "sky",
+        "botanical"
+      ]
+    },
+    {
+      "value": "Chihiro Ogino, Haku, No-Face (Kaonashi), and Lin",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "whimsical",
+        "sky",
+        "botanical"
+      ]
+    },
+    {
+      "value": "Howl Pendragon, Sophie Hatter, Calcifer, and Markl",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "whimsical",
+        "sky",
+        "botanical"
+      ]
+    },
+    {
+      "value": "Kiki, Jiji the Black Cat, and Tombo",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "whimsical",
+        "sky",
+        "botanical"
+      ]
+    },
+    {
+      "value": "San (Princess Mononoke), Ashitaka, Moro, and Yakul",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "whimsical",
+        "sky",
+        "botanical"
+      ]
+    },
+    {
+      "value": "Nausicaa, Teto the Fox-Squirrel, and Lord Yupa",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "whimsical",
+        "sky",
+        "botanical"
+      ]
+    },
+    {
+      "value": "Pazu, Sheeta, and Captain Dola",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "whimsical",
+        "sky",
+        "botanical"
+      ]
+    },
+    {
+      "value": "Porco Rosso, Gina, and Fio Piccolo",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "whimsical",
+        "sky",
+        "botanical"
+      ]
+    }
+  ],
+  "GROUP_NARUTO_SHINOBI_TEAM": [
+    {
+      "value": "Naruto Uzumaki, Sasuke Uchiha, Sakura Haruno, and Kakashi Hatake",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "feudal_japan",
+        "stylized",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Jiraiya, Tsunade, and Orochimaru",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "feudal_japan",
+        "stylized",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Itachi Uchiha and Kisame Hoshigaki",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "feudal_japan",
+        "stylized",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Shikamaru Nara, Ino Yamanaka, and Choji Akimichi",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "feudal_japan",
+        "stylized",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Rock Lee, Neji Hyuga, Tenten, and Might Guy",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "feudal_japan",
+        "stylized",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Gaara, Temari, and Kankuro",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "feudal_japan",
+        "stylized",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Minato Namikaze, Kushina Uzumaki, and Kakashi Hatake",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "feudal_japan",
+        "stylized",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hinata Hyuga, Kiba Inuzuka, Akamaru, and Shino Aburame",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "feudal_japan",
+        "stylized",
+        "fantasy"
+      ]
+    }
+  ],
+  "GROUP_ONE_PIECE_STRAW_HATS": [
+    {
+      "value": "Monkey D. Luffy, Roronoa Zoro, and Nami",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "norse",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Monkey D. Luffy, Roronoa Zoro, Nami, Usopp, and Sanji",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "norse",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Tony Tony Chopper, Nico Robin, Franky, Brook, and Jinbe",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "norse",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "The Full Straw Hat Pirate Crew aboard the Thousand Sunny",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "norse",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Portgas D. Ace, Sabo, and Monkey D. Luffy",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "norse",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Shanks, Ben Beckman, and Lucky Roux",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "norse",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Trafalgar D. Water Law, Bepo, and Eustass Kid",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "norse",
+        "whimsical",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Gol D. Roger, Silvers Rayleigh, and Scopper Gaban",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "norse",
+        "whimsical",
+        "stylized"
+      ]
+    }
+  ],
+  "GROUP_DRAGON_BALL_Z_FIGHTERS": [
+    {
+      "value": "Son Goku, Vegeta, and Piccolo",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "Son Goku, Gohan, Goten, and Chi-Chi",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "Bulma, Master Roshi, Krillin, Yamcha, and Tien Shinhan",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "Future Trunks, Vegeta, and Bulma",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "Son Goku, Vegeta, Gohan, Piccolo, Future Trunks, and Krillin",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "Android 17, Android 18, and Android 16",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "Beerus, Whis, Son Goku, and Vegeta",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "Kid Goku, Bulma, Oolong, Yamcha, and Puar",
+      "weight": 1.2,
+      "tags": [
+        "anime",
+        "stylized",
+        "scifi",
+        "retro"
+      ]
+    }
+  ],
+  "GROUP_FINAL_FANTASY_PARTY": [
+    {
+      "value": "Cloud Strife, Tifa Lockhart, and Aerith Gainsborough",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Cloud Strife, Barret Wallace, Tifa Lockhart, Aerith Gainsborough, and Red XIII",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Squall Leonhart, Rinoa Heartilly, Zell Dincht, and Quistis Trepe",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Zidane Tribal, Vivi Ornitier, Garnet Til Alexandros, and Adelbert Steiner",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Yuna, Tidus, Auron, Wakka, Lulu, Kimahri, and Rikku",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Terra Branford, Locke Cole, Celes Chere, and Edgar Figaro",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Noctis Lucis Caelum, Ignis Scientia, Gladiolus Amicitia, and Prompto Argentum",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sephiroth, Zack Fair, and Cloud Strife",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "anime",
+        "scifi",
+        "cinematic"
+      ]
+    }
+  ],
+  "GROUP_HYRULE_ZELDA_CAST": [
+    {
+      "value": "Link, Princess Zelda, and Ganondorf",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "anime",
+        "nature"
+      ]
+    },
+    {
+      "value": "Link, Midna, and Wolf Link",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "anime",
+        "nature"
+      ]
+    },
+    {
+      "value": "Link, Princess Zelda, Mipha, Daruk, Revali, and Urbosa",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "anime",
+        "nature"
+      ]
+    },
+    {
+      "value": "Link, Navi, Saria, and Darunia",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "anime",
+        "nature"
+      ]
+    },
+    {
+      "value": "Toon Link, Tetra, and The King of Red Lions",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "anime",
+        "nature"
+      ]
+    },
+    {
+      "value": "Link, Impa, and Sheik",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "anime",
+        "nature"
+      ]
+    },
+    {
+      "value": "Link, Skull Kid, Tatl, and Tael",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "anime",
+        "nature"
+      ]
+    },
+    {
+      "value": "Princess Zelda, Link, and Master Kohga",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "anime",
+        "nature"
+      ]
+    }
+  ],
+  "GROUP_TEENAGE_MUTANT_NINJA_TURTLES": [
+    {
+      "value": "Leonardo, Donatello, Raphael, and Michelangelo",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pulp",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Leonardo, Donatello, Raphael, Michelangelo, and Master Splinter",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pulp",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "April O'Neil, Casey Jones, and The Teenage Mutant Ninja Turtles",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pulp",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Shredder, Krang, Bebop, and Rocksteady",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pulp",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Leonardo and Usagi Yojimbo",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pulp",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Donatello, Michelangelo, and Raphael on a Manhattan rooftop",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pulp",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Master Splinter and The Four Ninja Turtles in the sewer lair",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pulp",
+        "noir",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Leatherhead, Mondo Gecko, and Michelangelo",
+      "weight": 1.2,
+      "tags": [
+        "retro",
+        "pulp",
+        "noir",
+        "stylized"
+      ]
+    }
+  ],
+  "GROUP_TRANSFORMERS_CYBERTRON": [
+    {
+      "value": "Optimus Prime, Bumblebee, Jazz, and Ironhide",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Megatron, Starscream, Soundwave, and Shockwave",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Optimus Prime, Grimlock, Slag, and Swoop",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Hot Rod, Ultra Magnus, Arcee, and Springer",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Soundwave, Ravage, Laserbeak, and Rumble",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Optimus Prime and Megatron locked in combat",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Devastator, Starscream, and Megatron",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Bumblebee, Cliffjumper, Wheeljack, and Ratchet",
+      "weight": 1.2,
+      "tags": [
+        "scifi",
+        "retro",
+        "industrial",
+        "stylized"
+      ]
+    }
+  ],
+  "GROUP_UNIVERSAL_CLASSIC_MONSTERS": [
+    {
+      "value": "Count Dracula, Frankenstein's Creature, and The Wolf Man",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Bride of Frankenstein, Frankenstein's Creature, and Dr. Henry Frankenstein",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Mummy Imhotep, The Gill-man of the Black Lagoon, and Count Orlok",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Abraham Van Helsing, Mina Harker, and Jonathan Harker",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Dr. Henry Jekyll, Mr. Edward Hyde, and Griffin the Invisible Man",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Count Dracula, Carmilla, and Lord Ruthven",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "The Phantom of the Opera and Christine Daae",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "Quasimodo, Esmeralda, and Djali the Goat",
+      "weight": 1.2,
+      "tags": [
+        "horror",
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    }
+  ],
+  "GROUP_JOURNEY_TO_THE_WEST": [
+    {
+      "value": "Sun Wukong the Monkey King, Tang Sanzang, Zhu Bajie, and Sha Wujing",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sun Wukong, Nezha, and Erlang Shen",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Guanyin, Sun Wukong, and White Dragon Horse",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "The Jade Emperor, Queen Mother of the West, and Sun Wukong",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Princess Iron Fan, Bull Demon King, and Sun Wukong",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sun Wukong and The Six-Eared Macaque",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tang Sanzang, Sun Wukong, and Zhu Bajie on the Silk Road",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Chang'e, The Jade Rabbit, and Hou Yi",
+      "weight": 1.2,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    }
+  ],
+  "GROUP_EGYPTIAN_ENNEAD_DEITIES": [
+    {
+      "value": "Ra, Osiris, Isis, and Horus",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Anubis, Thoth, and Ma'at",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Bastet, Sekhmet, and Hathor",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Osiris, Isis, Nephthys, and Anubis",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Horus, Set, and Thoth",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Ptah, Sekhmet, and Nefertem",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Cleopatra VII, Nefertiti, and Hatshepsut",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Tutankhamun, Anubis, and Bastet",
+      "weight": 1.2,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    }
+  ],
+  "GROUP_SHINTO_KAMI_PANTHEON": [
+    {
+      "value": "Amaterasu, Susanoo, and Tsukuyomi",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Inari Okami, Kitsune Messengers, and Benzaiten",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Raijin, Fujin, and Susanoo",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Izanagi, Izanami, and Amaterasu",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Bishamonten, Benzaiten, Daikokuten, and Ebisu",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Kaguya-hime, Momotaro, and Urashima Taro",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Abe no Seimei, Tamamo-no-Mae, and Shuten-doji",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Miyamoto Musashi, Sasaki Kojiro, and Benkei",
+      "weight": 1.2,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "fantasy",
+        "ornate"
+      ]
+    }
+  ],
+  "GROUP_MAGIC_SCHOOL_BUS_AND_90S_BOOKS": [
+    {
+      "value": "Ms. Valerie Frizzle, Liz the Chameleon, Arnold, Carlos, Phoebe, and Wanda",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "retro",
+        "cozy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Jack and Annie of the Magic Tree House with Morgan le Fay",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "retro",
+        "cozy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Calvin, Hobbes, and Susie Derkins",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "retro",
+        "cozy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "George Beard, Harold Hutchins, and Captain Underpants",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "retro",
+        "cozy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Matthias of Redwall, Constance the Badger, and Basil Stag Hare",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "retro",
+        "cozy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Lyra Belacqua, Pantalaimon, Iorek Byrnison, and Lee Scoresby",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "retro",
+        "cozy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Jake, Rachel, Tobias, Cassie, Marco, and Ax of the Animorphs",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "retro",
+        "cozy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "Waldo (Wally), Wenda, Wizard Whitebeard, and Woof",
+      "weight": 1.2,
+      "tags": [
+        "whimsical",
+        "retro",
+        "cozy",
+        "stylized"
+      ]
+    }
+  ],
+  "GROUP_HISTORICAL_SUMMIT_LEADERS": [
+    {
+      "value": "George Washington, Thomas Jefferson, Benjamin Franklin, and Alexander Hamilton",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "retro",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Abraham Lincoln, Frederick Douglass, and Harriet Tubman",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "retro",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Leonardo da Vinci, Michelangelo, and Raphael Sanzio",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "retro",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Nikola Tesla, Marie Curie, and Albert Einstein",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "retro",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Ada Lovelace, Charles Babbage, and Alan Turing",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "retro",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Yuri Gagarin, Valentina Tereshkova, Neil Armstrong, and Sally Ride",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "retro",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Socrates, Plato, and Aristotle",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "retro",
+        "ornate",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Confucius, Laozi, and Zhuangzi",
+      "weight": 1.2,
+      "tags": [
+        "traditional",
+        "retro",
+        "ornate",
+        "realistic"
       ]
     }
   ]

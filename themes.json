@@ -177015,5 +177015,556 @@
         }
       ]
     }
+  },
+  "franchise_group_middle_earth_fellowship_journey": {
+    "tag_multipliers": {
+      "fantasy": 9.5,
+      "medieval": 8.5,
+      "pastoral": 7.5,
+      "cinematic": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_MIDDLE_EARTH_FELLOWSHIP}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_star_wars_cantina_and_bridge": {
+    "tag_multipliers": {
+      "scifi": 9.5,
+      "space": 9.0,
+      "cinematic": 8.0,
+      "retro": 7.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "medieval",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_STAR_WARS_GALAXY}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_camelot_round_table_council": {
+    "tag_multipliers": {
+      "medieval": 9.5,
+      "fantasy": 8.5,
+      "ornate": 8.0,
+      "traditional": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_ARTHURIAN_ROUND_TABLE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_paris_musketeers_tavern_toast": {
+    "tag_multipliers": {
+      "medieval": 8.5,
+      "ornate": 8.0,
+      "cinematic": 7.5,
+      "cozy": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_THREE_MUSKETEERS_AND_DUMAS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_globe_theatre_shakespeare_troupe": {
+    "tag_multipliers": {
+      "medieval": 8.5,
+      "gothic": 8.0,
+      "ornate": 7.5,
+      "painterly": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_SHAKESPEARE_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_dickens_christmas_london_street": {
+    "tag_multipliers": {
+      "gothic": 8.5,
+      "retro": 8.0,
+      "cozy": 8.0,
+      "moody": 7.0
+    },
+    "exclude_tags": [
+      "anime",
+      "cyberpunk",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_DICKENS_VICTORIAN_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_ghibli_wind_and_clouds_picnic": {
+    "tag_multipliers": {
+      "anime": 9.5,
+      "whimsical": 8.5,
+      "sky": 8.0,
+      "botanical": 7.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_GHIBLI_AND_MIYAZAKI_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_konoha_shinobi_squad_mission": {
+    "tag_multipliers": {
+      "anime": 9.5,
+      "feudal_japan": 8.5,
+      "stylized": 8.0,
+      "fantasy": 7.0
+    },
+    "exclude_tags": [
+      "analog_photo",
+      "horror"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_NARUTO_SHINOBI_TEAM}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_grand_line_pirate_ship_deck": {
+    "tag_multipliers": {
+      "anime": 9.5,
+      "norse": 8.0,
+      "whimsical": 8.0,
+      "stylized": 7.5
+    },
+    "exclude_tags": [
+      "horror",
+      "minimalist",
+      "noir"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_ONE_PIECE_STRAW_HATS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_capsule_corp_z_fighters_training": {
+    "tag_multipliers": {
+      "anime": 9.5,
+      "stylized": 8.5,
+      "scifi": 7.5,
+      "retro": 7.0
+    },
+    "exclude_tags": [
+      "gothic",
+      "medieval",
+      "noir"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_DRAGON_BALL_Z_FIGHTERS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_midgar_and_spira_rpg_party": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "anime": 8.5,
+      "scifi": 8.0,
+      "cinematic": 7.5
+    },
+    "exclude_tags": [
+      "clay",
+      "liminal",
+      "pastoral"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_FINAL_FANTASY_PARTY}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_hyrule_triforce_temple_gathering": {
+    "tag_multipliers": {
+      "fantasy": 9.5,
+      "whimsical": 8.0,
+      "anime": 7.5,
+      "nature": 7.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "noir"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_HYRULE_ZELDA_CAST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_manhattan_rooftop_turtle_patrol": {
+    "tag_multipliers": {
+      "retro": 9.0,
+      "pulp": 8.5,
+      "noir": 8.0,
+      "stylized": 7.5
+    },
+    "exclude_tags": [
+      "medieval",
+      "pastel",
+      "pastoral"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_TEENAGE_MUTANT_NINJA_TURTLES}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_cybertron_autobot_and_decepticon": {
+    "tag_multipliers": {
+      "scifi": 9.5,
+      "retro": 8.5,
+      "industrial": 8.0,
+      "stylized": 7.5
+    },
+    "exclude_tags": [
+      "medieval",
+      "pastoral",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_TRANSFORMERS_CYBERTRON}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_transylvania_classic_monsters_ball": {
+    "tag_multipliers": {
+      "horror": 9.5,
+      "gothic": 9.0,
+      "dark": 8.5,
+      "moody": 7.5
+    },
+    "exclude_tags": [
+      "cozy",
+      "pastel",
+      "solarpunk",
+      "whimsical"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_UNIVERSAL_CLASSIC_MONSTERS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_celestial_journey_to_the_west": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "traditional": 8.5,
+      "ornate": 8.0,
+      "feudal_japan": 7.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_JOURNEY_TO_THE_WEST}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_memphis_temple_ennead_council": {
+    "tag_multipliers": {
+      "egypt": 9.5,
+      "ancient": 9.0,
+      "ornate": 8.5,
+      "desert": 7.5
+    },
+    "exclude_tags": [
+      "arctic",
+      "cyberpunk",
+      "neon",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_EGYPTIAN_ENNEAD_DEITIES}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_kyoto_torii_kami_procession": {
+    "tag_multipliers": {
+      "feudal_japan": 9.5,
+      "traditional": 8.5,
+      "fantasy": 8.0,
+      "ornate": 7.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_SHINTO_KAMI_PANTHEON}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_nineties_classroom_and_treehouse": {
+    "tag_multipliers": {
+      "whimsical": 9.5,
+      "retro": 8.5,
+      "cozy": 8.0,
+      "stylized": 7.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_MAGIC_SCHOOL_BUS_AND_90S_BOOKS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "franchise_group_history_makers_roundtable_summit": {
+    "tag_multipliers": {
+      "traditional": 8.5,
+      "retro": 8.0,
+      "ornate": 7.5,
+      "realistic": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "horror",
+      "neon",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "FRANCHISE_ENSEMBLE_CAST": [
+        {
+          "pattern": "{GROUP_HISTORICAL_SUMMIT_LEADERS}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> during {TIME_OF_DAY}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }
