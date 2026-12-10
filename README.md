@@ -140,6 +140,8 @@ The TUI automatically adapts between **side-by-side landscape** and **stacked po
 | `--tag-balance` | `0.55` | Rarity boost for less-common tags (`0.0` = off, `1.0` = strong) |
 | `--max-depth` | `4` | Maximum recursion depth for nested grammar rules |
 | `--save-theme` | None | Save the resolved `--theme` blend into `themes.json` under a new name |
+| `--sequence` | None | Generate `N` connected storyboard frames sharing character, setting & lighting |
+| `--daily` | Off | Generate today's deterministic Prompt of the Day (`YYYYMMDD` UTC seed) |
 | `--embedded` | Off | *(Rust only)* Force built-in dataset even if local `.json` files exist |
 
 </details>

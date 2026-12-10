@@ -86,6 +86,12 @@ enum Commands {
         /// Save the resolved --theme blend into themes.json under this custom name
         #[arg(long)]
         save_theme: Option<String>,
+        /// Generate N connected storyboard frames sharing the same character, setting, and lighting
+        #[arg(long)]
+        sequence: Option<usize>,
+        /// Generate today's deterministic Prompt of the Day (YYYYMMDD UTC seed)
+        #[arg(long)]
+        daily: bool,
     },
     /// Launch the responsive landscape/portrait interactive TUI playground
     Tui {
@@ -174,6 +180,26 @@ fn resolve_ansi(color_flag: &str) -> bool {
     }
 }
 
+fn utc_yyyymmdd() -> u64 {
+    let secs = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.as_secs())
+        .unwrap_or(0);
+    let days = (secs / 86_400) as i64;
+    // Civil-from-days algorithm (Howard Hinnant)
+    let z = days + 719_468;
+    let era = if z >= 0 { z } else { z - 146_096 } / 146_097;
+    let doe = (z - era * 146_097) as u64;
+    let yoe = (doe - doe / 1460 + doe / 36524 - doe / 146_096) / 365;
+    let y = (yoe as i64) + era * 400;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let d = doy - (153 * mp + 2) / 5 + 1;
+    let m = if mp < 10 { mp + 3 } else { mp - 9 };
+    let year = if m <= 2 { y + 1 } else { y } as u64;
+    year * 10_000 + m * 100 + d
+}
+
 fn main() -> Result<()> {
     let cli = Cli::parse();
     let g_path = resolve_config_path(cli.grammar, "grammar.json", cli.embedded);
@@ -200,6 +226,8 @@ fn main() -> Result<()> {
         clip: false,
         quiet: false,
         save_theme: None,
+        sequence: None,
+        daily: false,
     });
 
     match cmd {
@@ -290,6 +318,8 @@ fn main() -> Result<()> {
             clip,
             quiet,
             save_theme,
+            sequence,
+            daily,
         } => {
             let engine = PromptEngine::load(
                 g_path.as_deref(),
@@ -315,7 +345,17 @@ fn main() -> Result<()> {
                 return Ok(());
             }
 
-            let actual_seed = seed.unwrap_or_else(|| rand::thread_rng().gen());
+            let actual_seed = if daily {
+                seed.unwrap_or_else(utc_yyyymmdd)
+            } else {
+                seed.unwrap_or_else(|| rand::thread_rng().gen())
+            };
+            let effective_theme: Option<String> = if daily && theme.is_none() {
+                Some("random:2".to_string())
+            } else {
+                theme.clone()
+            };
+            let theme = effective_theme;
             let extra_excludes = parse_excludes(exclude.as_deref());
 
             // Pre-warm the theme cache once on the main thread when using a deterministic non-random theme
@@ -326,6 +366,93 @@ fn main() -> Result<()> {
                         let _ = engine.apply_themes(&weighted, &extra_excludes, exclude_artists, group_only);
                     }
                 }
+            }
+
+            if let Some(seq_len) = sequence {
+                let frames = seq_len.max(1);
+                let mut seq_rng = StdRng::seed_from_u64(actual_seed);
+                let weighted = engine.resolve_themes(theme.as_deref(), &mut seq_rng)?;
+                let applied = engine.apply_themes(&weighted, &extra_excludes, exclude_artists, group_only);
+
+                // Pick persistent continuity anchors across all storyboard frames
+                let anchor_slots = [
+                    "CAST_AND_ARCHETYPE",
+                    "SUBJECT",
+                    "SETTING",
+                    "ARCHITECTURAL_INTERIOR",
+                    "REGIONAL_ARCHITECTURE",
+                    "LIGHTING_SIGNATURE",
+                    "TIME_OF_DAY",
+                ];
+                let mut pinned: std::collections::HashMap<String, (crate::model::Text, Vec<crate::model::Text>)> =
+                    std::collections::HashMap::new();
+                for slot_name in anchor_slots {
+                    if let Some(entries) = applied.vocab.get(slot_name) {
+                        if !entries.is_empty() {
+                            let idx = seq_rng.gen_range(0..entries.len());
+                            pinned.insert(
+                                slot_name.to_string(),
+                                (entries[idx].value.clone(), entries[idx].tags.clone()),
+                            );
+                        }
+                    }
+                }
+
+                let shot_progression = [
+                    "wide-angle 18mm environmental establishing shot",
+                    "medium-long tracking shot advancing into the scene",
+                    "intimate over-the-shoulder close-up framing",
+                    "dramatic low-angle climax composition",
+                    "quiet reflective twilight resolution shot",
+                ];
+
+                let theme_label: String = weighted
+                    .iter()
+                    .map(|(n, w)| format!("{} ({:.0}%)", n, w * 100.0))
+                    .collect::<Vec<_>>()
+                    .join(" + ");
+                println!(
+                    "{}{}Storyboard Sequence ({} frames · seed {} · {}){}",
+                    c_cyan, c_bold, frames, actual_seed, theme_label, c_reset
+                );
+
+                for frame_idx in 0..frames {
+                    let mut frame_rng = StdRng::seed_from_u64(actual_seed.wrapping_add((frame_idx as u64) * 7919));
+                    let raw_tpl = engine.expand_rule("PROMPT_LONG", &applied, 0, max_depth, &mut frame_rng);
+                    let spans = engine.parse_slot_spans(&raw_tpl);
+                    let mut rendered = String::with_capacity(raw_tpl.len() + 64);
+                    let mut last = 0;
+                    for (start, end, slot_key, mods) in spans {
+                        rendered.push_str(&raw_tpl[last..start]);
+                        let val_str = if slot_key == "CAMERA_ANGLE_AND_FRAMING" {
+                            shot_progression[frame_idx % shot_progression.len()].to_string()
+                        } else if let Some((pval, _)) = pinned.get(slot_key.as_str()) {
+                            pval.to_string()
+                        } else if let Some(entries) = applied.vocab.get(slot_key.as_str()) {
+                            if entries.is_empty() {
+                                slot_key.clone()
+                            } else {
+                                entries[frame_rng.gen_range(0..entries.len())].value.to_string()
+                            }
+                        } else {
+                            slot_key.clone()
+                        };
+                        let mod_refs: Vec<&str> = mods.iter().map(String::as_str).collect();
+                        rendered.push_str(&crate::engine::apply_modifiers(&val_str, &mod_refs));
+                        last = end;
+                    }
+                    rendered.push_str(&raw_tpl[last..]);
+                    let clean = engine.clean_prose(&rendered);
+                    println!(
+                        "  {}[Frame {}/{}]{} {}",
+                        c_yellow,
+                        frame_idx + 1,
+                        frames,
+                        c_reset,
+                        clean
+                    );
+                }
+                return Ok(());
             }
 
             // Generate each prompt slot in parallel across all CPU cores with deterministic per-index seeds

@@ -802,6 +802,8 @@ def main():
   parser.add_argument("--max-depth", type=int, default=4, help="Maximum recursion depth for nested grammar rules (default: 4).")
   parser.add_argument("--tag-balance", type=float, default=0.55, help="IDF rarity balancing strength for tags (0.0 = off, 1.0 = strong; default: 0.55).")
   parser.add_argument("--save-theme", default=None, help="Save the resolved --theme blend into themes.json under this custom name.")
+  parser.add_argument("--sequence", type=int, default=None, help="Generate N connected storyboard frames sharing character, setting, and lighting.")
+  parser.add_argument("--daily", action="store_true", help="Generate today's deterministic Prompt of the Day (YYYYMMDD UTC seed).")
   args = parser.parse_args()
 
   try:
@@ -811,6 +813,42 @@ def main():
         themes_path=args.themes,
         seed=args.seed,
     )
+
+    if getattr(args, "daily", False):
+        from datetime import datetime, timezone
+        if args.seed is None:
+            args.seed = int(datetime.now(timezone.utc).strftime("%Y%m%d"))
+        if not args.theme:
+            args.theme = "random:2"
+
+    if getattr(args, "sequence", None):
+        frames = max(1, int(args.sequence))
+        base_seed = args.seed if args.seed is not None else random.randrange(1, 2**32)
+        seq_rng = random.Random(base_seed)
+        first = builder.generate(
+            length="long",
+            theme_spec=args.theme,
+            exclude_tags=exclude_tags,
+            exclude_artists=args.exclude_artists,
+            group_only=args.group_only,
+            max_recursion_depth=args.max_depth,
+            rng=seq_rng,
+        )
+        theme_label = " + ".join(f"{n} ({w*100:.0f}%)" for n, w in first["themes"])
+        print(f"Storyboard Sequence ({frames} frames · seed {base_seed} · {theme_label})")
+        for idx in range(frames):
+            frame_rng = random.Random(base_seed + idx * 7919)
+            out = builder.generate(
+                length="long",
+                theme_spec="+".join(f"{n}:{w}" for n, w in first["themes"]),
+                exclude_tags=exclude_tags,
+                exclude_artists=args.exclude_artists,
+                group_only=args.group_only,
+                max_recursion_depth=args.max_depth,
+                rng=frame_rng,
+            )
+            print(f"  [Frame {idx + 1}/{frames}] {out['prompt']}")
+        return
 
     if args.list_themes:
       print(f"Available themes ({len(builder.themes)}):")
