@@ -16024,19 +16024,43 @@
   "CAST_AND_ARCHETYPE": [
     {
       "pattern": "{CHILDRENS_STORY_CHARACTER}",
-      "weight": 0.25
+      "weight": 0.1
     },
     {
       "pattern": "{CLASSIC_LITERATURE_FIGURE}",
-      "weight": 0.25
+      "weight": 0.1
     },
     {
       "pattern": "{COMIC_AND_PULP_HERO}",
-      "weight": 0.25
+      "weight": 0.1
     },
     {
       "pattern": "{HISTORICAL_POLITICAL_ARCHETYPE}",
-      "weight": 0.25
+      "weight": 0.1
+    },
+    {
+      "pattern": "{MYTHOLOGY_AND_DEITY_FIGURE}",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{SCIENTIST_AND_INVENTOR}",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{EXPLORER_AND_ADVENTURER}",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{FOLKLORE_AND_LEGEND_HERO}",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{ARTIST_AND_COMPOSER_PERSONA}",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{VIDEO_GAME_AND_FANTASY_HERO}",
+      "weight": 0.1
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [

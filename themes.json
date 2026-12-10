@@ -156081,5 +156081,126 @@
         }
       ]
     }
+  },
+  "pantheon_of_gods_and_myths": {
+    "tag_multipliers": {
+      "ancient": 8.5,
+      "fantasy": 7.5,
+      "ornate": 6.5,
+      "mediterranean": 5.5,
+      "norse": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "modern",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{MYTHOLOGY_AND_DEITY_FIGURE}",
+          "weight": 0.7
+        },
+        {
+          "pattern": "{FOLKLORE_AND_LEGEND_HERO}",
+          "weight": 0.3
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "inventors_and_scholars_workshop": {
+    "tag_multipliers": {
+      "steampunk": 8.0,
+      "retro": 7.0,
+      "cozy": 6.0,
+      "ornate": 5.5,
+      "realistic": 5.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "horror",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{SCIENTIST_AND_INVENTOR}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "legendary_explorers_expedition": {
+    "tag_multipliers": {
+      "arctic": 7.0,
+      "alpine": 6.5,
+      "space": 6.5,
+      "norse": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "clay",
+      "liminal",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{EXPLORER_AND_ADVENTURER}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "composers_and_masters_salon": {
+    "tag_multipliers": {
+      "painterly": 8.0,
+      "cozy": 7.0,
+      "ornate": 6.5,
+      "traditional": 6.0,
+      "retro": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "cyberpunk",
+      "neon",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "CAST_AND_ARCHETYPE": [
+        {
+          "pattern": "{ARTIST_AND_COMPOSER_PERSONA}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }

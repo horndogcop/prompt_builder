@@ -240809,5 +240809,6017 @@
         "neon"
       ]
     }
+  ],
+  "MYTHOLOGY_AND_DEITY_FIGURE": [
+    {
+      "value": "Zeus, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hera, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Athena, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Apollo, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Artemis, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Poseidon, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hades, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Persephone, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Demeter, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hermes, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hephaestus, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Ares, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Aphrodite, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Dionysus, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hestia, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Nyx, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Helios, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Selene, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Eos, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Nike, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Nemesis, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Iris, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Pan, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Eros, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Morpheus, a classical Greco-Roman deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Odin Allfather, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Thor, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Freyja, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Freyr, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Frigg, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Loki Laufeyson, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Tyr, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Heimdall, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Baldur, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hel, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Skadi, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Njord, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Bragi, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Idunn, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Fenrir, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Jormungandr, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Valkyrie Brynhildr, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Mimir, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Ratatoskr, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Sif, a Norse mythological deity or figure",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "medieval",
+        "arctic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Ra, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Anubis, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Osiris, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Isis, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Horus, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Thoth, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Bastet, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Sekhmet, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Set, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Nephthys, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Ptah, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Hathor, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Sobek, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Khonsu, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Ma'at, an ancient Egyptian deity",
+      "weight": 1.15,
+      "tags": [
+        "egypt",
+        "ancient",
+        "ornate",
+        "desert"
+      ]
+    },
+    {
+      "value": "Amaterasu, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Susanoo, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tsukuyomi, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Inari Okami, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Raijin, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Fujin, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Benzaiten, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Bishamonten, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Izanagi, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Izanami, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sun Wukong the Monkey King, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Guanyin, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Nezha, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Erlang Shen, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Chang'e, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Ganesha, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Shiva, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Durga, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Kali, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Vishnu, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Lakshmi, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Saraswati, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Indra, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Hanuman, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Garuda, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Quetzalcoatl, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tezcatlipoca, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tlaloc, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Xochiquetzal, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Huitzilopochtli, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "The Morrigan, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Lugh, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Brigid, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Cernunnos, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Danu, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Ishtar, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Marduk, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Enki, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Inanna, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Pele, a world mythology deity or legendary spirit",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "ornate",
+        "feudal_japan"
+      ]
+    }
+  ],
+  "SCIENTIST_AND_INVENTOR": [
+    {
+      "value": "Leonardo da Vinci, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Galileo Galilei, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Isaac Newton, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Johannes Kepler, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Nicolaus Copernicus, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Tycho Brahe, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Giordano Bruno, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Evangelista Torricelli, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Christiaan Huygens, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Robert Hooke, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Robert Boyle, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Edmond Halley, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Gottfried Wilhelm Leibniz, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Blaise Pascal, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Rene Descartes, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Archimedes of Syracuse, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Hypatia of Alexandria, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Euclid, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Ptolemy, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Al-Khwarizmi, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Ibn al-Haytham, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Shen Kuo, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Zhang Heng, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Brahmagupta, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Aryabhata, a classical or Renaissance polymath, astronomer, or mathematician",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "traditional",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "Nikola Tesla, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Thomas Edison, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Marie Curie, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Pierre Curie, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Albert Einstein, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Max Planck, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Niels Bohr, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Werner Heisenberg, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Erwin Schrodinger, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Richard Feynman, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Enrico Fermi, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Lise Meitner, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Emmy Noether, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Subrahmanyan Chandrasekhar, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Satyendra Nath Bose, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "C.V. Raman, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Michael Faraday, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "James Clerk Maxwell, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Heinrich Hertz, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Guglielmo Marconi, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alexander Graham Bell, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Samuel Morse, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "George Washington Carver, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Louis Pasteur, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Robert Koch, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alexander Fleming, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Jonas Salk, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Rosalind Franklin, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Barbara McClintock, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Gregor Mendel, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Charles Darwin, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alfred Russel Wallace, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Carl Linnaeus, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alexander von Humboldt, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Mary Anning, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Rachel Carson, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Jane Goodall, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Dian Fossey, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Dmitri Mendeleev, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Antoine Lavoisier, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "John Dalton, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alfred Nobel, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Humphry Davy, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "J. Robert Oppenheimer, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Chien-Shiung Wu, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Carl Sagan, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Edwin Hubble, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Henrietta Swan Leavitt, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Cecilia Payne-Gaposchkin, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Vera Rubin, a pioneering scientist, physicist, or naturalist",
+      "weight": 1.15,
+      "tags": [
+        "steampunk",
+        "retro",
+        "realistic",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Ada Lovelace, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Charles Babbage, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Alan Turing, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Grace Hopper, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Claude Shannon, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "John von Neumann, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Katherine Johnson, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Dorothy Vaughan, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Mary Jackson, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Margaret Hamilton, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Hedy Lamarr, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Tim Berners-Lee, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Linus Torvalds, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Dennis Ritchie, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Ken Thompson, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Guido van Rossum, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Barbara Liskov, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Donald Knuth, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Edsger Dijkstra, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Vint Cerf, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Radia Perlman, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Lynn Conway, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Sophie Wilson, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Jocelyn Bell Burnell, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Mae Jemison, a pioneer of computing, mathematics, and aerospace engineering",
+      "weight": 1.15,
+      "tags": [
+        "scifi",
+        "retro",
+        "modern",
+        "realistic"
+      ]
+    }
+  ],
+  "EXPLORER_AND_ADVENTURER": [
+    {
+      "value": "Marco Polo, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Ibn Battuta, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Zheng He, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Xuanzang, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Leif Erikson, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Erik the Red, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Ferdinand Magellan, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Vasco da Gama, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Christopher Columbus, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Amerigo Vespucci, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Francis Drake, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Henry Hudson, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "James Cook, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Abel Tasman, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Vitus Bering, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Samuel de Champlain, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Jacques Cartier, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Hernan Cortes, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Francisco Pizarro, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Vasco Nunez de Balboa, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Juan Ponce de Leon, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Cabeza de Vaca, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Meriwether Lewis, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "William Clark, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Sacagawea, a historic navigator, cartographer, or overland explorer",
+      "weight": 1.15,
+      "tags": [
+        "norse",
+        "traditional",
+        "steampunk",
+        "realistic"
+      ]
+    },
+    {
+      "value": "Ernest Shackleton, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Roald Amundsen, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Robert Falcon Scott, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Fridtjof Nansen, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Robert Peary, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Matthew Henson, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Richard E. Byrd, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Edmund Hillary, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Tenzing Norgay, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "George Mallory, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Reinhold Messner, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Junko Tabei, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Gertrude Bell, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Freya Stark, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Isabella Bird, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Mary Kingsley, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Nellie Bly, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Jeanne Baret, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Alexandra David-Neel, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Hiram Bingham, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Howard Carter, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Heinrich Schliemann, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Aurel Stein, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Sven Hedin, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Roy Chapman Andrews, a polar, mountaineering, or archaeological expedition pioneer",
+      "weight": 1.15,
+      "tags": [
+        "arctic",
+        "alpine",
+        "retro",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "Amelia Earhart, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Charles Lindbergh, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Bessie Coleman, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Chuck Yeager, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Howard Hughes, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Antoine de Saint-Exupery, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Jean Mermoz, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Wiley Post, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Jacqueline Cochran, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Amy Johnson, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Alberto Santos-Dumont, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Orville Wright, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Wilbur Wright, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Ferdinand von Zeppelin, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Umberto Nobile, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Jacques-Yves Cousteau, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Sylvia Earle, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "William Beebe, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Auguste Piccard, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Don Walsh, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Robert Ballard, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Thor Heyerdahl, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Joshua Slocum, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Francis Chichester, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Bernard Moitessier, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Yuri Gagarin, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Valentina Tereshkova, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Neil Armstrong, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Buzz Aldrin, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Michael Collins, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "John Glenn, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Sally Ride, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Alexei Leonov, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Chris Hadfield, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Jim Lovell, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Guion Bluford, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Eileen Collins, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Kalpana Chawla, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Peggy Whitson, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Alan Shepard, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Ed White, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Gene Cernan, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Harrison Schmitt, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Svetlana Savitskaya, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Christa McAuliffe, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Percy Fawcett, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Richard Francis Burton, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "David Livingstone, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "Henry Morton Stanley, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    },
+    {
+      "value": "John Hanning Speke, an aviator, deep-sea oceanographer, or space pioneer",
+      "weight": 1.15,
+      "tags": [
+        "space",
+        "scifi",
+        "underwater",
+        "retro"
+      ]
+    }
+  ],
+  "FOLKLORE_AND_LEGEND_HERO": [
+    {
+      "value": "Paul Bunyan, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Babe the Blue Ox, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Johnny Appleseed, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "John Henry, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Pecos Bill, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Slue-Foot Sue, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Davy Crockett, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Daniel Boone, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Calamity Jane, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Annie Oakley, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Wild Bill Hickok, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Billy the Kid, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Wyatt Earp, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Doc Holliday, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Bass Reeves, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Jesse James, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Butch Cassidy, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "The Sundance Kid, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Zorro, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Joaquin Murrieta, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Casey Jones, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Rip Van Winkle, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Ichabod Crane, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "The Headless Horseman, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Br'er Rabbit, an American tall-tale, frontier, or folk-legend figure",
+      "weight": 1.15,
+      "tags": [
+        "western",
+        "pastoral",
+        "retro",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "Anansi the Spider, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Maui the Demigod, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Hua Mulan, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Lady White Snake, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Judge Bao, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Nezha, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Hou Yi, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Kaguya-hime, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tamamo-no-Mae, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Benkei, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Minamoto no Yoshitsune, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Miyamoto Musashi, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sasaki Kojiro, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Ishikawa Goemon, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Jiraiya, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tsunade, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Orochimaru, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Abe no Seimei, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Momotaro, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Kintaro, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tenali Rama, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Birbal, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Vikramaditya, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Rostam, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sohrab, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Nasreddin Hodja, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Scheherazade, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Aladdin, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sinbad, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Ali Baba, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Morgiana, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Golem of Prague, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Faust, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Till Eulenspiegel, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Baron Munchausen, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Lorelei, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Krampus, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "The Pied Piper, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "William Tell, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Arnold von Winkelried, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Don Juan, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Carmen, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "El Zorro, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "La Llorona, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Chupacabra, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Wayland the Smith, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Herne the Hunter, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Jack Frost, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "The Green Man, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Puck Goodfellow, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tam Lin, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Thomas the Rhymer, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Finn MacCool, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Cu Chulainn, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Oisin, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Scathach, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Banshee, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Selkie Maiden, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Kelpie, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Pooka, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Baba Yaga, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Koschei the Deathless, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sadko, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Ilya Muromets, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Dobrynya Nikitich, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Alyosha Popovich, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Snegurochka, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Vasilisa, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Prince Ivan, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "The Snow Maiden, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Countess Elizabeth Bathory, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Vlad the Impaler, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Spring-Heeled Jack, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Sweeney Todd, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Dr. Jekyll, a world folklore trickster, warrior, or mythical legend",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "gothic",
+        "feudal_japan"
+      ]
+    }
+  ],
+  "ARTIST_AND_COMPOSER_PERSONA": [
+    {
+      "value": "Ludwig van Beethoven, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Wolfgang Amadeus Mozart, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Johann Sebastian Bach, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Frederic Chopin, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Franz Liszt, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Pyotr Ilyich Tchaikovsky, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Antonio Vivaldi, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "George Frideric Handel, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Joseph Haydn, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Franz Schubert, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Johannes Brahms, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Robert Schumann, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Clara Schumann, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Fanny Mendelssohn, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Felix Mendelssohn, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Claude Debussy, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Maurice Ravel, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Erik Satie, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Igor Stravinsky, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Sergei Rachmaninoff, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Gustav Mahler, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Richard Wagner, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Giuseppe Verdi, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Giacomo Puccini, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Hildegard von Bingen, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Niccolo Paganini, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Camille Saint-Saens, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Georges Bizet, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Edvard Grieg, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Jean Sibelius, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Antonin Dvorak, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Bela Bartok, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Dmitri Shostakovich, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "George Gershwin, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Duke Ellington, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Louis Armstrong, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Miles Davis, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Billie Holiday, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Nina Simone, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "John Coltrane, a legendary classical or jazz composer and musician",
+      "weight": 1.15,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "Vincent van Gogh, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Rembrandt van Rijn, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Johannes Vermeer, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Claude Monet, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Pierre-Auguste Renoir, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Edgar Degas, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Paul Cezanne, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Henri de Toulouse-Lautrec, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Michelangelo Buonarroti, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Raphael Sanzio, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Sandro Botticelli, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Caravaggio, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Artemisia Gentileschi, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Albrecht Durer, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Hieronymus Bosch, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Pieter Bruegel the Elder, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Diego Velazquez, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Francisco Goya, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "El Greco, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "J.M.W. Turner, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "John Constable, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Caspar David Friedrich, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Gustav Klimt, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Egon Schiele, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Alphonse Mucha, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Frida Kahlo, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Diego Rivera, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Salvador Dali, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Pablo Picasso, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Henri Matisse, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Georgia O'Keeffe, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Edward Hopper, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Norman Rockwell, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Katsushika Hokusai, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Utagawa Hiroshige, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Dante Alighieri, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "William Shakespeare, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Edgar Allan Poe, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Mary Shelley, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Lord Byron, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Percy Bysshe Shelley, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "John Keats, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Emily Dickinson, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Walt Whitman, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Oscar Wilde, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Charles Baudelaire, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Arthur Rimbaud, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Murasaki Shikibu, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Matsuo Basho, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Li Bai, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Du Fu, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Rumi, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Hafez, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Omar Khayyam, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Sappho of Lesbos, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Homer, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Virgil, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Ovid, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Miguel de Cervantes, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    },
+    {
+      "value": "Fyodor Dostoevsky, an iconic historical painter, sculptor, poet, or writer",
+      "weight": 1.15,
+      "tags": [
+        "painterly",
+        "traditional",
+        "cozy",
+        "gothic"
+      ]
+    }
+  ],
+  "VIDEO_GAME_AND_FANTASY_HERO": [
+    {
+      "value": "Link, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Princess Zelda, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ganondorf, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Midna, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Mario, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Luigi, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Princess Peach, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Rosalina, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Bowser, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Samus Aran, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kirby, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Meta Knight, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Fox McCloud, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Falco Lombardi, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Captain Falcon, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Pikachu, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Mewtwo, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Red the Pokemon Trainer, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Marth, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ike, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Lucina, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Byleth, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Shulk, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Chrono, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Marle, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Lucca, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Frog of Guardia, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Magus, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Cloud Strife, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Tifa Lockhart, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Aerith Gainsborough, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sephiroth, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Vivi Ornitier, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Terra Branford, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kefka Palazzo, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Squall Leonhart, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Yuna, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Tidus, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Noctis Lucis Caelum, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sora of Kingdom Hearts, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Riku, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kairi, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "2B, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "9S, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "A2, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Dante of Devil May Cry, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Vergil, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Bayonetta, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ryu, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Chun-Li, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ken Masters, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Akuma, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Mega Man, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Zero, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Alucard, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Simon Belmont, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Richter Belmont, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Solid Snake, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Big Boss, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Raiden, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Arthur Morgan, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "John Marston, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sadie Adler, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Nathan Drake, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Elena Fisher, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Joel Miller, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ellie Williams, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Aloy, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Kratos, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Atreus, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jin Sakai, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Geralt of Rivia, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Yennefer of Vengerberg, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ciri, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Triss Merigold, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Commander Shepard, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Garrus Vakarian, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Tali'Zorah, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Liara T'Soni, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Master Chief, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Cortana, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Doom Slayer, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Gordon Freeman, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Alyx Vance, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Chell, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Booker DeWitt, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Elizabeth Comstock, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jack of Rapture, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "The Tarnished, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Malenia, Blade of Miquella, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ranni the Witch, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Blaidd the Half-Wolf, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Solaire of Astora, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Artorias the Abysswalker, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "The Hunter of Yharnam, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "The Knight of Hallownest, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Hornet, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Zagreus, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Melinoe, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Drizzt Do'Urden, an iconic video game or high-fantasy adventure character",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "scifi",
+        "anime",
+        "cinematic"
+      ]
+    }
   ]
 }
