@@ -5,7 +5,7 @@ use regex::Regex;
 use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 
 const VALID_MODIFIERS: [&str; 5] = ["plural", "article", "cap", "upper", "lower"];
-const REQUIRED_STARTS: [&str; 4] = ["PROMPT_SIMPLE", "PROMPT_SHORT", "PROMPT_MEDIUM", "PROMPT_LONG", "PROMPT_MAX"];
+const REQUIRED_STARTS: [&str; 5] = ["PROMPT_SIMPLE", "PROMPT_SHORT", "PROMPT_MEDIUM", "PROMPT_LONG", "PROMPT_MAX"];
 
 pub fn find_terminating_rules(engine: &PromptEngine, rule_re: &Regex) -> HashSet<String> {
     let mut terminating: HashSet<String> = HashSet::new();
