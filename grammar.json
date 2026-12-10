@@ -16217,6 +16217,14 @@
     {
       "pattern": "{CENTURY_HISTORICAL_FIGURES}",
       "weight": 0.14
+    },
+    {
+      "pattern": "{PHILOSOPHERS_AND_MYSTICS}",
+      "weight": 0.12
+    },
+    {
+      "pattern": "{MUSICIANS_AND_STAGE_LEGENDS}",
+      "weight": 0.12
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [

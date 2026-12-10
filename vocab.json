@@ -234899,6 +234899,306 @@
         "cinematic",
         "traditional"
       ]
+    },
+    {
+      "value": "Beatrice Portinari, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Gawain of Orkney, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Tristan of Lyonesse, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Scheherazade of Baghdad, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Sinbad of Basra, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Ali Baba of Persia, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "D'Artagnan of Gascony, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Athos Comte de la Fere, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Edmond Dantes, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Jean Valjean, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Cosette Fauchelevent, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Esmeralda of Paris, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Phileas Fogg, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Captain Nemo, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Aouda, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Professor Lidenbrock, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Elizabeth Bennet, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Fitzwilliam Darcy, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Jane Eyre, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Heathcliff, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Jay Gatsby, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Daisy Buchanan, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Don Quixote de la Mancha, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Sancho Panza, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Odysseus of Ithaca, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Penelope of Ithaca, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Atalanta of Arcadia, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Orpheus of Thrace, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Beowulf of Geatland, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Grendel of the Mere, a timeless literary or mythic protagonist",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "painterly",
+        "retro",
+        "ornate"
+      ]
     }
   ],
   "COMIC_AND_PULP_HERO": [
@@ -263286,6 +263586,1110 @@
         "art_deco",
         "retro",
         "painterly"
+      ]
+    }
+  ],
+  "PHILOSOPHERS_AND_MYSTICS": [
+    {
+      "value": "Heraclitus of Ephesus, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Parmenides, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Pythagoras of Samos, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Democritus, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Epicurus, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Zeno of Citium, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Plotinus, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Hypatia of Alexandria, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Boethius, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Avicenna, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Averroes, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Al-Ghazali, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Maimonides, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Rumi, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Hafez, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Nagarjuna, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Adi Shankara, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Dogen Zenji, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Ikkyu Sojun, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Zhu Xi, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Wang Yangming, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Baruch Spinoza, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Gottfried Leibniz, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Arthur Schopenhauer, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Friedrich Nietzsche, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Soren Kierkegaard, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Henri Bergson, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Hannah Arendt, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Simone de Beauvoir, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Albert Camus, a classic philosopher, mystic, or contemplative scholar",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "traditional",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Paracelsus, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Nicolas Flamel, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "John Dee, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Edward Kelley, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Cornelius Agrippa, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Giordano Bruno, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Athanasius Kircher, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Nostradamus, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Count of St. Germain, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Emanuel Swedenborg, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Hildegard von Bingen, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Jakob Bohme, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Robert Fludd, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Michael Maier, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Basil Valentine, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Hermes Trismegistus, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Apollonius of Tyana, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Zosimos of Panopolis, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Geber (Jabir ibn Hayyan), a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "Maria Prophetissa, a Renaissance alchemist, Hermetic scholar, or visionary",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    }
+  ],
+  "MUSICIANS_AND_STAGE_LEGENDS": [
+    {
+      "value": "Niccolo Paganini, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Franz Liszt, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Clara Schumann, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sergei Rachmaninoff, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Maria Callas, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Enrico Caruso, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Anna Pavlova, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Vaslav Nijinsky, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Isadora Duncan, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Marcel Marceau, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Sarah Bernhardt, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Eleonora Duse, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Edmund Kean, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jenny Lind, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Nellie Melba, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Artur Rubinstein, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Vladimir Horowitz, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Glenn Gould, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Pablo Casals, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jacqueline du Pre, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Yehudi Menuhin, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Jascha Heifetz, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Andres Segovia, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ravi Shankar, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ali Akbar Khan, a legendary classical virtuoso, opera diva, or stage performer",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "cozy",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Robert Johnson, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Muddy Waters, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Howlin' Wolf, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "B.B. King, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Sister Rosetta Tharpe, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Mahalia Jackson, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Duke Ellington, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Count Basie, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Thelonious Monk, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Charles Mingus, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Charlie Parker, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Dizzy Gillespie, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "John Coltrane, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Miles Davis, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Chet Baker, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Nina Simone, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Billie Holiday, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Ella Fitzgerald, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Sarah Vaughan, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Etta James, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Ray Charles, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Sam Cooke, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Otis Redding, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Marvin Gaye, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Aretha Franklin, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Jimi Hendrix, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Janis Joplin, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Jim Morrison, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Bob Marley, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Fela Kuti, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Miriam Makeba, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Celia Cruz, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Astor Piazzolla, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Edith Piaf, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
+      ]
+    },
+    {
+      "value": "Jacques Brel, an iconic blues, jazz, soul, or world-music legend",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "noir",
+        "analog_photo",
+        "moody"
       ]
     }
   ]
