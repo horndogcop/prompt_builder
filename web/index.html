@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptGen — WebAssembly Playground, Downloads & Guide</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --panel: #171b24;
+      --panel-alt: #1e2430;
+      --border: #2a3142;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-hover: #79c0ff;
+      --green: #3fb950;
+      --gold: #d29922;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 1.25rem;
+    }
+    code, pre, .mono, .prompt-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1.1rem;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.85rem;
+      gap: 0.75rem;
+    }
+    h1 { margin: 0; font-size: 1.5rem; color: var(--accent); }
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+    .tab-btn {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.45rem 0.9rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #0b0e14;
+      border-color: var(--accent);
+    }
+    .badge {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: var(--green);
+    }
+    .section { display: none; }
+    .section.active { display: grid; gap: 1rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 1rem;
+    }
+    @media (max-width: 840px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+    input[type="text"], input[type="number"], select {
+      width: 100%;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.5rem 0.65rem;
+      font-family: inherit;
+      font-size: 0.88rem;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--accent); }
+    .row { display: flex; gap: 0.5rem; align-items: center; }
+    .checks { display: flex; flex-wrap: wrap; gap: 0.85rem; font-size: 0.85rem; }
+    .checks label { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--text); margin: 0; cursor: pointer; }
+    button.primary {
+      background: var(--accent);
+      color: #0b0e14;
+      border: none;
+      border-radius: 6px;
+      padding: 0.65rem 1rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    button.primary:hover { background: var(--accent-hover); }
+    button.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.65rem 1rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    button.secondary:hover { border-color: var(--accent); }
+    .prompt-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.15rem;
+      min-height: 220px;
+      font-size: 1rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .meta span strong { color: var(--gold); }
+    .history-item {
+      border-top: 1px solid var(--border);
+      padding-top: 0.65rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .history-item:hover { color: var(--text); }
+
+    /* Downloads Grid */
+    .dl-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 0.85rem;
+    }
+    .dl-item {
+      background: var(--panel-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .dl-item a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+      word-break: break-all;
+    }
+    .dl-item a:hover { text-decoration: underline; }
+    .dl-meta { font-size: 0.78rem; color: var(--muted); }
+
+    /* Rendered README Markdown */
+    .markdown-body h1, .markdown-body h2, .markdown-body h3 {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+      margin-top: 1.4rem;
+      color: var(--text);
+    }
+    .markdown-body a { color: var(--accent); }
+    .markdown-body pre {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.85rem;
+      overflow-x: auto;
+    }
+    .markdown-body code {
+      background: var(--bg);
+      padding: 0.15rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.88em;
+    }
+    .markdown-body pre code { background: transparent; padding: 0; }
+    .markdown-body table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.85rem 0;
+      font-size: 0.9rem;
+    }
+    .markdown-body th, .markdown-body td {
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.65rem;
+      text-align: left;
+    }
+    .markdown-body th { background: var(--panel-alt); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>PromptGen</h1>
+        <div style="font-size: 0.84rem; color: var(--muted);">
+          7,335+ themes · 20,750+ vocabulary phrases · WebAssembly Playground & Releases
+        </div>
+      </div>
+      <div class="nav-tabs">
+        <button class="tab-btn active" data-tab="playground">Playground</button>
+        <button class="tab-btn" data-tab="downloads">Download Binaries</button>
+        <button class="tab-btn" data-tab="guide">User Guide (README)</button>
+        <span class="badge mono" id="statusBadge">Loading Wasm…</span>
+      </div>
+    </header>
+
+    <!-- TAB 1: WASM PLAYGROUND -->
+    <section id="tab-playground" class="section active">
+      <div class="grid">
+        <div class="card">
+          <div>
+            <label for="themeSearch">Filter Themes</label>
+            <input type="text" id="themeSearch" placeholder="Search (e.g. cyberpunk, pulp, cutaway, witch)…" />
+          </div>
+
+          <div>
+            <label for="primaryTheme">Primary Theme</label>
+            <select id="primaryTheme">
+              <option value="random">random (Any Theme)</option>
+              <option value="random:2" selected>random:2 (Dual Theme Mashup)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="secondaryTheme">Secondary Theme (Optional Blend)</label>
+            <select id="secondaryTheme">
+              <option value="">None (Single Primary Theme)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="blendRatio">Primary vs. Secondary Ratio: <strong id="ratioLabel">70% / 30%</strong></label>
+            <input type="range" id="blendRatio" min="10" max="90" step="5" value="70" />
+          </div>
+
+          <div class="row">
+            <div style="flex: 1;">
+              <label for="lengthTier">Length Tier</label>
+              <select id="lengthTier">
+                <option value="short">short</option>
+                <option value="medium">medium</option>
+                <option value="long" selected>long</option>
+                <option value="max">max</option>
+              </select>
+            </div>
+            <div style="flex: 1;">
+              <label for="seedInput">Seed (0 = Random)</label>
+              <input type="number" id="seedInput" value="0" min="0" />
+            </div>
+          </div>
+
+          <div>
+            <label for="excludeTags">Exclude Tags (comma-separated)</label>
+            <input type="text" id="excludeTags" placeholder="e.g. horror, modern, 3d" />
+          </div>
+
+          <div class="checks">
+            <label><input type="checkbox" id="groupOnly" /> Group scenes only</label>
+            <label><input type="checkbox" id="excludeArtists" /> Hide artist names</label>
+          </div>
+
+          <div class="row">
+            <button id="rollBtn" class="primary" style="flex: 2;" disabled>Generate Prompt (Space)</button>
+            <button id="copyBtn" class="secondary" style="flex: 1;" disabled>Copy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="meta" id="metaBar">
+            <span>Theme: <strong>—</strong></span>
+            <span>Words: <strong>0</strong></span>
+            <span>Seed: <strong>—</strong></span>
+          </div>
+          <div class="prompt-box" id="promptOutput">Initializing compressed Wasm dataset…</div>
+          <div id="historyBox" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: DOWNLOAD BINARIES -->
+    <section id="tab-downloads" class="section">
+      <div class="card">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem;">
+          <div>
+            <h2 style="margin: 0; font-size: 1.2rem;">Release Downloads (<span id="releaseTagLabel">Latest</span>)</h2>
+            <div style="font-size: 0.85rem; color: var(--muted);">
+              Standalone binaries include the entire compressed dataset built in—no external files required.
+            </div>
+          </div>
+          <a id="githubReleaseLink" href="https://github.com" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600;">
+            View on GitHub Releases ↗
+          </a>
+        </div>
+        <div class="dl-grid" id="downloadsGrid">
+          <div class="dl-item">Loading release assets…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: USER GUIDE (README) -->
+    <section id="tab-guide" class="section">
+      <div class="card markdown-body" id="readmeContainer">
+        Loading User Guide…
+      </div>
+    </section>
+  </div>
+
+  <script src="https://jsdelivr.net"></script>
+  <script type="module">
+    import init, { list_wasm_themes, generate_wasm_prompt } from "./pkg/promptgen_core.js";
+
+    // Tab navigation
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".section").forEach(s => s.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(`tab-${btn.dataset.tab}`).classList.add("active");
+      });
+    });
+
+    const statusBadge = document.getElementById("statusBadge");
+    const themeSearch = document.getElementById("themeSearch");
+    const primaryTheme = document.getElementById("primaryTheme");
+    const secondaryTheme = document.getElementById("secondaryTheme");
+    const blendRatio = document.getElementById("blendRatio");
+    const ratioLabel = document.getElementById("ratioLabel");
+    const lengthTier = document.getElementById("lengthTier");
+    const seedInput = document.getElementById("seedInput");
+    const excludeTags = document.getElementById("excludeTags");
+    const groupOnly = document.getElementById("groupOnly");
+    const excludeArtists = document.getElementById("excludeArtists");
+    const rollBtn = document.getElementById("rollBtn");
+    const copyBtn = document.getElementById("copyBtn");
+    const promptOutput = document.getElementById("promptOutput");
+    const metaBar = document.getElementById("metaBar");
+    const historyBox = document.getElementById("historyBox");
+
+    let allThemes = [];
+    const history = [];
+
+    function populateThemeSelects(filter = "") {
+      const q = filter.trim().toLowerCase();
+      const filtered = q ? allThemes.filter(t => t.includes(q)) : allThemes;
+
+      const curPrim = primaryTheme.value;
+      const curSec = secondaryTheme.value;
+
+      primaryTheme.innerHTML = `
+        <option value="random">random (Any Theme)</option>
+        <option value="random:2">random:2 (Dual Theme Mashup)</option>
+      `;
+      secondaryTheme.innerHTML = `<option value="">None (Single Primary Theme)</option>`;
+
+      for (const name of filtered) {
+        const opt1 = document.createElement("option");
+        opt1.value = name;
+        opt1.textContent = name;
+        primaryTheme.appendChild(opt1);
+
+        const opt2 = document.createElement("option");
+        opt2.value = name;
+        opt2.textContent = name;
+        secondaryTheme.appendChild(opt2);
+      }
+
+      if ([...primaryTheme.options].some(o => o.value === curPrim)) primaryTheme.value = curPrim;
+      if ([...secondaryTheme.options].some(o => o.value === curSec)) secondaryTheme.value = curSec;
+    }
+
+    function buildThemeSpec() {
+      const p = primaryTheme.value;
+      const s = secondaryTheme.value;
+      if (!s || p === "random" || p === "random:2") return p;
+      const pWeight = (Number(blendRatio.value) / 100).toFixed(2);
+      const sWeight = ((100 - Number(blendRatio.value)) / 100).toFixed(2);
+      return `${p}:${pWeight}+${s}:${sWeight}`;
+    }
+
+    function roll() {
+      const userSeed = Number(seedInput.value);
+      const seed = userSeed > 0 ? BigInt(userSeed) : BigInt(Math.floor(Math.random() * Number.MAX_SAFE_INTEGER));
+      const spec = buildThemeSpec();
+
+      try {
+        const rawJson = generate_wasm_prompt(
+          spec,
+          lengthTier.value,
+          seed,
+          groupOnly.checked,
+          excludeArtists.checked,
+          excludeTags.value
+        );
+        const data = JSON.parse(rawJson);
+        promptOutput.textContent = data.prompt;
+        const themeSummary = (data.themes || []).map(([n, w]) => `${n} (${Math.round(w * 100)}%)`).join(" + ");
+        metaBar.innerHTML = `
+          <span>Theme: <strong>${themeSummary || spec}</strong></span>
+          <span>Words: <strong>${data.word_count}</strong></span>
+          <span>Seed: <strong>${data.seed}</strong></span>
+        `;
+
+        history.unshift(data);
+        if (history.length > 5) history.pop();
+        historyBox.innerHTML = history.slice(1).map((item, idx) => `
+          <div class="history-item mono" data-idx="${idx + 1}">
+            <strong>[${item.word_count}w · seed ${item.seed}]</strong> ${item.prompt.slice(0, 140)}…
+          </div>
+        `).join("");
+      } catch (err) {
+        promptOutput.textContent = `Error: ${err}`;
+      }
+    }
+
+    blendRatio.addEventListener("input", () => {
+      const v = Number(blendRatio.value);
+      ratioLabel.textContent = `${v}% / ${100 - v}%`;
+    });
+
+    themeSearch.addEventListener("input", () => populateThemeSelects(themeSearch.value));
+    rollBtn.addEventListener("click", roll);
+    copyBtn.addEventListener("click", async () => {
+      await navigator.clipboard.writeText(promptOutput.textContent);
+      copyBtn.textContent = "Copied!";
+      setTimeout(() => (copyBtn.textContent = "Copy"), 1200);
+    });
+
+    historyBox.addEventListener("click", (e) => {
+      const row = e.target.closest(".history-item");
+      if (!row) return;
+      const item = history[Number(row.dataset.idx)];
+      if (item) {
+        promptOutput.textContent = item.prompt;
+        seedInput.value = item.seed;
+      }
+    });
+
+    window.addEventListener("keydown", (e) => {
+      if (e.code === "Space" && !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) {
+        e.preventDefault();
+        roll();
+      }
+    });
+
+    function classifyAsset(name) {
+      if (name.includes("termux")) return "Android (Termux .deb)";
+      if (name.endsWith(".deb")) return "Debian / Ubuntu (.deb)";
+      if (name.endsWith(".rpm")) return "Fedora / RHEL (.rpm)";
+      if (name.includes("apple-darwin")) return "macOS Binary (.tar.gz)";
+      if (name.includes("windows")) return "Windows Binary (.zip)";
+      if (name.includes("linux-android")) return "Android Native Binary (.tar.gz)";
+      if (name.includes("linux-gnu")) return "Linux Portable Binary (.tar.gz)";
+      if (name.includes("wasm")) return "WebAssembly Module";
+      if (name.includes("completions") || name.endsWith(".1")) return "Shell Completions & Man Page";
+      return "Release Asset";
+    }
+
+    async function loadDownloads() {
+      const grid = document.getElementById("downloadsGrid");
+      const tagLabel = document.getElementById("releaseTagLabel");
+      const ghLink = document.getElementById("githubReleaseLink");
+
+      try {
+        const res = await fetch("./release-manifest.json");
+        if (!res.ok) throw new Error("No manifest");
+        const manifest = await res.json();
+        tagLabel.textContent = manifest.tag || "Latest";
+        if (manifest.release_url) ghLink.href = manifest.release_url;
+
+        grid.innerHTML = (manifest.assets || []).map(a => `
+          <div class="dl-item">
+            <div class="dl-meta">${classifyAsset(a.name)}</div>
+            <a class="mono" href="${a.url}">${a.name}</a>
+            <div class="dl-meta">${a.size ? (a.size / (1024 * 1024)).toFixed(2) + " MB" : ""}</div>
+          </div>
+        `).join("");
+      } catch {
+        // Fallback: infer owner/repo from *.github.io URL and query GitHub Releases API
+        const host = window.location.hostname;
+        const pathParts = window.location.pathname.split("/").filter(Boolean);
+        if (host.endsWith(".github.io") && pathParts.length > 0) {
+          const owner = host.split(".")[0];
+          const repo = pathParts[0];
+          ghLink.href = `https://github.com{owner}/${repo}/releases/latest`;
+          try {
+            const apiRes = await fetch(`https://github.com{owner}/${repo}/releases/latest`);
+            const rel = await apiRes.json();
+            tagLabel.textContent = rel.tag_name || "Latest";
+            grid.innerHTML = (rel.assets || []).map(a => `
+              <div class="dl-item">
+                <div class="dl-meta">${classifyAsset(a.name)}</div>
+                <a class="mono" href="${a.browser_download_url}">${a.name}</a>
+                <div class="dl-meta">${(a.size / (1024 * 1024)).toFixed(2)} MB</div>
+              </div>
+            `).join("");
+            return;
+          } catch {}
+        }
+        grid.innerHTML = `<div class="dl-item">Visit <a href="${ghLink.href}">GitHub Releases</a> to download pre-built packages.</div>`;
+      }
+    }
+
+    async function loadReadme() {
+      const container = document.getElementById("readmeContainer");
+      try {
+        const res = await fetch("./README.md");
+        if (!res.ok) throw new Error("Missing README.md");
+        const md = await res.text();
+        if (window.marked) {
+          container.innerHTML = window.marked.parse(md);
+        } else {
+          container.innerHTML = `<pre>${md.replace(/</g, "&lt;")}</pre>`;
+        }
+      } catch {
+        container.textContent = "README.md could not be loaded.";
+      }
+    }
+
+    async function bootstrap() {
+      loadDownloads();
+      loadReadme();
+      await init();
+      allThemes = JSON.parse(list_wasm_themes());
+      populateThemeSelects();
+      statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes)`;
+      rollBtn.disabled = false;
+      copyBtn.disabled = false;
+      roll();
+    }
+
+    bootstrap();
+  </script>
+</body>
+</html>
