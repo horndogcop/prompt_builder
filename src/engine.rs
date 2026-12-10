@@ -401,6 +401,7 @@ impl PromptEngine {
         rng: &mut R,
     ) -> Result<String> {
         let start_rule = match length.to_lowercase().as_str() {
+            "simple" => "PROMPT_SIMPLE",
             "short" => "PROMPT_SHORT",
             "medium" => "PROMPT_MEDIUM",
             "long" => "PROMPT_LONG",

@@ -70,7 +70,7 @@ pub struct TuiApp<'a> {
     primary_idx: usize,
     secondary_idx: usize,
     primary_ratio: f64,
-    lengths: [&'static str; 4],
+    lengths: [&'static str; 5],
     length_idx: usize,
     group_only: bool,
     exclude_artists: bool,

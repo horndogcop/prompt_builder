@@ -120,7 +120,7 @@ The TUI automatically adapts between **side-by-side landscape** and **stacked po
 | `+` / `-` | Adjust primary vs. secondary theme blend ratio in 10% steps |
 | `/` / `\` | Search Primary Theme (`/`) or Secondary Theme (`\`) by keyword |
 | `W` | Save current Primary + Secondary blend as a new custom theme in `themes.json` |
-| `m` | Cycle prompt length (`SHORT` → `MEDIUM` → `LONG` → `MAX`) |
+| `m` | Cycle prompt length (`SIMPLE` → `SHORT` → `MEDIUM` → `LONG` → `MAX`) |
 | `g` / `a` | Toggle group scenes only / Hide named artists |
 | `s` / `c` | Save to `favorites.txt` & `favorites.jsonl` / Copy to clipboard |
 | `?` / `q` | Toggle shortcut help / Quit |
@@ -134,7 +134,7 @@ The TUI automatically adapts between **side-by-side landscape** and **stacked po
 
 | Flag | Default | Description |
 | :--- | :--- | :--- |
-| `--length` | `medium` | Detail tier: `short`, `medium`, `long`, or `max` |
+| `--length` | `simple` | Detail tier: `simple` (concise description), `short`, `medium`, `long`, or `max` |
 | `--theme` | Random | Theme name, `random`, `random:N`, or weighted blend (`a:0.7+b:0.3`) |
 | `--list-themes` | Off | Print all available theme names and exit |
 | `--group-only` | Off | Restrict to multi-person, crowd, or ensemble scenes |

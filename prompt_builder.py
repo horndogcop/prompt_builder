@@ -304,6 +304,7 @@ class PromptBuilder:
 
   def _resolve_start_symbol(self, length: str, grammar: Dict[str, Any]) -> str:
     length_map = {
+        "simple": "PROMPT_SIMPLE",
         "short": "PROMPT_SHORT",
         "medium": "PROMPT_MEDIUM",
         "long": "PROMPT_LONG",
@@ -673,8 +674,8 @@ def main():
   )
   parser.add_argument(
       "--length",
-      choices=["short", "medium", "long", "max"],
-      default="medium",
+      choices=["simple", "short", "medium", "long", "max"],
+      default="simple",
       help=(
           "Target prompt length tier ('max' expands past 60 words when"
           " possible)."

@@ -207,7 +207,7 @@ fn main() -> Result<()> {
     let t_path = resolve_config_path(cli.themes, "themes.json", cli.embedded);
 
     let cmd = cli.command.unwrap_or(Commands::Generate {
-        length: "medium".to_string(),
+        length: "simple".to_string(),
         theme: None,
         list_themes: false,
         group_only: false,

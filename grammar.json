@@ -16758,5 +16758,27 @@
       "pattern": "Overlooking {BIOME_AND_GEOGRAPHIC_MARVEL}, <CAST_AND_ARCHETYPE> dressed in {COSTUME_AND_ARMOR_CRAFT} is {CHARACTER_REACTION}, surrounded by {FLORA_AND_BOTANICAL_SPECIMEN}.",
       "weight": 0.5
     }
+  ],
+  "PROMPT_SIMPLE": [
+    {
+      "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> inside {SETTING.article}, {LIGHTING_SIGNATURE}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {SUBJECT.article} in {SETTING.article} during {TIME_OF_DAY}, {LIGHTING_SIGNATURE}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CURATED_ARTIFACT_ITEM> inside {MICRO_SETTING}, {LIGHTING_SIGNATURE}.",
+      "weight": 0.2
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <FRANCHISE_SAME_UNIVERSE_GROUP> in {SETTING.article}, {LIGHTING_SIGNATURE}.",
+      "weight": 0.15
+    },
+    {
+      "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap} of {REGIONAL_ARCHITECTURE} amidst {BIOME_AND_GEOGRAPHIC_MARVEL}, {LIGHTING_SIGNATURE}.",
+      "weight": 0.15
+    }
   ]
 }

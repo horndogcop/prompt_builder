@@ -38,7 +38,7 @@ class SlotInstance:
 
 
 class PromptTUI:
-    LENGTHS = ["short", "medium", "long", "max"]
+    LENGTHS = ["simple", "short", "medium", "long", "max"]
 
     def __init__(
         self,
@@ -970,7 +970,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--length",
-        choices=["short", "medium", "long", "max"],
+        choices=["simple", "short", "medium", "long", "max"],
         default="long",
         help="Initial prompt length tier (default: long).",
     )
