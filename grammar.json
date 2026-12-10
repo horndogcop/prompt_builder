@@ -16309,6 +16309,14 @@
     {
       "pattern": "{MUSICIANS_AND_STAGE_LEGENDS}",
       "weight": 0.0455
+    },
+    {
+      "pattern": "{SPORTS_AND_OLYMPIAN_LEGENDS}",
+      "weight": 0.05
+    },
+    {
+      "pattern": "{CHEF_AND_CULINARY_MASTERS}",
+      "weight": 0.05
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [
@@ -16526,131 +16534,155 @@
   "FRANCHISE_ENSEMBLE_CAST": [
     {
       "pattern": "{GROUP_ANIME_LEGENDS_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_ARTHURIAN_ROUND_TABLE}",
-      "weight": 0.0312
+      "weight": 0.0263
+    },
+    {
+      "pattern": "{GROUP_AVATAR_LAST_AIRBENDER}",
+      "weight": 0.0263
+    },
+    {
+      "pattern": "{GROUP_CLASSIC_ANIMATION_ALLSTARS}",
+      "weight": 0.0263
+    },
+    {
+      "pattern": "{GROUP_COSMIC_CYBER_TRIO}",
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_DC_HEROES_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_DICKENS_VICTORIAN_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
+    },
+    {
+      "pattern": "{GROUP_DOCTOR_WHO_TARDIS}",
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_DRAGON_BALL_Z_FIGHTERS}",
-      "weight": 0.0312
+      "weight": 0.0263
+    },
+    {
+      "pattern": "{GROUP_DUNE_ARRAKIS}",
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_EGYPTIAN_ENNEAD_DEITIES}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_FINAL_FANTASY_PARTY}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_GHIBLI_AND_MIYAZAKI_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_HISTORICAL_SUMMIT_LEADERS}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_HYRULE_ZELDA_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_JOURNEY_TO_THE_WEST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_MAGIC_SCHOOL_BUS_AND_90S_BOOKS}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_MARVEL_HEROES_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_MIDDLE_EARTH_FELLOWSHIP}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_NARNIA_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_NARUTO_SHINOBI_TEAM}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_NEVERLAND_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_NINETIES_CARTOON_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_NORSE_ASGARD_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_OLYMPUS_GODS_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_ONE_PIECE_STRAW_HATS}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_OZ_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_SCIFI_CREW_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_SHAKESPEARE_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_SHERLOCK_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_SHINTO_KAMI_PANTHEON}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_STAR_WARS_GALAXY}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_TEENAGE_MUTANT_NINJA_TURTLES}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_THREE_MUSKETEERS_AND_DUMAS}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_TRANSFORMERS_CYBERTRON}",
-      "weight": 0.0312
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_UNIVERSAL_CLASSIC_MONSTERS}",
-      "weight": 0.0312
+      "weight": 0.0263
+    },
+    {
+      "pattern": "{GROUP_WITCHER_CONTINENT}",
+      "weight": 0.0263
     },
     {
       "pattern": "{GROUP_WONDERLAND_CAST}",
-      "weight": 0.0312
+      "weight": 0.0263
     }
   ],
   "FRANCHISE_SAME_UNIVERSE_GROUP": [
