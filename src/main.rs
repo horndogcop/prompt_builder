@@ -83,6 +83,9 @@ enum Commands {
         clip: bool,
         #[arg(long)]
         quiet: bool,
+        /// Save the resolved --theme blend into themes.json under this custom name
+        #[arg(long)]
+        save_theme: Option<String>,
     },
     /// Launch the responsive landscape/portrait interactive TUI playground
     Tui {
@@ -196,6 +199,7 @@ fn main() -> Result<()> {
         color: "auto".to_string(),
         clip: false,
         quiet: false,
+        save_theme: None,
     });
 
     match cmd {
