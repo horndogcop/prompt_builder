@@ -36,10 +36,10 @@ impl PromptEngine {
     ) -> Result<Self> {
         let (mut base_grammar, mut base_vocab, mut themes): (GrammarMap, VocabMap, ThemeMap) =
             if grammar_path.is_none() && vocab_path.is_none() && themes_path.is_none() {
-                #[cfg(feature = "zstd")]
+                #[cfg(feature = "native")]
                 let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
                     .context("Decompressing embedded binary dataset")?;
-                #[cfg(all(not(feature = "zstd"), feature = "ruzstd"))]
+                #[cfg(all(not(feature = "native"), feature = "wasm"))]
                 let raw_bin = {
                     use std::io::Read;
                     let mut decoder = ruzstd::StreamingDecoder::new(EMBEDDED_DATA_ZST)

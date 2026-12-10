@@ -48,6 +48,9 @@ rust-build-arc:
 rust-test:
 	cargo test --release --features arc-str
 
+manpage:
+	python3 scripts/build_manpage.py README.md dist/man/promptgen.1
+
 rust-install:
 	cargo install --path .
 

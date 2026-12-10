@@ -4,7 +4,8 @@ mod model;
 mod tui;
 
 use anyhow::{bail, Result};
-use clap::{Parser, Subcommand};
+use clap::{CommandFactory, Parser, Subcommand};
+use clap_complete::{generate as gen_completions, Shell};
 use engine::PromptEngine;
 use model::GeneratedPrompt;
 use rand::prelude::*;
@@ -139,6 +140,11 @@ enum Commands {
         #[arg(long)]
         backup: bool,
     },
+    /// Generate shell completion script (bash, zsh, fish, powershell, elvish)
+    Completions {
+        #[arg(value_enum)]
+        shell: Shell,
+    },
 }
 
 fn resolve_config_path(flag: Option<PathBuf>, default_name: &str, force_embedded: bool) -> Option<PathBuf> {
@@ -200,6 +206,10 @@ fn main() -> Result<()> {
             backup,
         } => {
             run_merge(&target, &patch, dry_run, backup)?;
+        }
+        Commands::Completions { shell } => {
+            let mut cmd = Cli::command();
+            gen_completions(shell, &mut cmd, "promptgen", &mut io::stdout());
         }
         Commands::Lint { strict, color } => {
             let engine = PromptEngine::load(g_path.as_deref(), v_path.as_deref(), t_path.as_deref(), 0.55)?;

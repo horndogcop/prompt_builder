@@ -16,7 +16,7 @@ required-features = ["native"]
 
 [features]
 default = ["native"]
-native = ["dep:clap", "dep:crossterm", "dep:ratatui", "dep:rayon", "dep:zstd"]
+native = ["dep:clap", "dep:clap_complete", "dep:crossterm", "dep:ratatui", "dep:rayon", "dep:zstd"]
 arc-str = ["serde/rc"]
 wasm = ["dep:wasm-bindgen", "dep:ruzstd", "getrandom/js"]
 
@@ -30,6 +30,7 @@ serde_json = "1.0"
 
 # Native-only CLI, TUI, parallel & C-zstd dependencies
 clap = { version = "4.5", features = ["derive"], optional = true }
+clap_complete = { version = "4.5", optional = true }
 crossterm = { version = "0.28", optional = true }
 ratatui = { version = "0.29", optional = true }
 rayon = { version = "1.10", optional = true }
@@ -51,3 +52,26 @@ opt-level = 3
 lto = true
 codegen-units = 1
 strip = true
+
+[package.metadata.deb]
+maintainer = "PromptGen Contributors"
+copyright = "2026, PromptGen Contributors"
+extended-description = "Creative image prompt builder and responsive terminal playground with 7,300+ themes, 20,750+ vocabulary phrases, and multi-genre book cover & cutaway modes."
+section = "graphics"
+priority = "optional"
+assets = [
+    ["target/release/promptgen", "usr/bin/", "755"],
+    ["dist/man/promptgen.1", "usr/share/man/man1/", "644"],
+    ["dist/completions/promptgen.bash", "usr/share/bash-completion/completions/promptgen", "644"],
+    ["dist/completions/_promptgen", "usr/share/zsh/vendor-completions/_promptgen", "644"],
+    ["dist/completions/promptgen.fish", "usr/share/fish/vendor_completions.d/promptgen.fish", "644"],
+]
+
+[package.metadata.generate-rpm]
+assets = [
+    { source = "target/release/promptgen", dest = "/usr/bin/promptgen", mode = "755" },
+    { source = "dist/man/promptgen.1", dest = "/usr/share/man/man1/promptgen.1", mode = "644" },
+    { source = "dist/completions/promptgen.bash", dest = "/usr/share/bash-completion/completions/promptgen", mode = "644" },
+    { source = "dist/completions/_promptgen", dest = "/usr/share/zsh/site-functions/_promptgen", mode = "644" },
+    { source = "dist/completions/promptgen.fish", dest = "/usr/share/fish/vendor_completions.d/promptgen.fish", mode = "644" },
+]

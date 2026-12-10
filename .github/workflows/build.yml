@@ -194,3 +194,61 @@ jobs:
           path: |
             target/${{ matrix.target }}/release/*.wasm
             pkg/
+
+  package-linux:
+    name: Linux Packages (.deb & .rpm - ${{ matrix.arch }})
+    needs: build-desktop
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            rpm_arch: x86_64
+            target: x86_64-unknown-linux-gnu
+          - arch: arm64
+            rpm_arch: aarch64
+            target: aarch64-unknown-linux-gnu
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Download Built Binaries
+        uses: actions/download-artifact@v4
+        with:
+          path: downloaded-artifacts
+
+      - name: Stage Binary, Shell Completions & Man Page
+        run: |
+          mkdir -p target/release dist/completions dist/man
+          cp downloaded-artifacts/promptgen-x86_64-unknown-linux-gnu/promptgen target/release/promptgen-host
+          chmod +x target/release/promptgen-host
+
+          ./target/release/promptgen-host completions bash > dist/completions/promptgen.bash
+          ./target/release/promptgen-host completions zsh > dist/completions/_promptgen
+          ./target/release/promptgen-host completions fish > dist/completions/promptgen.fish
+          python3 scripts/build_manpage.py README.md dist/man/promptgen.1
+
+          cp downloaded-artifacts/promptgen-${{ matrix.target }}/promptgen target/release/promptgen
+          chmod +x target/release/promptgen
+
+      - name: Install cargo-deb & cargo-generate-rpm
+        run: cargo install cargo-deb cargo-generate-rpm
+
+      - name: Build .deb Package
+        run: cargo deb --no-build --target ${{ matrix.target }} --deb-version 0.1.0 -o dist/promptgen_0.1.0_${{ matrix.arch }}.deb
+
+      - name: Build .rpm Package
+        run: cargo generate-rpm --arch ${{ matrix.rpm_arch }} -o dist/promptgen-0.1.0-1.${{ matrix.rpm_arch }}.rpm
+
+      - name: Upload Linux Packages & Completions
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-packages-${{ matrix.arch }}
+          path: |
+            dist/*.deb
+            dist/*.rpm
+            dist/completions/
+            dist/man/
