@@ -2,6 +2,7 @@ import argparse
 from collections import Counter
 import copy
 import json
+import math
 import os
 from pathlib import Path
 import random
@@ -23,6 +24,7 @@ class PromptBuilder:
       vocab_path: str = "vocab.json",
       themes_path: str = "themes.json",
       seed: Optional[int] = None,
+      tag_balance: float = 0.55,
   ):
     self.base_grammar = self._load_json(grammar_path)
     self.base_vocab = self._load_json(vocab_path)
@@ -37,8 +39,20 @@ class PromptBuilder:
     )
     self.rng = random.Random(self.seed)
 
+    self.tag_balance = max(0.0, min(1.0, tag_balance))
     self._rule_pattern = re.compile(r"<([A-Z0-9_]+)>")
     self._slot_pattern = re.compile(r"\{([A-Z0-9_]+)((?:\.[a-z]+)*)\}")
+
+    self._tag_doc_freq: Counter = Counter()
+    for slot_entries in self.base_vocab.values():
+      for entry in slot_entries:
+        for t in entry.get("tags", []):
+          self._tag_doc_freq[t.strip().lower()] += 1
+    self._median_tag_freq = (
+        statistics.median(self._tag_doc_freq.values())
+        if self._tag_doc_freq
+        else 1.0
+    )
 
   @staticmethod
   def _load_json(path: str) -> Dict[str, Any]:
@@ -138,6 +152,13 @@ class PromptBuilder:
       if slot_name.endswith(ARTIST_SLOT_SUFFIXES):
         return True
     return False
+
+  def _idf_factor(self, tag: str) -> float:
+    if self.tag_balance <= 0 or tag not in self._tag_doc_freq:
+      return 1.0
+    freq = max(1, self._tag_doc_freq[tag])
+    ratio = self._median_tag_freq / freq
+    return math.pow(ratio, self.tag_balance)
 
   def _apply_themes(
       self,
@@ -252,6 +273,10 @@ class PromptBuilder:
         entry_tags = {t.strip().lower() for t in entry.get("tags", [])}
         if effective_excludes and (entry_tags & effective_excludes):
           continue
+
+        if entry_tags and self.tag_balance > 0:
+          avg_idf = sum(self._idf_factor(t) for t in entry_tags) / len(entry_tags)
+          entry["weight"] *= avg_idf
 
         matched_mults = [
             blended_multipliers[t]
