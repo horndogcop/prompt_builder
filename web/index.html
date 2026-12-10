@@ -76,6 +76,37 @@
     }
     .section { display: none; }
     .section.active { display: grid; gap: 1rem; }
+    .pill-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      align-items: center;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.65rem 0.9rem;
+    }
+    .pill-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-right: 0.25rem;
+    }
+    .preset-pill {
+      background: var(--panel-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.3rem 0.75rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .preset-pill:hover, .preset-pill.active {
+      border-color: var(--accent);
+      color: var(--accent-hover);
+      background: var(--bg);
+    }
     .grid {
       display: grid;
       grid-template-columns: 340px 1fr;
@@ -242,6 +273,17 @@
 
     <!-- TAB 1: WASM PLAYGROUND -->
     <section id="tab-playground" class="section active">
+      <div class="pill-bar" id="presetPillBar">
+        <span class="pill-label">Featured Presets:</span>
+        <button class="preset-pill" data-prim="nineties_saturday_morning_nineties_cel_anime_crossover" data-sec="" data-ratio="70" data-len="long">90s Saturday Morning</button>
+        <button class="preset-pill" data-prim="pulp_sff_paperback_cover" data-sec="space" data-ratio="65" data-len="long">Pulp SFF Cover</button>
+        <button class="preset-pill" data-prim="architectural_cutaway_blueprint" data-sec="isometric_dollhouse_cutaway" data-ratio="60" data-len="long">Architectural Cutaway</button>
+        <button class="preset-pill" data-prim="pantheon_of_gods_and_myths" data-sec="mythic_pantheon_clash_impasto_oil_canvas_panorama" data-ratio="60" data-len="long">Mythic Pantheon Clash</button>
+        <button class="preset-pill" data-prim="decade_1920s_jazz_age_nightlife_and_music" data-sec="art_deco" data-ratio="70" data-len="long">Roaring 1920s Jazz Age</button>
+        <button class="preset-pill" data-prim="cyberpunk" data-sec="feudal_japan" data-ratio="65" data-len="long">Cyberpunk × Feudal Japan</button>
+        <button class="preset-pill" data-prim="artifact_arcane_grimoire_vault_candlelit_vault_discovery" data-sec="" data-ratio="70" data-len="long">Arcane Grimoire Vault</button>
+        <button class="preset-pill" data-prim="cozy_village_mystery_cover" data-sec="childrens_storybook_characters" data-ratio="60" data-len="long">Cozy Village Mystery</button>
+      </div>
       <div class="grid">
         <div class="card">
           <div>
@@ -453,6 +495,35 @@
         promptOutput.textContent = `Error: ${err}`;
       }
     }
+
+    document.querySelectorAll(".preset-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll(".preset-pill").forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        themeSearch.value = "";
+        populateThemeSelects("");
+
+        const pVal = pill.dataset.prim;
+        const sVal = pill.dataset.sec || "";
+        const rVal = Number(pill.dataset.ratio || 70);
+        const lVal = pill.dataset.len || "long";
+
+        const findBestMatch = (target) => {
+          if (!target) return "";
+          if ([...primaryTheme.options].some(o => o.value === target)) return target;
+          const partial = [...primaryTheme.options].find(o => o.value.includes(target));
+          return partial ? partial.value : "random";
+        };
+
+        primaryTheme.value = findBestMatch(pVal);
+        secondaryTheme.value = sVal ? findBestMatch(sVal) : "";
+        blendRatio.value = rVal;
+        ratioLabel.textContent = `${rVal}% / ${100 - rVal}%`;
+        lengthTier.value = lVal;
+        seedInput.value = "0";
+        roll();
+      });
+    });
 
     blendRatio.addEventListener("input", () => {
       const v = Number(blendRatio.value);
