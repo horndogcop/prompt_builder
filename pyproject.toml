@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 license = { text = "Unlicense" }
 name = "prompt-builder"
-version = "0.4.0"
+version = "0.5.0"
 description = "Grammar-based natural-language image prompt generator and responsive curses TUI."
 readme = "README.md"
 requires-python = ">=3.9"
