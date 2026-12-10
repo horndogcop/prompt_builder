@@ -253263,5 +253263,1757 @@
         "whimsical"
       ]
     }
+  ],
+  "WORLD_GODS_AND_DEMONS": [
+    {
+      "value": "Perun, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Veles, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Mokosh, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Svarog, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Dazhbog, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Morana (Marzanna), a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Lada, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Stribog, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Chernobog, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Belobog, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Leshy, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Domovoi, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Rusalka, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Vodyanoy, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Zorya Utrennyaya, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Zorya Vechernyaya, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Svetovid, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Triglav, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Jarilo, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Kupala, a Slavic mythological god, forest spirit, or seasonal deity",
+      "weight": 1.15,
+      "tags": [
+        "fantasy",
+        "traditional",
+        "nature",
+        "moody"
+      ]
+    },
+    {
+      "value": "Olorun, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Obatala, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Shango, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Ogun, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Oshun, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Yemoja, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Eshu Elegbara, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Oya, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Orunmila, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Babalu-Aye, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Osanyin, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Aganju, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Olokun, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Mami Wata, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Nyame, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Asase Ya, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Tano, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Amma, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Nommo, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Nana Buluku, a Yoruba or West African deity and orisha",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "Viracocha, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Inti, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Mama Quilla, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Pachamama, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Illapa, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Supay, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Chasca, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Kon, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Itzamna, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Kukulkan, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Chaac, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ix Chel, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Huracan, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ah Puch, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Camazotz, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Hunahpu, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Xbalanque, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Coatlicue, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Mictlantecuhtli, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Mictecacihuatl, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Tonatiuh, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Chalchiuhtlicue, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ehecatl, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Xipe Totec, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Coyolxauhqui, a Mesoamerican or Andean deity",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "jungle",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "Ahura Mazda, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Mithra, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Anahita, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Verethragna, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Atar, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Ahriman (Angra Mainyu), a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Simurgh, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Zahhak, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Jamshid, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Fereydun, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Tiamat, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Apsu, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Nergal, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Ereshkigal, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Shamash, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Sin (Nanna), a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Ninurta, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Adad, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Pazuzu, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Humbaba, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Lamassu, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Gilgamesh of Uruk, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Enkidu, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Baal Hadad, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Anat, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Astarte, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Melqart, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Dagon, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Yam, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Mot, a Persian, Zoroastrian, or Mesopotamian deity or mythic being",
+      "weight": 1.15,
+      "tags": [
+        "ancient",
+        "desert",
+        "ornate",
+        "dark"
+      ]
+    },
+    {
+      "value": "Tangaroa, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Tane Mahuta, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Tu, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Rongo, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Tawhirimatea, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Hine-nui-te-po, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Papatuanuku, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Ranginui, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Kanaloa, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Kane, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Ku, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Lono, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Poliahu, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Kamapuaa, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Namaka, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "The Rainbow Serpent, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Baiame, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Bunjil, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Wandjina, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Altjira, a Polynesian, Maori, Hawaiian, or Aboriginal Australian ancestral deity",
+      "weight": 1.15,
+      "tags": [
+        "nature",
+        "underwater",
+        "traditional",
+        "sky"
+      ]
+    },
+    {
+      "value": "Jade Emperor, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Queen Mother of the West (Xiwangmu), an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Nuwa, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Fuxi, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Shennong, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Pangu, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Gonggong, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Zhurong, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Lei Gong, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Dian Mu, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Yanluo Wang, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Zhong Kui, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "The Eight Immortals, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Lu Dongbin, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "He Xiangu, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Dangun, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Hwanung, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Ungnyeo, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Jacheongbi, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Mago Halmi, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Bathala, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Mayari, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Apolaki, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tala, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Bakunawa, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Vajrapani, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Manjushri, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Tara, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Mahakala, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Yamantaka, an East Asian, Southeast Asian, or Himalayan deity or guardian spirit",
+      "weight": 1.15,
+      "tags": [
+        "traditional",
+        "ornate",
+        "fantasy",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "Asmodeus, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Beelzebub, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Belial, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Leviathan, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Mammon, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Astaroth, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Bael, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Paimon, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Stolas, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Buer, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Abaddon, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Azazel, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Samael, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Lilith, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Lucifer Morning Star, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Iblis, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Marid, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Ifrit, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Rakshasa, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Ravana, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Kumbhakarna, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Mahishasura, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Asura, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Mara, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Oni of Rashomon, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Shuten-doji, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Ibaraki-doji, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Otengu, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Baphomet, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "Krampus, a mythological demon, underworld lord, or supernatural fiend",
+      "weight": 1.15,
+      "tags": [
+        "horror",
+        "dark",
+        "gothic",
+        "volcanic"
+      ]
+    }
   ]
 }

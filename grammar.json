@@ -16085,6 +16085,10 @@
     {
       "pattern": "{NINETIES_KIDS_CHARACTERS}",
       "weight": 0.12
+    },
+    {
+      "pattern": "{WORLD_GODS_AND_DEMONS}",
+      "weight": 0.14
     }
   ],
   "POP_AND_CLASSIC_STILL_LIFE": [
