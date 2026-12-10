@@ -1,0 +1,11 @@
+# Merge multiple vocab expansion files into vocab.json at once
+python merge_json.py vocab.json part1.json part2.json part3.json
+
+# Merge new theme packs into themes.json
+python merge_json.py themes.json new_themes.json
+
+# Preview changes without writing to disk
+python merge_json.py vocab.json expansion.json --dry-run
+
+# Overwrite weights/rules of existing entries instead of keeping original values
+python merge_json.py vocab.json expansion.json --overwrite

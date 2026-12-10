@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-builder"
+version = "0.1.0"
+description = "Grammar-based natural-language image prompt generator and responsive curses TUI."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+windows = ["windows-curses>=2.3.3; platform_system == 'Windows'"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+promptgen-py = "prompt_builder:main"
+promptgen-tui = "tui_playground:main"
+promptgen-lint = "lint_config:main"
+promptgen-audit = "audit_coverage:main"
+promptgen-merge = "merge_json:main"
+
+[tool.setuptools]
+py-modules = [
+    "prompt_builder",
+    "tui_playground",
+    "lint_config",
+    "audit_coverage",
+    "merge_json",
+]

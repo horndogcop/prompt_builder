@@ -1,0 +1,2042 @@
+{
+  "PROMPT_SHORT": [
+    {
+      "pattern": "<MEDIUM_INTRO> <SCENE_COMPACT>.",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<SCENE_COMPACT>, <COMPOSITION_CLAUSE>.",
+      "weight": 0.14
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <SCENE_COMPACT>.",
+      "weight": 0.12
+    },
+    {
+      "pattern": "{SHOT_TYPE.article.cap} of <SUBJECT_GROUP>, rendered as <MEDIUM_INLINE>.",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<SPATIAL_ANCHOR>, <SCENE_COMPACT>.",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<OBJECT_LEAD>, <SCENE_COMPACT>.",
+      "weight": 0.1
+    },
+    {
+      "pattern": "During {TIME_OF_DAY}, <SCENE_COMPACT> amidst {WEATHER}.",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<SUBJECT_GROUP>dressed in {CLOTHING.article} {POSE}.",
+      "weight": 0.1
+    },
+    {
+      "pattern": "Shot on {CAMERA_LENS.article}, <SUBJECT_GROUP> {ACTION} amid {WEATHER}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{TRADITIONAL_MEDIUM.article.cap} painting in the style of {PAINTER_ARTIST} depicting <SCENE_COMPACT>.",
+      "weight": 0.12
+    },
+    {
+      "pattern": "{PHOTO_STYLE.article.cap} photograph inspired by {PHOTOGRAPHER_ARTIST} of <SCENE_COMPACT>.",
+      "weight": 0.12
+    },
+    {
+      "pattern": "{ART_STYLE.article.cap} illustration channeling {ILLUSTRATOR_ARTIST}, showing <SCENE_COMPACT>.",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <SCENE_COMPACT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <SUBJECT_GROUP> {ACTION}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <SCENE_COMPACT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ADJECTIVE.article.cap} {VEHICLE_OR_VESSEL} <ENVIRONMENT_TRAILING>, {SOUND_CUE}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{SHOT_TYPE.article.cap} of {FOCAL_ELEMENT} surrounded by {FLORA}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> {POSE} in {CLOTHING.article}, lit by {LIGHT_SOURCE}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{RENDER_STYLE.article.cap} 3D render inspired by {DIGITAL_3D_ARTIST} depicting <SCENE_COMPACT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "A cinematic frame channeling {CINEMA_DIRECTOR_STYLE} of <SCENE_COMPACT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Executed on {FILM_STOCK_OR_PROCESS}, <SCENE_COMPACT> amidst {ATMOSPHERIC_PARTICLE}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ADJECTIVE.article.cap} {SUBJECT} beside {ANIMAL_COMPANION.article}, {BOUNDARY_OR_EDGE}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <SCENE_COMPACT>.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <SUBJECT_GROUP> {ACTION}.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <SCENE_COMPACT>.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{ADJECTIVE.article.cap} {SUBJECT} <ACTION_SEQUENCE>.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> revealing <SCENE_COMPACT>.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{ERA.article.cap} vignette of <SUBJECT_GROUP> in {CLOTHING.article}, {EXPRESSION}.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{TRADITIONAL_MEDIUM.article.cap} study of {FOCAL_ELEMENT} beside {ANIMAL_COMPANION.article}.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PHOTO_STYLE.article.cap} frame on {CAMERA_LENS} of <VEHICLE_SCENE>.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Channeling {PAINTER_ARTIST}, <MEDIUM_INLINE> of <SCENE_COMPACT>.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Inspired by {PHOTOGRAPHER_ARTIST}, {SHOT_TYPE.article} of <SUBJECT_GROUP> {POSE}.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{ART_STYLE.article.cap} print evoking {ILLUSTRATOR_ARTIST}, featuring {SYMBOL_OR_MOTIF}.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Rendered with {MATERIAL} and {COLOR_ACCENT}, <SCENE_COMPACT>.",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MYTHIC_ENCOUNTER>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CULINARY_TABLEAU>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <SCENE_COMPACT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SCENE_COMPACT> beneath {CELESTIAL_SKY}, with {OPTICAL_ARTIFACT}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ADJECTIVE.article.cap} {SUBJECT} draped in {TEXTILE_PATTERN}, {POSE}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} inspired {TRADITIONAL_MEDIUM} study of <MYTHIC_ENCOUNTER>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} style {PHOTO_STYLE} capture with {OPTICAL_ARTIFACT} of <SCENE_COMPACT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} channeled in {ART_STYLE.article} depiction of <MYTHIC_ENCOUNTER>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <GROUP_GATHERING>.",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<ENSEMBLE_INTERACTION> <ENVIRONMENT_TRAILING>.",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{SHOT_TYPE.article.cap} of {CROWD_OR_GROUP.article} {ACTION} at {TIME_OF_DAY}.",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <GROUP_GATHERING>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <SCENE_COMPACT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CHARACTER_ENSEMBLE_DETAIL>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> <FEAST_AND_TABLE>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SCENE_COMPACT> <INTERIOR_VIGNETTE>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{SHOT_TYPE.article.cap} with {CAMERA_MOVEMENT_FEEL} of <MYTHIC_ENCOUNTER>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <GROUP_GATHERING> <TERRAIN_AND_WATER>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "In {SEASON_OR_CLIMATE}, <SUBJECT_GROUP> <ARTIFACT_FOCUS>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} style {TRADITIONAL_MEDIUM} of <SOCIAL_DYNAMIC>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} inspired {PHOTO_STYLE} shot of <CHARACTER_ENSEMBLE_DETAIL>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} channeled in {ART_STYLE} depiction of <SOCIAL_DYNAMIC>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} style {RENDER_STYLE} render of <MYTHIC_ENCOUNTER> <TERRAIN_AND_WATER>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Directed like {CINEMA_DIRECTOR_STYLE}, <SOCIAL_DYNAMIC> at {TIME_OF_DAY}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> in {HEADWEAR_OR_ACCESSORY.article} {GESTURE_OR_INTERACTION} near {WATER_FEATURE.article}.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <FEAST_AND_TABLE>.",
+      "weight": 0.08
+    }
+  ],
+  "PROMPT_MEDIUM": [
+    {
+      "pattern": "<MEDIUM_INTRO> <SCENE>. <ENVIRONMENT_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> {ACTION}, <COMPOSITION_CLAUSE>. <LIGHTING_CLAUSE>",
+      "weight": 0.11
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <SCENE>. <ENVIRONMENT_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<SCENE> inside <ENVIRONMENT_NESTED>. <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "Captured as <MEDIUM_INLINE>, <SUBJECT_GROUP> {ACTION} <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "<SPATIAL_ANCHOR>, <SCENE>. <SENSORY_BRIDGE> <TECHNICAL_FINISH>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{SHOT_TYPE.article.cap} showing <DUAL_SUBJECT_INTERACTION>. <ENVIRONMENT_CLAUSE> <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<OBJECT_LEAD>, <SCENE> <ENVIRONMENT_TRAILING>. <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CHARACTER_PORTRAIT_CLAUSE> <ENVIRONMENT_TRAILING>. <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "At {TIME_OF_DAY}, <VEHICLE_SCENE>. <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> alongside {ANIMAL_COMPANION.article} <ENVIRONMENT_TRAILING>. <SENSORY_BRIDGE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{TRADITIONAL_MEDIUM.article.cap} painting in the manner of {PAINTER_ARTIST} depicting <SCENE> <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "{PHOTO_STYLE.article.cap} photograph evoking {PHOTOGRAPHER_ARTIST} of <CHARACTER_PORTRAIT_CLAUSE> <ENVIRONMENT_TRAILING>. <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "A cinematic frame directed in the visual language of {CINEMA_DIRECTOR_STYLE}, capturing <DUAL_SUBJECT_INTERACTION> <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <SUBJECT_FOCUS> <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<ARCHITECTURAL_SCENE> <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <SUBJECT_GROUP> {ACTION} <ENVIRONMENT_TRAILING>. <MATERIAL_STORY>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MEDIUM_INTRO> <SCENE>. <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <DUAL_SUBJECT_INTERACTION> <ENVIRONMENT_TRAILING>. <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ADJECTIVE.article.cap} {SUBJECT} wearing {CLOTHING.article} {ACTION} beside {ANIMAL_COMPANION.article}. <SENSORY_CLOSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Framed through {ARCHITECTURE_ELEMENT}, <SCENE> amidst {FLORA} and {ATMOSPHERIC_PARTICLE}. <TECHNICAL_FINISH>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Shot on {CAMERA_LENS} with {FILM_STOCK_OR_PROCESS}, <VEHICLE_SCENE>. <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Inspired by {ARTIST_INFLUENCE_STYLE}, <MEDIUM_INLINE> captures <SCENE> <ENVIRONMENT_TRAILING>. <SENSORY_CLOSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{RENDER_STYLE.article.cap} 3D render in the style of {DIGITAL_3D_ARTIST} showing <SCENE> <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ART_STYLE.article.cap} illustration channeling {ILLUSTRATOR_ARTIST} of <CHARACTER_PORTRAIT_CLAUSE> <ENVIRONMENT_TRAILING>. <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Evoking {EMOTIONAL_TONE}, <SCENE> unfolds beneath {ARCHITECTURE_ELEMENT} {SURFACE_CONDITION}. <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Centered on {FOCAL_ELEMENT}, <SUBJECT_GROUP> {POSE} at {TIME_OF_DAY}. <COMPOSITION_CLAUSE.cap>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> <ENVIRONMENT_TRAILING>. <ATMOSPHERIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <SCENE> inside <ENVIRONMENT_NESTED>. <LIGHTING_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <SUBJECT_GROUP> <ACTION_SEQUENCE>. <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <DUAL_SUBJECT_INTERACTION> <ENVIRONMENT_TRAILING>. <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Set in {ERA.article} {SETTING}, {ADJECTIVE.article} {SUBJECT} in {CLOTHING.article} {ACTION} near {VEHICLE_OR_VESSEL.article}. <LIGHTING_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{SHOT_TYPE.article.cap} on {CAMERA_LENS} capturing <SUBJECT_GROUP> <ACTION_SEQUENCE>. <MATERIAL_STORY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Surrounded by {FLORA} and {SYMBOL_OR_MOTIF}, <SCENE>. <ATMOSPHERIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "At {TIME_OF_DAY} amid {WEATHER}, <ARCHITECTURAL_SCENE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Painted with {TRADITIONAL_MEDIUM.article} touch worthy of {PAINTER_ARTIST}, <SCENE> <ENVIRONMENT_TRAILING>. <ATMOSPHERIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Captured like a still from {CINEMA_DIRECTOR_STYLE} on {FILM_STOCK_OR_PROCESS}, <VEHICLE_SCENE>. <LIGHTING_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Sculpted as {RENDER_STYLE.article} scene inspired by {DIGITAL_3D_ARTIST}, <SUBJECT_GROUP> {ACTION} near {FOCAL_ELEMENT}. <TECHNICAL_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Drawn in {ART_STYLE.article} style echoing {ILLUSTRATOR_ARTIST}, <DUAL_SUBJECT_INTERACTION> amid {FLORA}. <STYLE_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <SUBJECT_GROUP> {POSE} alongside {ANIMAL_COMPANION.article} <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Focusing on {CULINARY_OR_CRAFT_DETAIL} atop {MATERIAL}, <SCENE>. <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <VEHICLE_SCENE> at {TIME_OF_DAY}. <SENSORY_BRIDGE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <SUBJECT_GROUP> {ACTION} <ENVIRONMENT_TRAILING>. <SKY_AND_OPTICS>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MYTHIC_ENCOUNTER> <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> <CULINARY_TABLEAU> inside <ENVIRONMENT_NESTED>. <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Beneath {CELESTIAL_SKY}, <VEHICLE_SCENE>. <SKY_AND_OPTICS>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MYTHIC_ENCOUNTER> <ENVIRONMENT_TRAILING>. <GALLERY_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} inspired {RENDER_STYLE} scene of <MYTHIC_ENCOUNTER> <ENVIRONMENT_TRAILING>. <LIGHT_AND_MATERIAL>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Directed with the visual scale of {CINEMA_DIRECTOR_STYLE}, <MYTHIC_ENCOUNTER> unfolds <ENVIRONMENT_TRAILING>. <SKY_AND_OPTICS>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} meets {ARTIST_INFLUENCE_STYLE} in <MEDIUM_INLINE> <CULINARY_TABLEAU>. <LIGHTING_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <GROUP_GATHERING> <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<ENSEMBLE_INTERACTION> inside <ENVIRONMENT_NESTED>. <SENSORY_CLOSE>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <GROUP_GATHERING>. <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "Captured by {PHOTOGRAPHER_ARTIST} style {PHOTO_STYLE} lens, <ENSEMBLE_INTERACTION>. <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MEDIUM_INTRO> <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <LIGHT_POETRY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CHARACTER_ENSEMBLE_DETAIL> <INTERIOR_VIGNETTE>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <GROUP_GATHERING> <FEAST_AND_TABLE>. <LIGHT_POETRY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <SOCIAL_DYNAMIC> <INTERIOR_VIGNETTE>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <CHARACTER_ENSEMBLE_DETAIL> <TERRAIN_AND_WATER>. <LIGHT_POETRY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Set during {SEASON_OR_CLIMATE}, <MYTHIC_ENCOUNTER> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <SOCIAL_DYNAMIC> <ENVIRONMENT_TRAILING>. <LIGHT_POETRY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <GROUP_GATHERING> <FEAST_AND_TABLE>. <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Framed with {CAMERA_MOVEMENT_FEEL}, <ENSEMBLE_INTERACTION> <TERRAIN_AND_WATER>. <LIGHT_POETRY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <CHARACTER_ENSEMBLE_DETAIL> {ACTION}. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} and {ARTIST_INFLUENCE_STYLE} inspire <MEDIUM_INLINE> of <SOCIAL_DYNAMIC>. <LIGHT_POETRY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} style {PHOTO_STYLE} photograph on {FILM_STOCK_OR_PROCESS}, <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} channeled in {ART_STYLE} illustration of <CHARACTER_ENSEMBLE_DETAIL> <FEAST_AND_TABLE>. <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} inspired {RENDER_STYLE} render of <GROUP_GATHERING> <INTERIOR_VIGNETTE>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Staged with the visual precision of {CINEMA_DIRECTOR_STYLE}, <SOCIAL_DYNAMIC> <INTERIOR_VIGNETTE>. <LIGHT_POETRY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <CHARACTER_ENSEMBLE_DETAIL> <TERRAIN_AND_WATER>. <LIGHT_POETRY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <GROUP_GATHERING> <FEAST_AND_TABLE>. <OPTICAL_HARMONY>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> <CLOTHING_DETAIL> {ACTION} <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.06
+    }
+  ],
+  "PROMPT_LONG": [
+    {
+      "pattern": "<MEDIUM_INTRO> <SCENE>. <ENVIRONMENT_CLAUSE> <COMPOSITION_CLAUSE>. <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<SCENE> <ENVIRONMENT_CLAUSE> <STYLE_CLAUSE> <COMPOSITION_CLAUSE>. <LIGHTING_CLAUSE>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <SUBJECT_GROUP> {ACTION} <ENVIRONMENT_TRAILING>. <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <TECHNICAL_FINISH>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SCENE_EXTENDED>. <LIGHTING_CLAUSE> <ENVIRONMENT_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{CAMERA_ANGLE.article.cap} <MEDIUM_INLINE> of <SUBJECT_GROUP> {ACTION}. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<SPATIAL_ANCHOR>, <DUAL_SUBJECT_INTERACTION>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_FOCUS> <ENVIRONMENT_TRAILING>. <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Presented in {COLOR_PALETTE}, <SCENE> inside <ENVIRONMENT_NESTED>. <LIGHTING_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Set during {TIME_OF_DAY} amid {WEATHER}, <CHARACTER_PORTRAIT_CLAUSE> <ENVIRONMENT_TRAILING>. <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "<ARCHITECTURAL_SCENE> <SENSORY_BRIDGE> <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <VEHICLE_SCENE>. <FOREGROUND_BACKGROUND> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <ENVIRONMENT_CLAUSE> <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{ART_STYLE.article.cap} illustration inspired by {ILLUSTRATOR_ARTIST} showing <SCENE_EXTENDED>. <ENVIRONMENT_CLAUSE> <COMPOSITION_CLAUSE>. <STYLE_CLAUSE>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "{RENDER_STYLE.article.cap} 3D render channeling {DIGITAL_3D_ARTIST} of <VEHICLE_SCENE>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "Shot like a {CINEMA_DIRECTOR_STYLE} film on {CAMERA_LENS}, <CHARACTER_PORTRAIT_CLAUSE> inside <ENVIRONMENT_NESTED>. <SENSORY_BRIDGE> <CINEMATIC_WRAP>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <MEDIUM_INTRO> <SUBJECT_FOCUS>. <COMPOSITION_CLAUSE.cap>, <DETAIL_EXTENSION>. <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<ARCHITECTURAL_SCENE> <FOREGROUND_BACKGROUND> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> inside <ENVIRONMENT_NESTED>. <MATERIAL_STORY> <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MEDIUM_INTRO> <SCENE_EXTENDED>. <ARCHITECTURAL_DETAIL_CLAUSE> <LIGHTING_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <DUAL_SUBJECT_INTERACTION> alongside {ANIMAL_COMPANION.article} <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Unfolding across {ERA.article} {SETTING} marked by {ARCHITECTURE_ELEMENT}, <SUBJECT_GROUP> {ACTION} while holding <OBJECT_CLUSTER>. <SENSORY_BRIDGE> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <ENVIRONMENT_CLAUSE> <MATERIAL_STORY> <TECHNICAL_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Through {WEATHER} at {TIME_OF_DAY}, <VEHICLE_SCENE>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PHOTO_STYLE.article.cap} photograph in the manner of {PHOTOGRAPHER_ARTIST}, shot on {FILM_STOCK_OR_PROCESS} with {CAMERA_LENS}. <CHARACTER_PORTRAIT_CLAUSE> <ENVIRONMENT_TRAILING>. <LIGHTING_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{TRADITIONAL_MEDIUM.article.cap} painting echoing {PAINTER_ARTIST} depicting <DUAL_SUBJECT_INTERACTION> inside <ENVIRONMENT_NESTED>. <SENSORY_BRIDGE> <STYLE_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Directed with the visual tension of {CINEMA_DIRECTOR_STYLE}, <SCENE_EXTENDED> <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{RENDER_STYLE.article.cap} 3D render inspired by {DIGITAL_3D_ARTIST} of <ARCHITECTURAL_SCENE> <LIGHTING_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Anchored by {FOCAL_ELEMENT} and {SYMBOL_OR_MOTIF}, <SCENE> <ENVIRONMENT_TRAILING>. <MATERIAL_STORY> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "From {CAMERA_ANGLE.article} angle on {CAMERA_LENS}, <SUBJECT_GROUP> dressed in {CLOTHING.article} {ACTION} amid {FLORA}. <SENSORY_BRIDGE> <STYLE_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <VEHICLE_SCENE>. <ARCHITECTURAL_DETAIL_CLAUSE> <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Rooted in {ARTIST_INFLUENCE_STYLE}, <MEDIUM_INLINE> reveals <SUBJECT_FOCUS> <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MEDIUM_INTRO> <DUAL_SUBJECT_INTERACTION> inside <ENVIRONMENT_NESTED>. <TEXTURE_LIGHT_PAIR> <OPTICAL_TECH_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <SCENE_EXTENDED>. <MATERIAL_STORY> <COMPOSITION_CLAUSE.cap>, <DETAIL_EXTENSION>. <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "In {ERA.article} {SETTING} during {TIME_OF_DAY}, <SUBJECT_GROUP> <ACTION_SEQUENCE> <ENVIRONMENT_TRAILING>. <ARCHITECTURAL_DETAIL_CLAUSE> <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <VEHICLE_SCENE> through {WEATHER}. <FOREGROUND_BACKGROUND> <SENSORY_BRIDGE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Framed from {CAMERA_ANGLE.article} perspective on {CAMERA_LENS}, <SUBJECT_GROUP> dressed in {CLOTHING.article} <ACTION_SEQUENCE>. <ENVIRONMENT_CLAUSE> <LIGHTING_CLAUSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <DUAL_ENVIRONMENT_CONTRAST> <SENSORY_BRIDGE> <OPTICAL_TECH_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Evoking {PAINTER_ARTIST} and {ARTIST_INFLUENCE_STYLE}, <MEDIUM_INLINE> portrays <CHARACTER_PORTRAIT_CLAUSE> inside <ENVIRONMENT_NESTED>. <LIGHTING_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Photographed in the spirit of {PHOTOGRAPHER_ARTIST} on {FILM_STOCK_OR_PROCESS}, <SCENE_EXTENDED> <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Illustrated with the intricate linework of {ILLUSTRATOR_ARTIST}, <ARCHITECTURAL_SCENE> <MATERIAL_STORY> <COMPOSITION_CLAUSE.cap>, <DETAIL_EXTENSION>.",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Built as {RENDER_STYLE.article} environment channeling {DIGITAL_3D_ARTIST}, <VEHICLE_SCENE>. <SCALE_PERSPECTIVE> <LIGHTING_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Composed like a signature shot by {CINEMA_DIRECTOR_STYLE}, <DUAL_SUBJECT_INTERACTION> unfolds at {TIME_OF_DAY} amid {WEATHER}. <SENSORY_BRIDGE> <OPTICAL_TECH_CLAUSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <MEDIUM_INTRO> <SCENE_EXTENDED>. <FOREGROUND_BACKGROUND> <MATERIAL_STORY> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <ARCHITECTURAL_SCENE> <FOREGROUND_BACKGROUND> <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Surrounded by {FLORA} and {ATMOSPHERIC_PARTICLE}, <CHARACTER_PORTRAIT_CLAUSE> <ENVIRONMENT_TRAILING>. <MATERIAL_STORY> <COMPOSITION_CLAUSE.cap>, <DETAIL_EXTENSION>.",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <DUAL_SUBJECT_INTERACTION> beside {VEHICLE_OR_VESSEL.article} at {TIME_OF_DAY}. <SENSORY_BRIDGE> <LIGHTING_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> inside <ENVIRONMENT_NESTED>. <SKY_AND_OPTICS> <GALLERY_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <MYTHIC_ENCOUNTER> <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <SKY_AND_OPTICS> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<WEATHER_OPENING> <SUBJECT_GROUP> <CULINARY_TABLEAU> inside <ENVIRONMENT_NESTED>. <DUAL_SCENE_BRIDGE> <LIGHT_AND_MATERIAL>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Set within {ARCHITECTURAL_STYLE.article} landmark draped in {TEXTILE_PATTERN}, <SCENE_EXTENDED>. <SKY_AND_OPTICS> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MYTHIC_ENCOUNTER> beside {VEHICLE_OR_VESSEL.article} <ENVIRONMENT_TRAILING>. <LIGHT_AND_MATERIAL> <GALLERY_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} inspired {ART_STYLE} illustration of <MYTHIC_ENCOUNTER> inside <ENVIRONMENT_NESTED>. <FLORA_AND_FAUNA> <SKY_AND_OPTICS>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} style {PHOTO_STYLE} photograph on {FILM_STOCK_OR_PROCESS}, <SUBJECT_GROUP> <CULINARY_TABLEAU>. <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} channeled in {RENDER_STYLE} render of {ARCHITECTURAL_STYLE.article} complex beneath {CELESTIAL_SKY}. <DUAL_SCENE_BRIDGE> <SKY_AND_OPTICS>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <ENSEMBLE_INTERACTION> inside <ENVIRONMENT_NESTED>. <CROWD_BACKDROP> <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <GROUP_GATHERING> <ENVIRONMENT_TRAILING>. <CROWD_BACKDROP> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ENSEMBLE_INTERACTION> beside {VEHICLE_OR_VESSEL.article}. <FOREGROUND_BACKGROUND> <SENSORY_CLOSE>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "Directed with the ensemble staging of {CINEMA_DIRECTOR_STYLE}, <GROUP_GATHERING> unfolds <ENVIRONMENT_TRAILING>. <CROWD_BACKDROP> <LIGHTING_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <MEDIUM_INTRO> <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <MEDIUM_INTRO> <CHARACTER_ENSEMBLE_DETAIL> <INTERIOR_VIGNETTE>. <CROWD_BACKDROP> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MEDIUM_INTRO> <GROUP_GATHERING> <FEAST_AND_TABLE> inside <ENVIRONMENT_NESTED>. <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER> beside {VEHICLE_OR_VESSEL.article}. <MULTI_GROUP_PANORAMA> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <CHARACTER_ENSEMBLE_DETAIL> <INTERIOR_VIGNETTE>. <CROWD_BACKDROP> <MATERIAL_STORY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <ENSEMBLE_INTERACTION> <FEAST_AND_TABLE>. <LIGHT_POETRY> <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <FLORA_AND_FAUNA> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Set in {SEASON_OR_CLIMATE}, <MEDIUM_INTRO> <MYTHIC_ENCOUNTER> while <SOCIAL_DYNAMIC>. <TERRAIN_AND_WATER.cap>, <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <GROUP_GATHERING> <INTERIOR_VIGNETTE>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <CHARACTER_ENSEMBLE_DETAIL> <FEAST_AND_TABLE>. <CROWD_BACKDROP> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Channeling {PAINTER_ARTIST}, {TRADITIONAL_MEDIUM} masterwork depicts <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Photographed in the manner of {PHOTOGRAPHER_ARTIST} on {FILM_STOCK_OR_PROCESS}, <SOCIAL_DYNAMIC> <INTERIOR_VIGNETTE>. <CROWD_BACKDROP> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Illustrated with the detail of {ILLUSTRATOR_ARTIST}, <CHARACTER_ENSEMBLE_DETAIL> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Crafted as {RENDER_STYLE} scene inspired by {DIGITAL_3D_ARTIST}, <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Directed by {CINEMA_DIRECTOR_STYLE} in spirit, <ENSEMBLE_INTERACTION> <INTERIOR_VIGNETTE>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <CHARACTER_ENSEMBLE_DETAIL> <FEAST_AND_TABLE>. <CROWD_BACKDROP> <SKY_AND_OPTICS> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <INTERIOR_VIGNETTE>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<OBJECT_LEAD>, <MEDIUM_INLINE> reveals <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <CROWD_BACKDROP> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <SUBJECT_GROUP> <CLOTHING_DETAIL> <ACTION_SEQUENCE> inside <ENVIRONMENT_NESTED>. <OPTICAL_HARMONY>",
+      "weight": 0.06
+    }
+  ],
+  "PROMPT_MAX": [
+    {
+      "pattern": "<MEDIUM_INTRO> <SCENE_EXTENDED>. <ENVIRONMENT_EXTENDED> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.11
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <SCENE_EXTENDED> <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <LIGHTING_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <SUBJECT_GROUP> {ACTION} inside <ENVIRONMENT_NESTED>. <FOREGROUND_BACKGROUND> <COMPOSITION_CLAUSE> with {CAMERA_DETAIL}, <DETAIL_EXTENSION>. <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<SPATIAL_ANCHOR>, <DUAL_SUBJECT_INTERACTION> while holding <OBJECT_CLUSTER>. <FOREGROUND_BACKGROUND> <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <CINEMATIC_WRAP>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "{CAMERA_ANGLE.article.cap} <MEDIUM_INLINE> capturing <SCENE_EXTENDED>. <ENVIRONMENT_EXTENDED> <SENSORY_BRIDGE> <LIGHTING_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <SUBJECT_GROUP> {ACTION} surrounded by <OBJECT_CLUSTER>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <CINEMATIC_WRAP>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "<OBJECT_LEAD>, <MEDIUM_INLINE> revealing <DUAL_SUBJECT_INTERACTION> inside <ENVIRONMENT_NESTED>. <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <STYLE_CLAUSE>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "Unfolding at {TIME_OF_DAY} through {WEATHER}, <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> accompanied by {ANIMAL_COMPANION.article} inside <ENVIRONMENT_NESTED>. <ARCHITECTURAL_DETAIL_CLAUSE> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <VEHICLE_SCENE> amid {WEATHER} at {TIME_OF_DAY}. <ENVIRONMENT_EXTENDED> <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <OPTICAL_TECH_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "Evoking {EMOTIONAL_TONE} and {ARTIST_INFLUENCE_STYLE}, <SCENE_EXTENDED> <ENVIRONMENT_TRAILING>. <ARCHITECTURAL_DETAIL_CLAUSE> <SENSORY_BRIDGE> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <ENVIRONMENT_EXTENDED> <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "{TRADITIONAL_MEDIUM.article.cap} masterwork in the style of {PAINTER_ARTIST} depicting <SCENE_EXTENDED> <ENVIRONMENT_TRAILING>. <ARCHITECTURAL_DETAIL_CLAUSE> <SENSORY_BRIDGE> <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "{PHOTO_STYLE.article.cap} photograph echoing {PHOTOGRAPHER_ARTIST}, captured on {FILM_STOCK_OR_PROCESS} with {CAMERA_LENS} at {TIME_OF_DAY} amid {WEATHER}. <CHARACTER_PORTRAIT_CLAUSE> inside <ENVIRONMENT_NESTED>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "Blending the visual storytelling of {CINEMA_DIRECTOR_STYLE} with {RENDER_STYLE.article} aesthetic inspired by {DIGITAL_3D_ARTIST}, <DUAL_SUBJECT_INTERACTION> unfolds inside <ENVIRONMENT_NESTED>. <FOREGROUND_BACKGROUND> <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <TECHNICAL_FINISH>",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <SCALE_PERSPECTIVE> <MEDIUM_INTRO> <SCENE_EXTENDED>. <ENVIRONMENT_EXTENDED> <MATERIAL_STORY> <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> accompanied by {ANIMAL_COMPANION.article} inside <ENVIRONMENT_NESTED>. <ARCHITECTURAL_DETAIL_CLAUSE> <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Set in {ERA.article} world during {TIME_OF_DAY}, <VEHICLE_SCENE> through {WEATHER}. <ENVIRONMENT_EXTENDED> <MATERIAL_STORY> <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <ENVIRONMENT_EXTENDED> <ARCHITECTURAL_DETAIL_CLAUSE> <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <TECHNICAL_FINISH> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{TRADITIONAL_MEDIUM.article.cap} painting channeling {PAINTER_ARTIST} and {ARTIST_INFLUENCE_STYLE}, depicting <DUAL_SUBJECT_INTERACTION> inside <ENVIRONMENT_NESTED>. <FOREGROUND_BACKGROUND> <MATERIAL_STORY> <LIGHTING_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} meets {CINEMA_DIRECTOR_STYLE} in <MEDIUM_INLINE> capturing <SCENE_EXTENDED> at {TIME_OF_DAY}. <ENVIRONMENT_EXTENDED> <FOREGROUND_BACKGROUND> <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PHOTO_STYLE.article.cap} photograph inspired by {PHOTOGRAPHER_ARTIST} on {FILM_STOCK_OR_PROCESS}, framing <CHARACTER_PORTRAIT_CLAUSE> beside {VEHICLE_OR_VESSEL.article}. <ARCHITECTURAL_DETAIL_CLAUSE> <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{RENDER_STYLE.article.cap} 3D render in the spirit of {DIGITAL_3D_ARTIST} showcasing <SCENE_EXTENDED> <ENVIRONMENT_TRAILING>. <SCALE_PERSPECTIVE> <FOREGROUND_BACKGROUND> <MATERIAL_STORY> <LIGHTING_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <DUAL_SUBJECT_INTERACTION> wearing {CLOTHING.article} while {ACTION} near {ANIMAL_COMPANION.article}. <FOREGROUND_BACKGROUND> <ARCHITECTURAL_DETAIL_CLAUSE> <OPTICAL_TECH_CLAUSE> <LIGHTING_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Shot on {CAMERA_LENS} using {FILM_STOCK_OR_PROCESS} at {TIME_OF_DAY}, <MEDIUM_INLINE> captures <SUBJECT_FOCUS> <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <MATERIAL_STORY> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <SYMBOLIC_ANCHOR> <SCENE_EXTENDED> amidst {WEATHER} and {ATMOSPHERIC_PARTICLE}. <ENVIRONMENT_EXTENDED> <SENSORY_BRIDGE> <OPTICAL_TECH_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Centered on {FOCAL_ELEMENT} and {CULINARY_OR_CRAFT_DETAIL}, <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> inside <ENVIRONMENT_NESTED>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <MEDIUM_INTRO> <VEHICLE_SCENE> at {TIME_OF_DAY} through {WEATHER}. <ARCHITECTURAL_DETAIL_CLAUSE> <FOREGROUND_BACKGROUND> <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <STYLE_CLAUSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Evoking {EMOTIONAL_TONE}, <MEDIUM_INTRO> <SUBJECT_GROUP> dressed in {CLOTHING.article} {ACTION} alongside {ADJECTIVE.article} {SECONDARY_SUBJECT} and {ANIMAL_COMPANION.article}. <ENVIRONMENT_EXTENDED> <MATERIAL_STORY> <LIGHTING_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MICRO_MACRO_SHIFT> <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> inside <ENVIRONMENT_NESTED>. <ARCHITECTURAL_DETAIL_CLAUSE> <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <OPTICAL_TECH_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <MEDIUM_INTRO> <SCENE_EXTENDED> at {TIME_OF_DAY} amid {WEATHER}. <FOREGROUND_BACKGROUND> <MATERIAL_STORY> <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Set across {ERA.article} landscape during {TIME_OF_DAY}, <SUBJECT_GROUP> dressed in {CLOTHING.article} <ACTION_SEQUENCE> <ENVIRONMENT_TRAILING>. <ARCHITECTURAL_DETAIL_CLAUSE> <TEXTURE_LIGHT_PAIR> <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <SCALE_PERSPECTIVE> <MEDIUM_INTRO> <VEHICLE_SCENE> through {WEATHER}. <ENVIRONMENT_EXTENDED> <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <TECHNICAL_FINISH> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <ENVIRONMENT_EXTENDED> <TEXTURE_LIGHT_PAIR> <FOREGROUND_BACKGROUND> <COMPOSITION_CLAUSE> with {CAMERA_DETAIL}, <DETAIL_EXTENSION>. <OPTICAL_TECH_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Channeling {PAINTER_ARTIST} alongside {CINEMA_DIRECTOR_STYLE}, <MEDIUM_INLINE> depicts <SCENE_EXTENDED> inside <ENVIRONMENT_NESTED>. <ARCHITECTURAL_DETAIL_CLAUSE> <SENSORY_BRIDGE> <LIGHTING_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "In a visual dialogue between {ILLUSTRATOR_ARTIST} and {ARTIST_INFLUENCE_STYLE}, <CHARACTER_PORTRAIT_CLAUSE> unfolds <ENVIRONMENT_TRAILING> at {TIME_OF_DAY}. <FOREGROUND_BACKGROUND> <MATERIAL_STORY> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{PHOTO_STYLE.article.cap} masterwork echoing {PHOTOGRAPHER_ARTIST}, exposed on {FILM_STOCK_OR_PROCESS} through {CAMERA_LENS} amid {WEATHER}. <DUAL_SUBJECT_INTERACTION> inside <ENVIRONMENT_NESTED>. <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{RENDER_STYLE.article.cap} 3D world inspired by {DIGITAL_3D_ARTIST} and {CINEMA_DIRECTOR_STYLE}, revealing <VEHICLE_SCENE> at {TIME_OF_DAY}. <ENVIRONMENT_EXTENDED> <SCALE_PERSPECTIVE> <MATERIAL_STORY> <LIGHTING_CLAUSE> <TECHNICAL_FINISH>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <DUAL_ENVIRONMENT_CONTRAST> <MEDIUM_INTRO> <DUAL_SUBJECT_INTERACTION> while holding <OBJECT_CLUSTER>. <FOREGROUND_BACKGROUND> <SENSORY_BRIDGE> <OPTICAL_TECH_CLAUSE> <LIGHTING_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <CHARACTER_PORTRAIT_CLAUSE> beside {ANIMAL_COMPANION.article} and {VEHICLE_OR_VESSEL.article}. <MICRO_MACRO_SHIFT> <TEXTURE_LIGHT_PAIR> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <TECHNICAL_FINISH> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Captured from {CAMERA_ANGLE.article} vantage on {CAMERA_LENS}, <SCENE_EXTENDED> <ENVIRONMENT_TRAILING> through {WEATHER}. <ARCHITECTURAL_DETAIL_CLAUSE> <FOREGROUND_BACKGROUND> <SENSORY_BRIDGE> <LIGHTING_CLAUSE> <STYLE_CLAUSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <NARRATIVE_HOOK> <SUBJECT_GROUP> <ACTION_SEQUENCE> inside <ENVIRONMENT_NESTED>. <FOREGROUND_BACKGROUND> <MATERIAL_STORY> <OPTICAL_TECH_CLAUSE> <LIGHTING_CLAUSE> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Anchored by {FOCAL_ELEMENT} and {SYMBOL_OR_MOTIF}, <MEDIUM_INTRO> <SCENE_EXTENDED> at {TIME_OF_DAY}. <ENVIRONMENT_EXTENDED> <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CRAFT_AND_DETAIL_FOCUS> <ENVIRONMENT_TRAILING> amid {FLORA} and {WEATHER}. <FOREGROUND_BACKGROUND> <TEXTURE_LIGHT_PAIR> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Unfolding across {ERA.article} expanse where {ARCHITECTURE_ELEMENT} meets {FLORA}, <MEDIUM_INTRO> <DUAL_SUBJECT_INTERACTION>. <FOREGROUND_BACKGROUND> <SENSORY_BRIDGE> <COMPOSITION_CLAUSE>, <DETAIL_EXTENSION>. <LIGHTING_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.05
+    },
+    {
+      "pattern": "Through {WEATHER} at {TIME_OF_DAY}, <MICRO_MACRO_SHIFT> <MEDIUM_INTRO> <SCENE_EXTENDED>. <ARCHITECTURAL_DETAIL_CLAUSE> <MATERIAL_STORY> <LIGHTING_CLAUSE> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.05
+    },
+    {
+      "pattern": "<ARCHITECTURAL_TEXTILE> <WEATHER_OPENING> <MEDIUM_INTRO> <MYTHIC_ENCOUNTER> inside <ENVIRONMENT_NESTED>. <DUAL_SCENE_BRIDGE> <FLORA_AND_FAUNA> <SKY_AND_OPTICS> <GALLERY_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <MEDIUM_INTRO> <SUBJECT_GROUP> <CULINARY_TABLEAU> inside <ENVIRONMENT_NESTED>. <ARCHITECTURAL_DETAIL_CLAUSE> <DUAL_SCENE_BRIDGE> <LIGHT_AND_MATERIAL> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <ARCHITECTURAL_TEXTILE> <SCENE_EXTENDED> <ENVIRONMENT_TRAILING>. <FOREGROUND_BACKGROUND> <SKY_AND_OPTICS> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "Beneath {CELESTIAL_SKY}, <MEDIUM_INTRO> <CHARACTER_PORTRAIT_CLAUSE> draped in {TEXTILE_PATTERN} beside {VEHICLE_OR_VESSEL.article} <ENVIRONMENT_TRAILING>. <DUAL_SCENE_BRIDGE> <SKY_AND_OPTICS> <GALLERY_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} and {ARTIST_INFLUENCE_STYLE} echo through <MEDIUM_INLINE> depicting <MYTHIC_ENCOUNTER> inside <ENVIRONMENT_NESTED>. <ARCHITECTURAL_DETAIL_CLAUSE> <FLORA_AND_FAUNA> <SKY_AND_OPTICS> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} inspired {PHOTO_STYLE} photograph on {FILM_STOCK_OR_PROCESS} with {CAMERA_LENS}, capturing <SUBJECT_GROUP> <CULINARY_TABLEAU> <ENVIRONMENT_TRAILING>. <DUAL_SCENE_BRIDGE> <SKY_AND_OPTICS> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} meets {CINEMA_DIRECTOR_STYLE} in {ART_STYLE} masterwork revealing <MYTHIC_ENCOUNTER> over {ARCHITECTURAL_STYLE.article} vista. <FOREGROUND_BACKGROUND> <LIGHT_AND_MATERIAL> <SKY_AND_OPTICS> <GALLERY_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} channeled in {RENDER_STYLE} render of <SCENE_EXTENDED> draped in {TEXTILE_PATTERN} <ENVIRONMENT_TRAILING>. <SCALE_PERSPECTIVE> <DUAL_SCENE_BRIDGE> <SKY_AND_OPTICS> <CINEMATIC_WRAP>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <MYTHIC_ENCOUNTER> while <SUBJECT_GROUP> <CLOTHING_DETAIL> {ACTION} near {ANIMAL_COMPANION.article}. <ARCHITECTURAL_DETAIL_CLAUSE> <SKY_AND_OPTICS> <LIGHT_AND_MATERIAL> <SENSORY_CLOSE>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<SYMBOLIC_ANCHOR> <ARCHITECTURAL_TEXTILE> <DUAL_SUBJECT_INTERACTION> <CULINARY_TABLEAU> at {TIME_OF_DAY}. <FOREGROUND_BACKGROUND> <FLORA_AND_FAUNA> <SKY_AND_OPTICS> <GALLERY_FINISH>",
+      "weight": 0.07
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <ENSEMBLE_INTERACTION> while holding <OBJECT_CLUSTER> inside <ENVIRONMENT_NESTED>. <CROWD_BACKDROP> <FOREGROUND_BACKGROUND> <LIGHTING_CLAUSE> <OPTICAL_TECH_CLAUSE> <CINEMATIC_WRAP>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <ARCHITECTURAL_TEXTILE> <GROUP_GATHERING> at {TIME_OF_DAY} amid {WEATHER}. <CROWD_BACKDROP> <MATERIAL_STORY> <SKY_AND_OPTICS> <SENSORY_CLOSE>",
+      "weight": 0.1
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <ENSEMBLE_INTERACTION> <CULINARY_TABLEAU> inside <ENVIRONMENT_NESTED>. <CROWD_BACKDROP> <TEXTURE_LIGHT_PAIR> <OPTICAL_TECH_CLAUSE> <ATMOSPHERIC_WRAP>",
+      "weight": 0.09
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} and {CINEMA_DIRECTOR_STYLE} inspire <MEDIUM_INLINE> depicting <ENSEMBLE_INTERACTION> <ENVIRONMENT_TRAILING>. <CROWD_BACKDROP> <ARCHITECTURAL_DETAIL_CLAUSE> <LIGHTING_CLAUSE> <GALLERY_FINISH>",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CLIMATE_AND_SKY> <ARCHITECTURAL_TEXTILE> <MEDIUM_INTRO> <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <ARCHITECTURAL_DETAIL_CLAUSE> <LIGHT_POETRY> <OPTICAL_HARMONY> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<NARRATIVE_HOOK> <MEDIUM_INTRO> <CHARACTER_ENSEMBLE_DETAIL> <FEAST_AND_TABLE> inside <ENVIRONMENT_NESTED>. <MULTI_GROUP_PANORAMA> <MATERIAL_STORY> <LIGHT_POETRY> <OPTICAL_TECH_CLAUSE> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<SCALE_PERSPECTIVE> <CLIMATE_AND_SKY> <MEDIUM_INTRO> <ENSEMBLE_INTERACTION> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <FOREGROUND_BACKGROUND> <LIGHT_POETRY> <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEMPORAL_FRAME> <SYMBOLIC_ANCHOR> <MEDIUM_INTRO> <GROUP_GATHERING> <INTERIOR_VIGNETTE>. <MULTI_GROUP_PANORAMA> <ARCHITECTURAL_DETAIL_CLAUSE> <LIGHT_POETRY> <OPTICAL_HARMONY> <GALLERY_FINISH>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<MICRO_MACRO_SHIFT> <MEDIUM_INTRO> <CHARACTER_ENSEMBLE_DETAIL> <FEAST_AND_TABLE> <ENVIRONMENT_TRAILING>. <MULTI_GROUP_PANORAMA> <FLORA_AND_FAUNA> <LIGHT_POETRY> <OPTICAL_HARMONY> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<DUAL_ENVIRONMENT_CONTRAST> <SOCIAL_DYNAMIC> beside {VEHICLE_OR_VESSEL.article} <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <SENSORY_BRIDGE> <LIGHT_POETRY> <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Set during {SEASON_OR_CLIMATE} beneath {CELESTIAL_SKY}, <MEDIUM_INTRO> <MYTHIC_ENCOUNTER> while <SOCIAL_DYNAMIC>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_TECH_CLAUSE> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ENVIRONMENT_OPENING> <CHARACTER_ENSEMBLE_DETAIL> <INTERIOR_VIGNETTE> while <GROUP_GATHERING> <FEAST_AND_TABLE>. <CROWD_BACKDROP> <LIGHT_POETRY> <OPTICAL_HARMONY> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{PAINTER_ARTIST} meets {CINEMA_DIRECTOR_STYLE} in {TRADITIONAL_MEDIUM} masterwork depicting <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <ARCHITECTURAL_DETAIL_CLAUSE> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{PHOTOGRAPHER_ARTIST} inspired {PHOTO_STYLE} panorama on {FILM_STOCK_OR_PROCESS} with {CAMERA_LENS}, capturing <CHARACTER_ENSEMBLE_DETAIL> <FEAST_AND_TABLE>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY> <SENSORY_CLOSE>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{ILLUSTRATOR_ARTIST} and {ARTIST_INFLUENCE_STYLE} echo through {ART_STYLE} tableau of <SOCIAL_DYNAMIC> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <MATERIAL_STORY> <LIGHT_POETRY> <OPTICAL_HARMONY>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{DIGITAL_3D_ARTIST} channeled in {RENDER_STYLE} world-building render of <ENSEMBLE_INTERACTION> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <SCALE_PERSPECTIVE> <LIGHT_POETRY> <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<TEXTURE_LIGHT_PAIR> <ARCHITECTURAL_TEXTILE> <GROUP_GATHERING> <FEAST_AND_TABLE> at {TIME_OF_DAY}. <MULTI_GROUP_PANORAMA> <SKY_AND_OPTICS> <OPTICAL_HARMONY> <GALLERY_FINISH>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<CRAFT_AND_DETAIL_FOCUS> <INTERIOR_VIGNETTE> while <SOCIAL_DYNAMIC>. <MULTI_GROUP_PANORAMA> <FOREGROUND_BACKGROUND> <LIGHT_POETRY> <OPTICAL_HARMONY> <ATMOSPHERIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<OBJECT_LEAD>, <CLIMATE_AND_SKY> <MEDIUM_INLINE> reveals <CHARACTER_ENSEMBLE_DETAIL> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<ATMOSPHERE_OPENING> <SOCIAL_DYNAMIC> <FEAST_AND_TABLE> inside <ENVIRONMENT_NESTED>. <MULTI_GROUP_PANORAMA> <ARCHITECTURAL_DETAIL_CLAUSE> <LIGHT_POETRY> <OPTICAL_HARMONY> <SENSORY_CLOSE>",
+      "weight": 0.05
+    },
+    {
+      "pattern": "Anchored by {FOCAL_ELEMENT} and {SYMBOL_OR_MOTIF}, <MEDIUM_INTRO> <ENSEMBLE_INTERACTION> <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <FLORA_AND_FAUNA> <LIGHT_POETRY> <OPTICAL_HARMONY> <GALLERY_FINISH>",
+      "weight": 0.05
+    },
+    {
+      "pattern": "Through {WEATHER} during {SEASON_OR_CLIMATE}, <MEDIUM_INTRO> <CHARACTER_ENSEMBLE_DETAIL> beside {VEHICLE_OR_VESSEL.article} <TERRAIN_AND_WATER>. <MULTI_GROUP_PANORAMA> <LIGHT_POETRY> <OPTICAL_HARMONY> <CINEMATIC_WRAP>",
+      "weight": 0.05
+    }
+  ],
+  "SUBJECT_GROUP": [
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT}",
+      "weight": 0.55
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} dressed in {CLOTHING.article}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} carrying <OBJECT_CLUSTER>",
+      "weight": 0.15
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} accompanied by <SUBJECT_GROUP>",
+      "weight": 0.1
+    }
+  ],
+  "OBJECT_CLUSTER": [
+    {
+      "pattern": "{OBJECT.article}",
+      "weight": 0.6
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {OBJECT} crafted from {MATERIAL}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{OBJECT.article} beside <OBJECT_CLUSTER>",
+      "weight": 0.15
+    }
+  ],
+  "ENVIRONMENT_NESTED": [
+    {
+      "pattern": "{ADJECTIVE.article} {SETTING}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SETTING} <DETAIL_LAYER>",
+      "weight": 0.3
+    },
+    {
+      "pattern": "{ERA.article} {SETTING} featuring {ARCHITECTURE_ELEMENT} <DETAIL_LAYER>",
+      "weight": 0.2
+    }
+  ],
+  "DETAIL_LAYER": [
+    {
+      "pattern": "filled with {ENVIRONMENT_DETAIL}",
+      "weight": 0.55
+    },
+    {
+      "pattern": "overgrown with {FLORA} and <DETAIL_LAYER>",
+      "weight": 0.2
+    },
+    {
+      "pattern": "lined with {ENVIRONMENT_DETAIL} and <DETAIL_LAYER>",
+      "weight": 0.15
+    },
+    {
+      "pattern": "beneath {ENVIRONMENT_DETAIL}, <DETAIL_LAYER>",
+      "weight": 0.1
+    }
+  ],
+  "CHARACTER_PORTRAIT_CLAUSE": [
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} wearing {CLOTHING.article}, looking {EXPRESSION} while {POSE}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} with {EXPRESSION.article} gaze, {POSE} in {CLOTHING.article} and {ACTION}",
+      "weight": 0.5
+    }
+  ],
+  "VEHICLE_SCENE": [
+    {
+      "pattern": "{ADJECTIVE.article} {VEHICLE_OR_VESSEL} navigated by {ADJECTIVE.article} {SUBJECT} across {SETTING.article}",
+      "weight": 0.55
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} {ACTION} beside {ADJECTIVE.article} {VEHICLE_OR_VESSEL} moored near {SETTING.article}",
+      "weight": 0.45
+    }
+  ],
+  "ARCHITECTURAL_SCENE": [
+    {
+      "pattern": "Beneath {ARCHITECTURE_ELEMENT} {SURFACE_CONDITION}, <SUBJECT_GROUP> {ACTION} near {SYMBOL_OR_MOTIF}.",
+      "weight": 0.55
+    },
+    {
+      "pattern": "Framed by {ARCHITECTURE_ELEMENT} and {FLORA}, <DUAL_SUBJECT_INTERACTION> shows {SCALE_INDICATOR}.",
+      "weight": 0.45
+    }
+  ],
+  "ARCHITECTURAL_DETAIL_CLAUSE": [
+    {
+      "pattern": "The surrounding {ARCHITECTURE_ELEMENT} is {SURFACE_CONDITION}, adorned with {SYMBOL_OR_MOTIF} and {FLORA}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Noticeable {SCALE_INDICATOR} emphasizes {FOCAL_ELEMENT} carved into {MATERIAL}.",
+      "weight": 0.5
+    }
+  ],
+  "CRAFT_AND_DETAIL_FOCUS": [
+    {
+      "pattern": "Centered on {FOCAL_ELEMENT} and {CULINARY_OR_CRAFT_DETAIL}, <SUBJECT_GROUP> {ACTION}.",
+      "weight": 0.55
+    },
+    {
+      "pattern": "Highlighting {MATERIAL} {SURFACE_CONDITION}, <SUBJECT_GROUP> tends to {CULINARY_OR_CRAFT_DETAIL}.",
+      "weight": 0.45
+    }
+  ],
+  "OPTICAL_TECH_CLAUSE": [
+    {
+      "pattern": "Shot on {CAMERA_LENS} using {FILM_STOCK_OR_PROCESS}, pairing {CAMERA_DETAIL} with {COLOR_ACCENT}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Framed via {CAMERA_LENS} and {COMPOSITION_STYLE}, {BOUNDARY_OR_EDGE}, in {COLOR_PALETTE}.",
+      "weight": 0.5
+    }
+  ],
+  "MEDIUM_INTRO": [
+    {
+      "pattern": "{PHOTO_STYLE.article.cap} photograph of",
+      "weight": 0.22
+    },
+    {
+      "pattern": "{ART_STYLE.article.cap} illustration of",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{RENDER_STYLE.article.cap} 3D render of",
+      "weight": 0.16
+    },
+    {
+      "pattern": "{TRADITIONAL_MEDIUM.article.cap} painting depicting",
+      "weight": 0.14
+    },
+    {
+      "pattern": "{DOMAIN_THEME.article.cap} scene rendered as {ART_STYLE.article} piece showing",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{SHOT_TYPE.article.cap} executed as {TRADITIONAL_MEDIUM.article} study of",
+      "weight": 0.06
+    },
+    {
+      "pattern": "{CAMERA_ANGLE.article.cap} {PHOTO_STYLE} capture of",
+      "weight": 0.06
+    },
+    {
+      "pattern": "Inspired by {ARTIST_INFLUENCE_STYLE}, {ART_STYLE.article} work depicting",
+      "weight": 0.06
+    }
+  ],
+  "MEDIUM_INLINE": [
+    {
+      "pattern": "{PHOTO_STYLE.article} photograph",
+      "weight": 0.24
+    },
+    {
+      "pattern": "{ART_STYLE.article} illustration",
+      "weight": 0.22
+    },
+    {
+      "pattern": "{RENDER_STYLE.article} 3D render",
+      "weight": 0.18
+    },
+    {
+      "pattern": "{TRADITIONAL_MEDIUM.article} painting",
+      "weight": 0.16
+    },
+    {
+      "pattern": "{DOMAIN_THEME} {ART_STYLE} composition",
+      "weight": 0.1
+    },
+    {
+      "pattern": "{FILM_STOCK_OR_PROCESS} print",
+      "weight": 0.1
+    }
+  ],
+  "ATMOSPHERE_OPENING": [
+    {
+      "pattern": "Bathed in {LIGHTING},",
+      "weight": 0.22
+    },
+    {
+      "pattern": "Evoking {MOOD.article} mood,",
+      "weight": 0.18
+    },
+    {
+      "pattern": "Framed from {CAMERA_ANGLE.article} perspective,",
+      "weight": 0.16
+    },
+    {
+      "pattern": "Rich with {TEXTURE_DETAIL},",
+      "weight": 0.14
+    },
+    {
+      "pattern": "Steeped in {COLOR_PALETTE},",
+      "weight": 0.14
+    },
+    {
+      "pattern": "Through {WEATHER} at {TIME_OF_DAY},",
+      "weight": 0.16
+    }
+  ],
+  "ENVIRONMENT_OPENING": [
+    {
+      "pattern": "Inside <ENVIRONMENT_NESTED>,",
+      "weight": 0.45
+    },
+    {
+      "pattern": "Across {ADJECTIVE.article} {SETTING} shrouded in {ENVIRONMENT_DETAIL},",
+      "weight": 0.3
+    },
+    {
+      "pattern": "Deep within {SETTING.article} where {ENVIRONMENT_DETAIL} and {FLORA} dominate,",
+      "weight": 0.25
+    }
+  ],
+  "OBJECT_LEAD": [
+    {
+      "pattern": "Centered around <OBJECT_CLUSTER>",
+      "weight": 0.4
+    },
+    {
+      "pattern": "With {FOCAL_ELEMENT} resting in sharp focus",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Anchored by {ADJECTIVE.article} {OBJECT} in the foreground",
+      "weight": 0.25
+    }
+  ],
+  "SPATIAL_ANCHOR": [
+    {
+      "pattern": "deep within <ENVIRONMENT_NESTED>",
+      "weight": 0.4
+    },
+    {
+      "pattern": "at the edge of {ADJECTIVE.article} {SETTING} lined with {ENVIRONMENT_DETAIL}",
+      "weight": 0.3
+    },
+    {
+      "pattern": "amid {ENVIRONMENT_DETAIL} and {FLORA} inside {SETTING.article}",
+      "weight": 0.3
+    }
+  ],
+  "SCENE_COMPACT": [
+    {
+      "pattern": "<SUBJECT_GROUP> {ACTION}",
+      "weight": 0.38
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} in {SETTING.article}",
+      "weight": 0.22
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} holding <OBJECT_CLUSTER>",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{SUBJECT.article} beside {ANIMAL_COMPANION.article}",
+      "weight": 0.2
+    }
+  ],
+  "SUBJECT_FOCUS": [
+    {
+      "pattern": "<SUBJECT_GROUP> {ACTION}, clutching <OBJECT_CLUSTER>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} in {CLOTHING.article}, {POSE} while {ACTION}",
+      "weight": 0.5
+    }
+  ],
+  "DUAL_SUBJECT_INTERACTION": [
+    {
+      "pattern": "<SUBJECT_GROUP> {ACTION} beside {ADJECTIVE.article} {SECONDARY_SUBJECT}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} and {ADJECTIVE.article} {SECONDARY_SUBJECT} sharing <OBJECT_CLUSTER>",
+      "weight": 0.5
+    }
+  ],
+  "SCENE": [
+    {
+      "pattern": "<SUBJECT_GROUP> {ACTION}",
+      "weight": 0.3
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} alongside {ADJECTIVE.article} {SECONDARY_SUBJECT}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{SUBJECT.article} {ACTION} while holding <OBJECT_CLUSTER>",
+      "weight": 0.18
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} {ACTION} near {ANIMAL_COMPANION.article}",
+      "weight": 0.16
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} inspecting <OBJECT_CLUSTER> while {ACTION}",
+      "weight": 0.16
+    }
+  ],
+  "SCENE_EXTENDED": [
+    {
+      "pattern": "<SUBJECT_GROUP> {ACTION} while holding <OBJECT_CLUSTER>, accompanied by two {ADJECTIVE} {SECONDARY_SUBJECT.plural}",
+      "weight": 0.28
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> and {ADJECTIVE.article} {SECONDARY_SUBJECT} {ACTION}, surrounded by scattered {OBJECT.plural} and {ANIMAL_COMPANION.article}",
+      "weight": 0.24
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} in {CLOTHING.article} carrying <OBJECT_CLUSTER> while {ACTION}, watched closely by {ADJECTIVE.article} {SECONDARY_SUBJECT}",
+      "weight": 0.24
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> {ACTION} over <OBJECT_CLUSTER> as {ADJECTIVE.article} {SECONDARY_SUBJECT} lingers nearby",
+      "weight": 0.24
+    }
+  ],
+  "ENVIRONMENT_CLAUSE": [
+    {
+      "pattern": "Set in <ENVIRONMENT_NESTED>,",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Surrounded by {ENVIRONMENT_DETAIL} inside {SETTING.article},",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Located in the heart of {SETTING.article} <DETAIL_LAYER>,",
+      "weight": 0.2
+    },
+    {
+      "pattern": "Anchored within <ENVIRONMENT_NESTED>,",
+      "weight": 0.2
+    }
+  ],
+  "ENVIRONMENT_TRAILING": [
+    {
+      "pattern": "inside <ENVIRONMENT_NESTED>",
+      "weight": 0.4
+    },
+    {
+      "pattern": "amid {ENVIRONMENT_DETAIL} within {SETTING.article}",
+      "weight": 0.3
+    },
+    {
+      "pattern": "deep inside {ADJECTIVE.article} {SETTING} <DETAIL_LAYER>",
+      "weight": 0.3
+    }
+  ],
+  "ENVIRONMENT_EXTENDED": [
+    {
+      "pattern": "Set deep within <ENVIRONMENT_NESTED> <DETAIL_LAYER>,",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Unfolding across {ADJECTIVE.article} {SETTING} crowded with {ENVIRONMENT_DETAIL}, {FLORA}, and <DETAIL_LAYER>,",
+      "weight": 0.5
+    }
+  ],
+  "FOREGROUND_BACKGROUND": [
+    {
+      "pattern": "In the background, {ENVIRONMENT_DETAIL} and {ARCHITECTURE_ELEMENT} frame <ENVIRONMENT_NESTED>.",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Scattered {OBJECT.plural} rest in the foreground against {ENVIRONMENT_DETAIL} and {ATMOSPHERIC_PARTICLE}.",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Closer to the lens, <OBJECT_CLUSTER> catches the light while {ENVIRONMENT_DETAIL} recedes behind.",
+      "weight": 0.3
+    }
+  ],
+  "SENSORY_BRIDGE": [
+    {
+      "pattern": "Every surface reveals {TEXTURE_DETAIL} under {LIGHTING}, {SOUND_CUE}.",
+      "weight": 0.4
+    },
+    {
+      "pattern": "The air feels {MOOD}, thick with {ATMOSPHERIC_PARTICLE} and {SHADOW_DETAIL}.",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Rich {TEXTURE_DETAIL} catches {LIGHT_SOURCE} across the frame.",
+      "weight": 0.25
+    }
+  ],
+  "COMPOSITION_CLAUSE": [
+    {
+      "pattern": "framed as {SHOT_TYPE.article} with {CAMERA_DETAIL}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "composed from {CAMERA_ANGLE.article} perspective",
+      "weight": 0.22
+    },
+    {
+      "pattern": "featuring {COMPOSITION_STYLE} and {COLOR_PALETTE}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "shot from {CAMERA_ANGLE.article} angle using {COMPOSITION_STYLE}",
+      "weight": 0.18
+    },
+    {
+      "pattern": "arranged in {SHOT_TYPE.article} emphasizing {FOCAL_ELEMENT}",
+      "weight": 0.15
+    }
+  ],
+  "DETAIL_EXTENSION": [
+    {
+      "pattern": "emphasizing {TEXTURE_DETAIL} across every surface",
+      "weight": 0.3
+    },
+    {
+      "pattern": "with {COMPOSITION_STYLE} drawing focus toward {FOCAL_ELEMENT}",
+      "weight": 0.3
+    },
+    {
+      "pattern": "highlighted by {CAMERA_DETAIL} and {ATMOSPHERIC_PARTICLE}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "accented with {SHADOW_DETAIL} and {COLOR_ACCENT}",
+      "weight": 0.2
+    }
+  ],
+  "LIGHTING_CLAUSE": [
+    {
+      "pattern": "Illuminated by {LIGHTING} and {LIGHT_SOURCE}, casting {SHADOW_DETAIL}.",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Bathed in {LIGHTING} that highlights {TEXTURE_DETAIL} and {ATMOSPHERIC_PARTICLE}.",
+      "weight": 0.3
+    },
+    {
+      "pattern": "Lit by {LIGHTING}, balancing {SHADOW_DETAIL} with {COLOR_PALETTE}.",
+      "weight": 0.2
+    },
+    {
+      "pattern": "Cut by {LIGHT_SOURCE}, carving {SHADOW_DETAIL} across the scene.",
+      "weight": 0.15
+    }
+  ],
+  "STYLE_CLAUSE": [
+    {
+      "pattern": "The image captures {MOOD.article} atmosphere with {LIGHTING} and {COLOR_ACCENT}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "Rendered with {TEXTURE_DETAIL} and {COLOR_PALETTE}, {BOUNDARY_OR_EDGE}.",
+      "weight": 0.25
+    },
+    {
+      "pattern": "The overall aesthetic blends {DOMAIN_THEME} elements with {EMOTIONAL_TONE}.",
+      "weight": 0.2
+    },
+    {
+      "pattern": "Finished in {COLOR_PALETTE} with {TEXTURE_DETAIL} and {CAMERA_DETAIL}.",
+      "weight": 0.15
+    },
+    {
+      "pattern": "Rooted in {ARTIST_INFLUENCE_STYLE}, it pairs {MOOD} energy with {TEXTURE_DETAIL}.",
+      "weight": 0.15
+    },
+    {
+      "pattern": "Infused with the brushwork and tonal sensitivity of {PAINTER_ARTIST}, finished in {COLOR_PALETTE}.",
+      "weight": 0.15
+    },
+    {
+      "pattern": "Channeling the linework and visual imagination of {ILLUSTRATOR_ARTIST} with {COLOR_ACCENT}.",
+      "weight": 0.15
+    },
+    {
+      "pattern": "Composed with the atmospheric framing of {CINEMA_DIRECTOR_STYLE} and {TEXTURE_DETAIL}.",
+      "weight": 0.15
+    }
+  ],
+  "TECHNICAL_FINISH": [
+    {
+      "pattern": "Captured on {CAMERA_LENS} with {CAMERA_DETAIL}, {COMPOSITION_STYLE}, and {COLOR_PALETTE}.",
+      "weight": 0.4
+    },
+    {
+      "pattern": "The {MOOD} composition pairs {TEXTURE_DETAIL} with {CAMERA_DETAIL}.",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Shot as {SHOT_TYPE.article} using {FILM_STOCK_OR_PROCESS} in {COLOR_PALETTE}.",
+      "weight": 0.25
+    }
+  ],
+  "CINEMATIC_WRAP": [
+    {
+      "pattern": "The final frame balances {COMPOSITION_STYLE}, {SHADOW_DETAIL}, and {COLOR_PALETTE}, {BOUNDARY_OR_EDGE}.",
+      "weight": 0.4
+    },
+    {
+      "pattern": "Crafted with {TEXTURE_DETAIL} and {CAMERA_DETAIL} for {MOOD.article} finish.",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Every element aligns through {COMPOSITION_STYLE}, {COLOR_ACCENT}, and {LIGHTING}.",
+      "weight": 0.25
+    }
+  ],
+  "TEMPORAL_FRAME": [
+    {
+      "pattern": "Frozen at {TIME_OF_DAY} during {ERA.article} moment,",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Captured in the quiet stillness of {TIME_OF_DAY} through {WEATHER},",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Set against {ERA.article} backdrop at {TIME_OF_DAY},",
+      "weight": 0.3
+    }
+  ],
+  "MATERIAL_STORY": [
+    {
+      "pattern": "Every surface of {MATERIAL} appears {SURFACE_CONDITION}, catching {LIGHT_SOURCE}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Crafted from {MATERIAL} {SURFACE_CONDITION}, the scene highlights {CULINARY_OR_CRAFT_DETAIL}.",
+      "weight": 0.5
+    }
+  ],
+  "SYMBOLIC_ANCHOR": [
+    {
+      "pattern": "Marked by {SYMBOL_OR_MOTIF} and {FOCAL_ELEMENT},",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Beneath {SYMBOL_OR_MOTIF} carved into {MATERIAL},",
+      "weight": 0.5
+    }
+  ],
+  "SCALE_PERSPECTIVE": [
+    {
+      "pattern": "Emphasizing {SCALE_INDICATOR},",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Framed to accentuate {SCALE_INDICATOR} against {ARCHITECTURE_ELEMENT},",
+      "weight": 0.5
+    }
+  ],
+  "SENSORY_CLOSE": [
+    {
+      "pattern": "The atmosphere radiates {EMOTIONAL_TONE}, {SOUND_CUE}, {BOUNDARY_OR_EDGE}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Steeped in {EMOTIONAL_TONE} and {ATMOSPHERIC_PARTICLE}, the scene lingers in {COLOR_PALETTE}.",
+      "weight": 0.5
+    }
+  ],
+  "NARRATIVE_HOOK": [
+    {
+      "pattern": "Caught in a fleeting pause during {TIME_OF_DAY},",
+      "weight": 0.35
+    },
+    {
+      "pattern": "Just moments before {WEATHER} sweeps across {SETTING.article},",
+      "weight": 0.35
+    },
+    {
+      "pattern": "In the quiet aftermath of {ERA.article} gathering,",
+      "weight": 0.3
+    }
+  ],
+  "MICRO_MACRO_SHIFT": [
+    {
+      "pattern": "From {FOCAL_ELEMENT} in sharp foreground focus out to {SCALE_INDICATOR},",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Juxtaposing {CULINARY_OR_CRAFT_DETAIL} up close against {ARCHITECTURE_ELEMENT} behind,",
+      "weight": 0.5
+    }
+  ],
+  "TEXTURE_LIGHT_PAIR": [
+    {
+      "pattern": "{LIGHT_SOURCE} grazes across {MATERIAL} {SURFACE_CONDITION},",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Slanted {LIGHTING} catches {TEXTURE_DETAIL} and {ATMOSPHERIC_PARTICLE},",
+      "weight": 0.5
+    }
+  ],
+  "DUAL_ENVIRONMENT_CONTRAST": [
+    {
+      "pattern": "Where {FLORA} reclaims {ARCHITECTURE_ELEMENT} {SURFACE_CONDITION},",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Between {ENVIRONMENT_DETAIL} and the open expanse of {SETTING.article},",
+      "weight": 0.5
+    }
+  ],
+  "ACTION_SEQUENCE": [
+    {
+      "pattern": "{POSE} while {ACTION} with <OBJECT_CLUSTER>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "pausing from {ACTION} to tend to {FOCAL_ELEMENT} beside {ANIMAL_COMPANION.article}",
+      "weight": 0.5
+    }
+  ],
+  "ATMOSPHERIC_WRAP": [
+    {
+      "pattern": "Drenched in {COLOR_PALETTE} and {COLOR_ACCENT}, the frame hums with {EMOTIONAL_TONE}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Framed {BOUNDARY_OR_EDGE}, the entire scene resonates with {EMOTIONAL_TONE}, {SOUND_CUE}.",
+      "weight": 0.5
+    }
+  ],
+  "MYTHIC_ENCOUNTER": [
+    {
+      "pattern": "{ADJECTIVE.article} {MYTHIC_CREATURE} emerging beneath {CELESTIAL_SKY}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> facing {ADJECTIVE.article} {MYTHIC_CREATURE} amid {FLORA}",
+      "weight": 0.5
+    }
+  ],
+  "CULINARY_TABLEAU": [
+    {
+      "pattern": "centered on {CULINARY_DISH} served over {TEXTILE_PATTERN}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "featuring {CULINARY_DISH} alongside {CULINARY_OR_CRAFT_DETAIL}",
+      "weight": 0.5
+    }
+  ],
+  "SKY_AND_OPTICS": [
+    {
+      "pattern": "Beneath {CELESTIAL_SKY}, {OPTICAL_ARTIFACT} shapes the frame.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Set under {CELESTIAL_SKY}, the lens captures {OPTICAL_ARTIFACT} across {MATERIAL}.",
+      "weight": 0.5
+    }
+  ],
+  "ARCHITECTURAL_TEXTILE": [
+    {
+      "pattern": "Framed by {ARCHITECTURAL_STYLE} stonework draped in {TEXTILE_PATTERN},",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Inside {ARCHITECTURAL_STYLE.article} interior accented with {TEXTILE_PATTERN},",
+      "weight": 0.5
+    }
+  ],
+  "GALLERY_FINISH": [
+    {
+      "pattern": "Presented with {OPTICAL_ARTIFACT}, the composition unites {TEXTURE_DETAIL} and {COLOR_PALETTE}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Finished in {COLOR_PALETTE} with {COLOR_ACCENT}, {BOUNDARY_OR_EDGE}.",
+      "weight": 0.5
+    }
+  ],
+  "LIGHT_AND_MATERIAL": [
+    {
+      "pattern": "Slanted {LIGHT_SOURCE} plays across {MATERIAL} {SURFACE_CONDITION}, casting {SHADOW_DETAIL}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Bathed in {LIGHTING}, {MATERIAL} reveals {TEXTURE_DETAIL} and {COLOR_ACCENT}.",
+      "weight": 0.5
+    }
+  ],
+  "WEATHER_OPENING": [
+    {
+      "pattern": "Through {WEATHER} beneath {CELESTIAL_SKY},",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Veiled in {WEATHER} at {TIME_OF_DAY},",
+      "weight": 0.5
+    }
+  ],
+  "DUAL_SCENE_BRIDGE": [
+    {
+      "pattern": "Between {FOCAL_ELEMENT} in the foreground and {ARCHITECTURE_ELEMENT} behind, {ATMOSPHERIC_PARTICLE} drifts.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Across {MATERIAL} {SURFACE_CONDITION}, {LIGHT_SOURCE} links the foreground to {SETTING.article}.",
+      "weight": 0.5
+    }
+  ],
+  "FLORA_AND_FAUNA": [
+    {
+      "pattern": "Surrounded by {FLORA}, {ANIMAL_COMPANION.article} lingers quietly nearby.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Amid {FLORA} and {ATMOSPHERIC_PARTICLE}, {ANIMAL_COMPANION.article} watches the scene.",
+      "weight": 0.5
+    }
+  ],
+  "CLOTHING_DETAIL": [
+    {
+      "pattern": "dressed in {CLOTHING.article} woven from {TEXTILE_PATTERN}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "wearing {CLOTHING.article} accented with {TEXTILE_PATTERN}",
+      "weight": 0.5
+    }
+  ],
+  "GROUP_GATHERING": [
+    {
+      "pattern": "{CROWD_OR_GROUP.article} gathered around <OBJECT_CLUSTER>",
+      "weight": 0.4
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT}, {ADJECTIVE.article} {SECONDARY_SUBJECT}, and {CROWD_OR_GROUP.article} {ACTION}",
+      "weight": 0.35
+    },
+    {
+      "pattern": "two {ADJECTIVE} {SUBJECT.plural} {ACTION} beside {CROWD_OR_GROUP.article}",
+      "weight": 0.25
+    }
+  ],
+  "ENSEMBLE_INTERACTION": [
+    {
+      "pattern": "<SUBJECT_GROUP> and {ADJECTIVE.article} {SECONDARY_SUBJECT} {ACTION} while {CROWD_OR_GROUP.article} watches nearby",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{CROWD_OR_GROUP.article} dressed in {TEXTILE_PATTERN} {ACTION} alongside <SUBJECT_GROUP>",
+      "weight": 0.5
+    }
+  ],
+  "CROWD_BACKDROP": [
+    {
+      "pattern": "In the background, {CROWD_OR_GROUP.article} moves through {ENVIRONMENT_DETAIL}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Beyond them, {CROWD_OR_GROUP.article} mingles amid {FLORA} and {ARCHITECTURE_ELEMENT}.",
+      "weight": 0.5
+    }
+  ],
+  "TERRAIN_AND_WATER": [
+    {
+      "pattern": "across {LANDFORM_OR_TERRAIN} beside {WATER_FEATURE.article}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "overlooking {WATER_FEATURE.article} carved into {LANDFORM_OR_TERRAIN}",
+      "weight": 0.5
+    }
+  ],
+  "INTERIOR_VIGNETTE": [
+    {
+      "pattern": "featuring {FURNITURE_OR_FIXTURE.article} and {ARCHITECTURAL_INTERIOR_DETAIL}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "arranged around {FURNITURE_OR_FIXTURE.article} beneath {ARCHITECTURAL_INTERIOR_DETAIL}",
+      "weight": 0.5
+    }
+  ],
+  "SOCIAL_DYNAMIC": [
+    {
+      "pattern": "{CROWD_OR_GROUP.article} {GESTURE_OR_INTERACTION} while {ACTION}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<SUBJECT_GROUP> in {HEADWEAR_OR_ACCESSORY.article} {GESTURE_OR_INTERACTION} with {CROWD_OR_GROUP.article}",
+      "weight": 0.5
+    }
+  ],
+  "CLIMATE_AND_SKY": [
+    {
+      "pattern": "During {SEASON_OR_CLIMATE} beneath {CELESTIAL_SKY},",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Set in {SEASON_OR_CLIMATE} under {CELESTIAL_SKY},",
+      "weight": 0.5
+    }
+  ],
+  "ARTIFACT_FOCUS": [
+    {
+      "pattern": "holding {INSTRUMENT_OR_ARTIFACT.article} while wearing {HEADWEAR_OR_ACCESSORY.article}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "examining {INSTRUMENT_OR_ARTIFACT.article} beside {FOOD_OR_DRINK_DETAIL}",
+      "weight": 0.5
+    }
+  ],
+  "OPTICAL_HARMONY": [
+    {
+      "pattern": "Rendered with {COLOR_HARMONY}, {CAMERA_MOVEMENT_FEEL}, and {OPTICAL_ARTIFACT}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Shot with {CAMERA_MOVEMENT_FEEL} and {OPTICAL_ARTIFACT}, unified by {COLOR_HARMONY}.",
+      "weight": 0.5
+    }
+  ],
+  "LIGHT_POETRY": [
+    {
+      "pattern": "{LIGHT_SOURCE.cap} fills the frame, {LIGHT_BEHAVIOR}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Natural {LIGHTING} enters the scene, {LIGHT_BEHAVIOR}.",
+      "weight": 0.5
+    }
+  ],
+  "FEAST_AND_TABLE": [
+    {
+      "pattern": "gathered around {FURNITURE_OR_FIXTURE.article} laden with {FOOD_OR_DRINK_DETAIL} and {CULINARY_DISH}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "sharing {FOOD_OR_DRINK_DETAIL} and {CULINARY_DISH} over {TEXTILE_PATTERN}",
+      "weight": 0.5
+    }
+  ],
+  "MULTI_GROUP_PANORAMA": [
+    {
+      "pattern": "In the foreground, <SOCIAL_DYNAMIC>, while {CROWD_OR_GROUP.article} gathers <TERRAIN_AND_WATER>.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "While <GROUP_GATHERING> <INTERIOR_VIGNETTE>, {CROWD_OR_GROUP.article} lingers nearby.",
+      "weight": 0.5
+    }
+  ],
+  "CHARACTER_ENSEMBLE_DETAIL": [
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} in {HEADWEAR_OR_ACCESSORY.article} and {CLOTHING.article}, <ARTIFACT_FOCUS>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{CROWD_OR_GROUP.article} dressed in {TEXTILE_PATTERN}, {GESTURE_OR_INTERACTION}",
+      "weight": 0.5
+    }
+  ]
+}
