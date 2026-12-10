@@ -14,12 +14,21 @@ def md_inline_to_roff(text: str) -> str:
     return text.strip()
 
 
-def build_manpage(readme_path: Path, out_path: Path) -> None:
+def detect_version() -> str:
+    cargo = Path("Cargo.toml")
+    if cargo.exists():
+        m = re.search(r'^version\s*=\s*"([^"]+)"', cargo.read_text(encoding="utf-8"), re.M)
+        if m:
+            return m.group(1)
+    return "0.1.0"
+
+def build_manpage(readme_path: Path, out_path: Path, version: str | None = None) -> None:
+    version = version or detect_version()
     lines = readme_path.read_text(encoding="utf-8").splitlines()
     today = date.today().isoformat()
 
     roff = [
-        f'.TH PROMPTGEN 1 "{today}" "promptgen 0.1.0" "User Commands"',
+        f'.TH PROMPTGEN 1 "{today}" "promptgen {version}" "User Commands"',
         ".SH NAME",
         "promptgen \\- creative image prompt builder and responsive terminal playground",
         ".SH SYNOPSIS",
@@ -78,4 +87,5 @@ def build_manpage(readme_path: Path, out_path: Path) -> None:
 if __name__ == "__main__":
     src = Path(sys.argv[1] if len(sys.argv) > 1 else "README.md")
     dst = Path(sys.argv[2] if len(sys.argv) > 2 else "dist/man/promptgen.1")
-    build_manpage(src, dst)
+    ver = sys.argv[3] if len(sys.argv) > 3 else None
+    build_manpage(src, dst, ver)
