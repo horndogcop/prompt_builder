@@ -155976,10 +155976,10 @@
       "botanical": 5.0
     },
     "exclude_tags": [
-      "horror",
-      "dark",
       "apocalyptic",
       "cyberpunk",
+      "dark",
+      "horror",
       "noir"
     ],
     "rule_overrides": {
@@ -156002,9 +156002,9 @@
     "exclude_tags": [
       "cyberpunk",
       "neon",
-      "vaporwave",
       "pixel",
-      "scifi"
+      "scifi",
+      "vaporwave"
     ],
     "rule_overrides": {
       "PROMPT_LONG": [
@@ -156024,9 +156024,9 @@
       "art_deco": 5.0
     },
     "exclude_tags": [
-      "minimalist",
+      "clay",
       "liminal",
-      "clay"
+      "minimalist"
     ],
     "rule_overrides": {
       "PROMPT_LONG": [
@@ -156046,12 +156046,12 @@
       "realistic": 5.5
     },
     "exclude_tags": [
-      "scifi",
+      "biopunk",
       "cyberpunk",
       "neon",
-      "vaporwave",
       "pixel",
-      "biopunk"
+      "scifi",
+      "vaporwave"
     ],
     "rule_overrides": {
       "PROMPT_LONG": [
