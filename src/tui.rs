@@ -208,14 +208,14 @@ impl<'a> TuiApp<'a> {
                 return;
             }
         };
-        let (grammar, _) = self.engine.apply_themes(
+        let applied = self.engine.apply_themes(
             &weighted,
             &self.extra_excludes,
             self.exclude_artists,
             self.group_only,
         );
         let len = self.lengths[self.length_idx];
-        match self.engine.build_template(len, &grammar, &mut self.rng) {
+        match self.engine.build_template(len, &applied.0, &mut self.rng) {
             Ok(tpl) => {
                 self.template = tpl;
                 self.reroll_unlocked_with(weighted);
@@ -242,12 +242,13 @@ impl<'a> TuiApp<'a> {
                 .join(" + ")
         };
 
-        let (_, vocab) = self.engine.apply_themes(
+        let applied = self.engine.apply_themes(
             &weighted,
             &self.extra_excludes,
             self.exclude_artists,
             self.group_only,
         );
+        let vocab = &applied.1;
         let prefer_long = self.lengths[self.length_idx] == "max";
         let spans = self.engine.parse_slot_spans(&self.template);
 
@@ -354,12 +355,13 @@ impl<'a> TuiApp<'a> {
         let Ok(weighted) = self.engine.resolve_themes(spec.as_deref(), &mut self.rng) else {
             return;
         };
-        let (_, vocab) = self.engine.apply_themes(
+        let applied = self.engine.apply_themes(
             &weighted,
             &self.extra_excludes,
             self.exclude_artists,
             self.group_only,
         );
+        let vocab = &applied.1;
         let prefer_long = self.lengths[self.length_idx] == "max";
 
         let mut used: HashSet<String> = self
@@ -397,14 +399,15 @@ impl<'a> TuiApp<'a> {
         let Ok(weighted) = self.engine.resolve_themes(spec.as_deref(), &mut self.rng) else {
             return;
         };
-        let (_, vocab) = self.engine.apply_themes(
+        let applied = self.engine.apply_themes(
             &weighted,
             &self.extra_excludes,
             self.exclude_artists,
             self.group_only,
         );
+        let vocab = &applied.1;
 
-        let Some(entries) = vocab.get(&slot_key) else {
+        let Some(entries) = vocab.get(slot_key.as_str()) else {
             return;
         };
         let mut items: Vec<PickerEntry> = entries

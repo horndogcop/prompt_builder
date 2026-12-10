@@ -5,6 +5,7 @@ use rand::prelude::*;
 use regex::{Captures, Regex};
 use std::collections::{HashMap, HashSet};
 use std::fs;
+use std::sync::{Arc, RwLock};
 use std::path::Path;
 
 pub const EMBEDDED_DATA_ZST: &[u8] = include_bytes!(concat!(env!("OUT_DIR"), "/embedded_data.bin.zst"));
@@ -23,6 +24,7 @@ pub struct PromptEngine {
     space_re: Regex,
     punct_re: Regex,
     sentence_re: Regex,
+    theme_cache: RwLock<HashMap<String, Arc<(GrammarMap, VocabMap)>>>,
 }
 
 impl PromptEngine {
@@ -95,6 +97,7 @@ impl PromptEngine {
             space_re: Regex::new(r"\s+").unwrap(),
             punct_re: Regex::new(r"\s+([,.!?;:])").unwrap(),
             sentence_re: Regex::new(r"([.!?]\s+)").unwrap(),
+            theme_cache: RwLock::new(HashMap::new()),
         })
     }
 
@@ -225,14 +228,25 @@ impl PromptEngine {
         extra_excludes: &HashSet<String>,
         exclude_artists: bool,
         group_only: bool,
-    ) -> (GrammarMap, VocabMap) {
+    ) -> Arc<(GrammarMap, VocabMap)> {
+        let cache_key = build_theme_cache_key(
+            weighted_themes,
+            extra_excludes,
+            exclude_artists,
+            group_only,
+        );
+        if let Ok(guard) = self.theme_cache.read() {
+            if let Some(cached) = guard.get(&cache_key) {
+                return Arc::clone(cached);
+            }
+        }
         let mut grammar = self.base_grammar.clone();
         let mut vocab = self.base_vocab.clone();
 
         if !weighted_themes.is_empty() {
             let mut merged_overrides: HashMap<Text, Vec<GrammarBranch>> = HashMap::new();
             for (name, ratio) in weighted_themes {
-                if let Some(theme) = self.themes.get(name) {
+                if let Some(theme) = self.themes.get(name.as_str()) {
                     for (rule_key, patterns) in &theme.rule_overrides {
                         let rule_total: f64 = patterns
                             .iter()
@@ -302,7 +316,7 @@ impl PromptEngine {
         let mut theme_excludes: HashSet<String> = HashSet::new();
 
         for (name, ratio) in weighted_themes {
-            if let Some(theme) = self.themes.get(name) {
+            if let Some(theme) = self.themes.get(name.as_str()) {
                 for (tag, &mult) in &theme.tag_multipliers {
                     let norm = tag.trim().to_lowercase();
                     *tag_deltas.entry(norm.clone()).or_insert(0.0) += (mult - 1.0) * ratio;
@@ -362,7 +376,11 @@ impl PromptEngine {
             }
         }
 
-        (grammar, vocab)
+        let packed = Arc::new((grammar, vocab));
+        if let Ok(mut guard) = self.theme_cache.write() {
+            guard.insert(cache_key, Arc::clone(&packed));
+        }
+        packed
     }
 
     pub fn build_template<R: Rng>(
@@ -402,7 +420,7 @@ impl PromptEngine {
 
             for (start, end, rule_name) in matches.into_iter().rev() {
                 let candidates = grammar
-                    .get(&rule_name)
+                    .get(rule_name.as_str())
                     .ok_or_else(|| anyhow!("Undefined grammar rule: <{}>", rule_name))?;
 
                 let count = rule_counts.entry(rule_name.clone()).or_insert(0);
@@ -534,8 +552,9 @@ impl PromptEngine {
         rng: &mut R,
     ) -> Result<GeneratedPrompt> {
         let weighted = self.resolve_themes(theme_spec, rng)?;
-        let (grammar, vocab) =
+        let applied =
             self.apply_themes(&weighted, extra_excludes, exclude_artists, group_only);
+        let (grammar, vocab) = (&applied.0, &applied.1);
 
         let template = match locked_template {
             Some(t) => t.to_string(),
@@ -687,4 +706,30 @@ fn parse_weight(raw: &str, ctx: &str) -> Result<f64> {
         bail!("Theme weight must be positive in '{}', got {}", ctx, val);
     }
     Ok(val)
+}
+
+fn build_theme_cache_key(
+    weighted_themes: &[(String, f64)],
+    extra_excludes: &HashSet<String>,
+    exclude_artists: bool,
+    group_only: bool,
+) -> String {
+    let mut key = String::with_capacity(96);
+    for (name, ratio) in weighted_themes {
+        key.push_str(name);
+        key.push(':');
+        key.push_str(&format!("{:.6}", ratio));
+        key.push('+');
+    }
+    key.push('|');
+    let mut sorted_ex: Vec<&str> = extra_excludes.iter().map(String::as_str).collect();
+    sorted_ex.sort_unstable();
+    for ex in sorted_ex {
+        key.push_str(ex);
+        key.push(',');
+    }
+    key.push('|');
+    key.push(if exclude_artists { '1' } else { '0' });
+    key.push(if group_only { '1' } else { '0' });
+    key
 }

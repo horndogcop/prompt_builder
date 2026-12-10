@@ -8,6 +8,7 @@ use clap::{Parser, Subcommand};
 use engine::PromptEngine;
 use model::GeneratedPrompt;
 use rand::prelude::*;
+use rayon::prelude::*;
 use regex::Regex;
 use serde_json::Value;
 use std::collections::{HashMap, HashSet};
@@ -296,47 +297,71 @@ fn main() -> Result<()> {
             }
 
             let actual_seed = seed.unwrap_or_else(|| rand::thread_rng().gen());
-            let mut rng = StdRng::seed_from_u64(actual_seed);
             let extra_excludes = parse_excludes(exclude.as_deref());
 
+            // Pre-warm the theme cache once on the main thread when using a deterministic non-random theme
+            if let Some(ref t_spec) = theme {
+                if !t_spec.to_ascii_lowercase().contains("random") {
+                    let mut warm_rng = StdRng::seed_from_u64(actual_seed);
+                    if let Ok(weighted) = engine.resolve_themes(Some(t_spec.as_str()), &mut warm_rng) {
+                        let _ = engine.apply_themes(&weighted, &extra_excludes, exclude_artists, group_only);
+                    }
+                }
+            }
+
+            // Generate each prompt slot in parallel across all CPU cores with deterministic per-index seeds
+            let parallel_items: Vec<Result<Option<GeneratedPrompt>>> = (0..count)
+                .into_par_iter()
+                .map(|idx| {
+                    let mut local_rng = StdRng::seed_from_u64(actual_seed.wrapping_add(idx as u64));
+                    for attempt in 0..25u64 {
+                        if attempt > 0 {
+                            let retry_seed = actual_seed
+                                .wrapping_add((idx as u64).wrapping_mul(1_000_003))
+                                .wrapping_add(attempt);
+                            local_rng = StdRng::seed_from_u64(retry_seed);
+                        }
+                        let item = engine.generate(
+                            &length,
+                            theme.as_deref(),
+                            template.as_deref(),
+                            &extra_excludes,
+                            exclude_artists,
+                            group_only,
+                            actual_seed,
+                            &mut local_rng,
+                        )?;
+
+                        if let Some(min_w) = min_words {
+                            if item.word_count < min_w {
+                                continue;
+                            }
+                        }
+                        if let Some(max_w) = max_words {
+                            if item.word_count > max_w {
+                                continue;
+                            }
+                        }
+                        return Ok(Some(item));
+                    }
+                    Ok(None)
+                })
+                .collect();
+
             let mut results: Vec<GeneratedPrompt> = Vec::with_capacity(count);
-            let max_attempts = (count * 25).max(250);
-            let mut attempts = 0;
-
-            while results.len() < count && attempts < max_attempts {
-                attempts += 1;
-                let item = engine.generate(
-                    &length,
-                    theme.as_deref(),
-                    template.as_deref(),
-                    &extra_excludes,
-                    exclude_artists,
-                    group_only,
-                    actual_seed,
-                    &mut rng,
-                )?;
-
-                if let Some(min_w) = min_words {
-                    if item.word_count < min_w {
-                        continue;
-                    }
+            for res in parallel_items {
+                if let Some(item) = res? {
+                    results.push(item);
                 }
-                if let Some(max_w) = max_words {
-                    if item.word_count > max_w {
-                        continue;
-                    }
-                }
-                results.push(item);
             }
 
             if results.len() < count {
                 eprintln!(
-                    "Warning: Only matched {}/{} prompts within word window [{}..{}] after {} attempts.",
+                    "Warning: Only matched {}/{} prompts within word window [{}..{}].",
                     results.len(),
                     count,
                     min_words.unwrap_or(0),
                     max_words.map(|m| m.to_string()).unwrap_or_else(|| "inf".to_string()),
-                    attempts
                 );
             }
 
