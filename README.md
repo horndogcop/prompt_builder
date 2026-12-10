@@ -1,23 +1,62 @@
 # Grammar-Based Image Prompt Builder & Responsive TUI
 
-A zero-dependency Python engine for generating richly structured, era-accurate natural-language image prompts from recursive context-free grammars, tagged vocabulary pools, and weighted theme blends.
+A dual **Rust** (single compiled binary with embedded configs) and **zero-dependency Python** engine for generating richly structured, era-accurate natural-language image prompts from recursive context-free grammars, tagged vocabulary pools, and weighted theme blends.
 
 ## Project Structure
 
-| File | Role |
+| File / Directory | Role |
 | :--- | :--- |
-| `prompt_builder.py` | Core CLI generator supporting weighted theme blending, IDF tag balancing, word-count windows, ANSI color output, and batch exports. |
-| `tui_playground.py` | Responsive `curses` TUI (auto-adapting to landscape and portrait terminals) with live slot browsing, locking, and theme mixing. |
-| `grammar.json` | 70 recursive and modular grammar rules across 4 length tiers (`short`, `medium`, `long`, `max`). |
-| `vocab.json` | 1,150+ weighted vocabulary entries organized across 70 domain-specific slots and 72 semantic tags. |
-| `themes.json` | 332 curated aesthetic, era, medium, and biome themes with `tag_multipliers`, `exclude_tags`, and `rule_overrides`. |
+| `Cargo.toml`, `src/*.rs` | Compiled Rust binary (`promptgen`) combining `generate`, `tui`, `lint`, `audit`, and `merge` with `grammar.json`, `vocab.json`, and `themes.json` embedded as fallbacks. |
+| `prompt_builder.py` | Python CLI generator supporting weighted theme blending, IDF tag balancing, ANSI color output, clipboard copy, word-count windows, and batch exports. |
+| `tui_playground.py` | Python responsive `curses` TUI (auto-adapting to landscape and portrait terminals) with live slot browsing, locking, and 2-theme ratio mixing. |
 | `lint_config.py` | Static validator checking undefined rules/slots, invalid modifiers, tag conflicts, and inductive recursive base cases. |
 | `audit_coverage.py` | Coverage analyzer flagging underrepresented tags, thin slots, starved themes, and underused grammar rules. |
 | `merge_json.py` | Safe deep-merge utility for adding new vocabulary slots or theme packs without overwriting existing entries. |
+| `grammar.json` | 70 recursive and modular grammar rules across 4 length tiers (`short`, `medium`, `long`, `max`). |
+| `vocab.json` | 1,150+ weighted vocabulary entries organized across 70 domain-specific slots and 72 semantic tags. |
+| `themes.json` | 332 curated aesthetic, era, medium, and biome themes with `tag_multipliers`, `exclude_tags`, and `rule_overrides`. |
+| `pyproject.toml`, `Makefile` | Python packaging metadata and one-word task shortcuts (`make tui`, `make lint`, `make audit`, `make rust-build`). |
 
 ---
 
-## 1. CLI Generator (`prompt_builder.py`)
+## 1. Quick Start: Rust Binary (`promptgen`)
+
+### Build & Global Install
+
+```bash
+# Build optimized release binary at ./target/release/promptgen
+cargo build --release
+
+# Optional: Install globally on your PATH (runs from any directory using embedded JSON configs)
+cargo install --path .
+```
+
+### Rust Subcommands (`generate`, `tui`, `lint`, `audit`, `merge`)
+
+```bash
+# 1. Generate a weighted 70/30 theme blend with ANSI colors and clipboard copy
+./target/release/promptgen generate --theme cyberpunk:0.7+feudal_japan:0.3 --length long --color on --clip
+
+# 2. High-speed batch generation (10,000 prompts) with word-count bounds and stats
+./target/release/promptgen generate --theme random:2 --length long --min-words 65 --max-words 110 --count 10000 --output batch_10k.jsonl --stats
+
+# 3. Launch the responsive landscape/portrait ratatui TUI
+./target/release/promptgen tui --theme cyberpunk --secondary-theme feudal_japan --ratio 0.75 --length max --clip
+
+# 4. Validate configs & run 6-point coverage audit
+./target/release/promptgen lint --strict
+./target/release/promptgen audit
+
+# 5. Safely deep-merge a JSON patch with dry-run or .bak backup
+./target/release/promptgen merge vocab.json new_vocab_patch.json --dry-run
+./target/release/promptgen merge themes.json new_themes_patch.json --backup
+```
+
+*Note: Global flags `--grammar <PATH>`, `--vocab <PATH>`, and `--themes <PATH>` work on every subcommand. When omitted, `promptgen` automatically loads local `./grammar.json`, `./vocab.json`, and `./themes.json` if present, or falls back to the copies baked inside the binary.*
+
+---
+
+## 2. Python CLI Generator (`prompt_builder.py`)
 
 ### Common Usage Examples
 
@@ -35,7 +74,7 @@ python3 prompt_builder.py --theme pastoral_meadow_idyll --length long --group-on
 python3 prompt_builder.py --theme random --length long --count 500 --output prompts.jsonl --stats
 ```
 
-### CLI Flags Reference
+### Shared Generator Flags (`promptgen generate` & `prompt_builder.py`)
 
 | Flag | Default | Description |
 | :--- | :--- | :--- |
@@ -56,25 +95,14 @@ python3 prompt_builder.py --theme random --length long --count 500 --output prom
 | `--color {auto,on,off}` | `auto` | Controls ANSI terminal color output across prompts, slot highlights, and `--stats` (respects `NO_COLOR`). |
 | `--clip` | `False` | Copies generated prompt(s) to the system clipboard (`pbcopy`, `wl-copy`, `xclip`, or `xsel`). |
 | `--quiet` | `False` | Suppresses printing individual prompts to stdout. |
-| `--grammar`, `--vocab`, `--themes` | `*.json` | Custom file paths for configuration JSON files. |
 
 ---
 
-## 2. Interactive TUI Playground (`tui_playground.py`)
+## 3. Interactive TUI Playground (`promptgen tui` & `tui_playground.py`)
 
-Automatically switches between a **side-by-side landscape layout** (wide terminals) and a **stacked portrait layout** (narrow panes or vertical monitors), including live resize handling.
+Both the Rust (`ratatui`) and Python (`curses`) TUIs automatically switch between a **side-by-side landscape layout** (wide terminals) and a **stacked portrait layout** (narrow panes or vertical monitors), including live resize handling.
 
-### Launch Examples
-
-```bash
-# Boot directly into a 75/25 weighted blend with auto-clipboard copy
-python3 tui_playground.py --theme cyberpunk --secondary-theme feudal_japan --ratio 0.75 --length max --clip
-
-# Launch with fixed seed, ensemble mode, tag exclusions, and custom favorites file
-python3 tui_playground.py --theme pastoral_meadow_idyll --group-only --exclude horror,scifi --seed 42 --favorites pastoral_picks
-```
-
-### TUI Launch Flags Reference
+### TUI Launch Flags
 
 | Flag | Default | Description |
 | :--- | :--- | :--- |
@@ -91,9 +119,8 @@ python3 tui_playground.py --theme pastoral_meadow_idyll --group-only --exclude h
 | `--favorites NAME` | `favorites` | Base filename for saved favorites (`<NAME>.txt` and `<NAME>.jsonl`). |
 | `--color {auto,on,off}` | `auto` | Terminal color mode (`auto`, `on`, or `off` for monochrome). |
 | `--clip` | `False` | Automatically copies every rolled or saved prompt to the system clipboard. |
-| `--grammar`, `--vocab`, `--themes` | `*.json` | Custom file paths for configuration JSON files. |
 
-### Keyboard Shortcuts
+### TUI Keyboard Shortcuts
 
 | Key | Action |
 | :--- | :--- |
@@ -102,8 +129,7 @@ python3 tui_playground.py --theme pastoral_meadow_idyll --group-only --exclude h
 | `Up` / `Down` or `j` / `k` | Navigate through filled vocabulary slots (highlights active phrase in live preview). |
 | `Enter` | Open the **Inline Slot Value Browser** (type to filter values/tags, `Enter` to pick & auto-lock, `Esc` to cancel). |
 | `v` | Randomly reroll **only** the currently highlighted slot. |
-| `l` | Lock or unlock the highlighted slot (`[L]`). |
-| `u` | Unlock all slots. |
+| `l` / `u` | Lock or unlock the highlighted slot (`[L]`) / Unlock all slots. |
 | `t` / `p` | Cycle next / previous Primary Theme. |
 | `T` / `P` | Cycle next / previous Secondary Theme (for live 2-theme blending). |
 | `+` / `-` | Adjust Primary vs. Secondary theme blend ratio in 10% increments. |
@@ -118,7 +144,7 @@ python3 tui_playground.py --theme pastoral_meadow_idyll --group-only --exclude h
 
 ---
 
-## 3. Grammar Syntax & Inline Modifiers
+## 4. Grammar Syntax & Inline Modifiers
 
 ### Grammar Rules (`<RULE_NAME>`)
 * Rules are defined in `grammar.json` as lists of weighted objects: `{"pattern": "...", "weight": 0.15}`.
@@ -137,21 +163,3 @@ Slots pull weighted items from `vocab.json` and transform them left-to-right usi
 | `.lower` | Converts the entire phrase to lowercase. | `"ancient owl"` |
 
 **Chaining Example:** `{SUBJECT.article.cap}` -> `"An ancient owl"`, `{SECONDARY_SUBJECT.plural}` -> `"clockwork owls"`.
-
----
-
-## 4. Linting, Auditing & Merging Configs
-
-Always validate configuration edits before running large batch jobs:
-
-```bash
-# Strict lint check (verifies all rules, slots, modifiers, theme tags, and recursive base cases)
-python3 lint_config.py --strict
-
-# Full coverage audit (checks tag density, slot depth, theme matches, and unused rules)
-python3 audit_coverage.py
-
-# Safely merge new vocabulary or theme JSON files without overwriting existing keys
-python3 merge_json.py vocab.json new_vocab_patch.json
-python3 merge_json.py themes.json new_themes_patch.json
-```

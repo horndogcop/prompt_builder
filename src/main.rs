@@ -1,0 +1,651 @@
+mod audit;
+mod engine;
+mod model;
+mod tui;
+
+use anyhow::{bail, Result};
+use clap::{Parser, Subcommand};
+use engine::PromptEngine;
+use model::GeneratedPrompt;
+use rand::prelude::*;
+use regex::Regex;
+use serde_json::Value;
+use std::collections::{HashMap, HashSet};
+use std::fs::{self, File};
+use std::io::{self, IsTerminal, Write};
+use std::path::{Path, PathBuf};
+use std::process::{Command, Stdio};
+use tui::{run_tui, TuiLaunchConfig};
+
+#[derive(Parser)]
+#[command(
+    name = "promptgen",
+    version,
+    about = "Compiled Rust grammar-based image prompt builder, responsive TUI, linter, auditor, and config merger."
+)]
+struct Cli {
+    #[arg(long, global = true)]
+    grammar: Option<PathBuf>,
+
+    #[arg(long, global = true)]
+    vocab: Option<PathBuf>,
+
+    #[arg(long, global = true)]
+    themes: Option<PathBuf>,
+
+    #[command(subcommand)]
+    command: Option<Commands>,
+}
+
+#[derive(Subcommand)]
+enum Commands {
+    /// Generate one or more prompts from the CLI
+    Generate {
+        #[arg(long, default_value = "medium")]
+        length: String,
+        #[arg(long)]
+        theme: Option<String>,
+        #[arg(long)]
+        list_themes: bool,
+        #[arg(long)]
+        group_only: bool,
+        #[arg(long)]
+        exclude: Option<String>,
+        #[arg(long)]
+        exclude_artists: bool,
+        #[arg(long, default_value_t = 0.55)]
+        tag_balance: f64,
+        #[arg(long)]
+        min_words: Option<usize>,
+        #[arg(long)]
+        max_words: Option<usize>,
+        #[arg(long, default_value_t = 1)]
+        count: usize,
+        #[arg(long)]
+        seed: Option<u64>,
+        #[arg(long)]
+        template: Option<String>,
+        #[arg(long)]
+        output: Option<PathBuf>,
+        #[arg(long)]
+        stats: bool,
+        #[arg(long, default_value = "auto")]
+        color: String,
+        #[arg(long)]
+        clip: bool,
+        #[arg(long)]
+        quiet: bool,
+    },
+    /// Launch the responsive landscape/portrait interactive TUI playground
+    Tui {
+        #[arg(long, default_value = "random")]
+        theme: String,
+        #[arg(long, default_value = "none")]
+        secondary_theme: String,
+        #[arg(long, default_value_t = 0.70)]
+        ratio: f64,
+        #[arg(long, default_value = "long")]
+        length: String,
+        #[arg(long)]
+        group_only: bool,
+        #[arg(long)]
+        exclude: Option<String>,
+        #[arg(long)]
+        exclude_artists: bool,
+        #[arg(long, default_value_t = 0.55)]
+        tag_balance: f64,
+        #[arg(long)]
+        seed: Option<u64>,
+        #[arg(long)]
+        template: Option<String>,
+        #[arg(long, default_value = "favorites")]
+        favorites: String,
+        #[arg(long, default_value = "auto")]
+        color: String,
+        #[arg(long)]
+        clip: bool,
+    },
+    /// Lint grammar, vocabulary, and themes for syntax errors and recursive base cases
+    Lint {
+        #[arg(long)]
+        strict: bool,
+        #[arg(long, default_value = "auto")]
+        color: String,
+    },
+    /// Audit vocabulary tag density, slot depth, and theme coverage
+    Audit {
+        #[arg(long, default_value_t = 12)]
+        min_tag_count: usize,
+        #[arg(long, default_value_t = 4)]
+        min_theme_boosts: usize,
+        #[arg(long, default_value_t = 8)]
+        min_slot_size: usize,
+        #[arg(long, default_value_t = 25)]
+        min_theme_hits: usize,
+    },
+    /// Safely deep-merge a patch JSON file into target grammar, vocab, or themes JSON
+    Merge {
+        target: PathBuf,
+        patch: PathBuf,
+        #[arg(long)]
+        dry_run: bool,
+        #[arg(long)]
+        backup: bool,
+    },
+}
+
+fn default_path_if_exists(flag_path: Option<&Path>, fallback_name: &str) -> Option<PathBuf> {
+    if let Some(p) = flag_path {
+        return Some(p.to_path_buf());
+    }
+    let local = PathBuf::from(fallback_name);
+    if local.exists() {
+        Some(local)
+    } else {
+        None
+    }
+}
+
+fn resolve_ansi(color_flag: &str) -> bool {
+    let no_color = std::env::var("NO_COLOR").is_ok();
+    match color_flag {
+        "on" => true,
+        "off" => false,
+        _ => !no_color && io::stdout().is_terminal(),
+    }
+}
+
+fn main() -> Result<()> {
+    let cli = Cli::parse();
+    let g_path = default_path_if_exists(cli.grammar.as_deref(), "grammar.json");
+    let v_path = default_path_if_exists(cli.vocab.as_deref(), "vocab.json");
+    let t_path = default_path_if_exists(cli.themes.as_deref(), "themes.json");
+
+    let cmd = cli.command.unwrap_or(Commands::Generate {
+        length: "medium".to_string(),
+        theme: None,
+        list_themes: false,
+        group_only: false,
+        exclude: None,
+        exclude_artists: false,
+        tag_balance: 0.55,
+        min_words: None,
+        max_words: None,
+        count: 1,
+        seed: None,
+        template: None,
+        output: None,
+        stats: false,
+        color: "auto".to_string(),
+        clip: false,
+        quiet: false,
+    });
+
+    match cmd {
+        Commands::Merge {
+            target,
+            patch,
+            dry_run,
+            backup,
+        } => {
+            run_merge(&target, &patch, dry_run, backup)?;
+        }
+        Commands::Lint { strict, color } => {
+            let engine = PromptEngine::load(g_path.as_deref(), v_path.as_deref(), t_path.as_deref(), 0.55)?;
+            let passed = audit::run_lint(&engine, strict, resolve_ansi(&color))?;
+            if !passed {
+                std::process::exit(1);
+            }
+        }
+        Commands::Audit {
+            min_tag_count,
+            min_theme_boosts,
+            min_slot_size,
+            min_theme_hits,
+        } => {
+            let engine = PromptEngine::load(g_path.as_deref(), v_path.as_deref(), t_path.as_deref(), 0.55)?;
+            audit::run_coverage_audit(&engine, min_tag_count, min_theme_boosts, min_slot_size, min_theme_hits)?;
+        }
+        Commands::Tui {
+            theme,
+            secondary_theme,
+            ratio,
+            length,
+            group_only,
+            exclude,
+            exclude_artists,
+            tag_balance,
+            seed,
+            template,
+            favorites,
+            color,
+            clip,
+        } => {
+            let engine = PromptEngine::load(
+                g_path.as_deref(),
+                v_path.as_deref(),
+                t_path.as_deref(),
+                tag_balance,
+            )?;
+            run_tui(
+                &engine,
+                TuiLaunchConfig {
+                    theme,
+                    secondary_theme,
+                    ratio,
+                    length,
+                    group_only,
+                    exclude: parse_excludes(exclude.as_deref()),
+                    exclude_artists,
+                    seed,
+                    template,
+                    favorites,
+                    color,
+                    clip,
+                },
+            )?;
+        }
+        Commands::Generate {
+            length,
+            theme,
+            list_themes,
+            group_only,
+            exclude,
+            exclude_artists,
+            tag_balance,
+            min_words,
+            max_words,
+            count,
+            seed,
+            template,
+            output,
+            stats,
+            color,
+            clip,
+            quiet,
+        } => {
+            let engine = PromptEngine::load(
+                g_path.as_deref(),
+                v_path.as_deref(),
+                t_path.as_deref(),
+                tag_balance,
+            )?;
+
+            let use_ansi = resolve_ansi(&color);
+            let (c_cyan, c_green, c_yellow, c_magenta, c_dim, c_bold, c_reset) = if use_ansi {
+                ("\x1b[96m", "\x1b[92m", "\x1b[93m", "\x1b[95m", "\x1b[2m", "\x1b[1m", "\x1b[0m")
+            } else {
+                ("", "", "", "", "", "", "")
+            };
+
+            if list_themes {
+                let mut names: Vec<&String> = engine.themes.keys().collect();
+                names.sort();
+                println!("{}{}Available themes ({}):{}", c_cyan, c_bold, names.len(), c_reset);
+                for n in names {
+                    println!("  {}-{} {}{}{}", c_dim, c_reset, c_green, n, c_reset);
+                }
+                return Ok(());
+            }
+
+            let actual_seed = seed.unwrap_or_else(|| rand::thread_rng().gen());
+            let mut rng = StdRng::seed_from_u64(actual_seed);
+            let extra_excludes = parse_excludes(exclude.as_deref());
+
+            let mut results: Vec<GeneratedPrompt> = Vec::with_capacity(count);
+            let max_attempts = (count * 25).max(250);
+            let mut attempts = 0;
+
+            while results.len() < count && attempts < max_attempts {
+                attempts += 1;
+                let item = engine.generate(
+                    &length,
+                    theme.as_deref(),
+                    template.as_deref(),
+                    &extra_excludes,
+                    exclude_artists,
+                    group_only,
+                    actual_seed,
+                    &mut rng,
+                )?;
+
+                if let Some(min_w) = min_words {
+                    if item.word_count < min_w {
+                        continue;
+                    }
+                }
+                if let Some(max_w) = max_words {
+                    if item.word_count > max_w {
+                        continue;
+                    }
+                }
+                results.push(item);
+            }
+
+            if results.len() < count {
+                eprintln!(
+                    "Warning: Only matched {}/{} prompts within word window [{}..{}] after {} attempts.",
+                    results.len(),
+                    count,
+                    min_words.unwrap_or(0),
+                    max_words.map(|m| m.to_string()).unwrap_or_else(|| "inf".to_string()),
+                    attempts
+                );
+            }
+
+            let suppress = quiet || (output.is_some() && count > 10);
+            let slot_hl_re = Regex::new(r"(\{[A-Z0-9_]+(?:\.[a-z]+)*\})").unwrap();
+
+            if !suppress {
+                for (i, r) in results.iter().enumerate() {
+                    if count > 1 {
+                        println!("{}{}=== Prompt {} ==={}", c_cyan, c_bold, i + 1, c_reset);
+                    }
+                    let colored_tpl = if use_ansi {
+                        slot_hl_re
+                            .replace_all(&r.template, format!("{}$1{}{}", c_yellow, c_reset, c_dim))
+                            .to_string()
+                    } else {
+                        r.template.clone()
+                    };
+                    println!("{}Seed     :{} {}", c_cyan, c_reset, r.seed);
+                    println!("{}Theme    :{} {}{}{}", c_cyan, c_reset, c_magenta, r.theme, c_reset);
+                    println!("{}Words    :{} {}", c_cyan, c_reset, r.word_count);
+                    println!("{}Template :{} {}{}{}", c_cyan, c_reset, c_dim, colored_tpl, c_reset);
+                    println!("{}Prompt   :{} {}{}{}\n", c_green, c_bold, c_green, r.prompt, c_reset);
+                }
+            }
+
+            if let Some(out_path) = &output {
+                export_results(&results, out_path)?;
+                println!("Exported {} prompts to {}", results.len(), out_path.display());
+            }
+
+            if clip && !results.is_empty() {
+                let joined = results
+                    .iter()
+                    .map(|r| r.prompt.as_str())
+                    .collect::<Vec<_>>()
+                    .join("\n\n");
+                copy_clip(&joined);
+            }
+
+            if stats {
+                print_batch_stats(&results, use_ansi);
+            }
+        }
+    }
+
+    Ok(())
+}
+
+fn parse_excludes(raw: Option<&str>) -> HashSet<String> {
+    raw.unwrap_or("")
+        .split(',')
+        .map(|s| s.trim().to_lowercase())
+        .filter(|s| !s.is_empty())
+        .collect()
+}
+
+fn export_results(results: &[GeneratedPrompt], path: &Path) -> Result<()> {
+    if let Some(parent) = path.parent() {
+        if !parent.as_os_str().is_empty() {
+            fs::create_dir_all(parent)?;
+        }
+    }
+    let ext = path.extension().and_then(|s| s.to_str()).unwrap_or("").to_lowercase();
+    let mut file = File::create(path)?;
+    match ext.as_str() {
+        "txt" => {
+            for r in results {
+                writeln!(file, "{}", r.prompt)?;
+            }
+        }
+        "jsonl" => {
+            for r in results {
+                writeln!(file, "{}", serde_json::to_string(r)?)?;
+            }
+        }
+        "json" => {
+            writeln!(file, "{}", serde_json::to_string_pretty(results)?)?;
+        }
+        _ => bail!("Unsupported export extension '.{}'. Use .txt, .jsonl, or .json.", ext),
+    }
+    Ok(())
+}
+
+fn copy_clip(text: &str) {
+    let tools: [(&str, &[&str]); 4] = [
+        ("pbcopy", &[]),
+        ("wl-copy", &[]),
+        ("xclip", &["-selection", "clipboard"]),
+        ("xsel", &["--clipboard", "--input"]),
+    ];
+    for (bin, args) in tools {
+        if let Ok(mut child) = Command::new(bin)
+            .args(args)
+            .stdin(Stdio::piped())
+            .stdout(Stdio::null())
+            .stderr(Stdio::null())
+            .spawn()
+        {
+            if let Some(mut stdin) = child.stdin.take() {
+                let _ = stdin.write_all(text.as_bytes());
+            }
+            if let Ok(status) = child.wait() {
+                if status.success() {
+                    println!("Copied prompt(s) to clipboard via {}.", bin);
+                    return;
+                }
+            }
+        }
+    }
+    eprintln!("Warning: --clip requested, but no clipboard utility (pbcopy/wl-copy/xclip/xsel) was found.");
+}
+
+fn print_batch_stats(results: &[GeneratedPrompt], use_ansi: bool) {
+    let total = results.len();
+    if total == 0 {
+        return;
+    }
+
+    let (c_cyan, c_green, c_yellow, c_magenta, c_bold, c_dim, c_reset) = if use_ansi {
+        ("\x1b[96m", "\x1b[92m", "\x1b[93m", "\x1b[95m", "\x1b[1m", "\x1b[2m", "\x1b[0m")
+    } else {
+        ("", "", "", "", "", "", "")
+    };
+
+    let mut wcs: Vec<usize> = results.iter().map(|r| r.word_count).collect();
+    wcs.sort_unstable();
+    let min_w = wcs[0];
+    let max_w = wcs[wcs.len() - 1];
+    let avg_w = wcs.iter().sum::<usize>() as f64 / (total as f64);
+    let median_w = if wcs.len() % 2 == 1 {
+        wcs[wcs.len() / 2] as f64
+    } else {
+        (wcs[wcs.len() / 2 - 1] + wcs[wcs.len() / 2]) as f64 / 2.0
+    };
+    let over_60 = wcs.iter().filter(|&&w| w > 60).count();
+
+    let unique_prompts: HashSet<&str> = results.iter().map(|r| r.prompt.as_str()).collect();
+    let unique_templates: HashSet<&str> = results.iter().map(|r| r.template.as_str()).collect();
+
+    let mut theme_counts: HashMap<&str, usize> = HashMap::new();
+    let mut tag_counts: HashMap<&str, usize> = HashMap::new();
+    let mut slot_counts: HashMap<&str, usize> = HashMap::new();
+
+    for r in results {
+        if r.themes_raw.is_empty() {
+            *theme_counts.entry("none").or_insert(0) += 1;
+        } else {
+            for t in &r.themes_raw {
+                *theme_counts.entry(t.as_str()).or_insert(0) += 1;
+            }
+        }
+        for t in &r.tags_used {
+            *tag_counts.entry(t.as_str()).or_insert(0) += 1;
+        }
+        for s in &r.slots_used {
+            *slot_counts.entry(s.as_str()).or_insert(0) += 1;
+        }
+    }
+
+    println!("{}{}{}", c_dim, "=".repeat(56), c_reset);
+    println!("{}{}BATCH STATISTICS ({} prompts){}", c_cyan, c_bold, total, c_reset);
+    println!("{}{}{}", c_dim, "=".repeat(56), c_reset);
+    println!(
+        "{}Uniqueness  :{} {}{}/{}{} unique prompts ({}{:.1}%{})",
+        c_cyan, c_reset, c_bold, unique_prompts.len(), total, c_reset, c_green,
+        (unique_prompts.len() as f64 / total as f64) * 100.0, c_reset
+    );
+    println!(
+        "{}Templates   :{} {}{}/{}{} unique structures ({}{:.1}%{})",
+        c_cyan, c_reset, c_bold, unique_templates.len(), total, c_reset, c_green,
+        (unique_templates.len() as f64 / total as f64) * 100.0, c_reset
+    );
+    println!(
+        "{}Word Count  :{} min={}, avg={}{:.1}{}, median={:.1}, max={}",
+        c_cyan, c_reset, min_w, c_bold, avg_w, c_reset, median_w, max_w
+    );
+    println!(
+        "{}Over 60w    :{} {}/{} prompts ({:.1}%) exceeded 60 words",
+        c_cyan, c_reset, over_60, total, (over_60 as f64 / total as f64) * 100.0
+    );
+
+    println!("\n{}{}Top Themes Activated:{}", c_magenta, c_bold, c_reset);
+    for (name, cnt) in top_n(&theme_counts, 10) {
+        println!(
+            "  - {}{:<26}{} {:>4} ({:.1}%)",
+            c_magenta, name, c_reset, cnt, (cnt as f64 / total as f64) * 100.0
+        );
+    }
+
+    println!("\n{}{}Top 15 Vocabulary Tags Triggered:{}", c_yellow, c_bold, c_reset);
+    for (tag, cnt) in top_n(&tag_counts, 15) {
+        println!(
+            "  - {}{:<26}{} {:>4} ({:.1}%)",
+            c_yellow, tag, c_reset, cnt, (cnt as f64 / total as f64) * 100.0
+        );
+    }
+
+    println!("\n{}{}Top 10 Grammar Slots Filled:{}", c_cyan, c_bold, c_reset);
+    for (slot, cnt) in top_n(&slot_counts, 10) {
+        println!("  - {}{:<26}{} {:>4}", c_cyan, slot, c_reset, cnt);
+    }
+    println!("{}{}{}", c_dim, "=".repeat(56), c_reset);
+}
+
+fn top_n<'a>(map: &HashMap<&'a str, usize>, n: usize) -> Vec<(&'a str, usize)> {
+    let mut items: Vec<(&'a str, usize)> = map.iter().map(|(&k, &v)| (k, v)).collect();
+    items.sort_by(|a, b| b.1.cmp(&a.1).then_with(|| a.0.cmp(b.0)));
+    items.truncate(n);
+    items
+}
+
+fn run_merge(target_path: &Path, patch_path: &Path, dry_run: bool, backup: bool) -> Result<()> {
+    let target_str = fs::read_to_string(target_path)?;
+    let patch_str = fs::read_to_string(patch_path)?;
+
+    let mut target_val: Value = serde_json::from_str(&target_str)?;
+    let patch_val: Value = serde_json::from_str(&patch_str)?;
+
+    let Some(target_obj) = target_val.as_object_mut() else {
+        bail!("Target '{}' must be a top-level JSON object.", target_path.display());
+    };
+    let Some(patch_obj) = patch_val.as_object() else {
+        bail!("Patch '{}' must be a top-level JSON object.", patch_path.display());
+    };
+
+    let mut added_items = 0usize;
+    let mut updated_keys = 0usize;
+
+    for (key, p_val) in patch_obj {
+        match (target_obj.get_mut(key), p_val) {
+            (Some(Value::Array(t_arr)), Value::Array(p_arr)) => {
+                let mut seen_keys: HashSet<String> = t_arr
+                    .iter()
+                    .filter_map(|item| {
+                        item.get("value")
+                            .or_else(|| item.get("pattern"))
+                            .and_then(|v| v.as_str())
+                            .map(|s| s.trim().to_lowercase())
+                    })
+                    .collect();
+
+                for p_item in p_arr {
+                    let dedup_id = p_item
+                        .get("value")
+                        .or_else(|| p_item.get("pattern"))
+                        .and_then(|v| v.as_str())
+                        .map(|s| s.trim().to_lowercase());
+
+                    if let Some(id) = dedup_id {
+                        if seen_keys.insert(id) {
+                            t_arr.push(p_item.clone());
+                            added_items += 1;
+                        }
+                    } else if !t_arr.contains(p_item) {
+                        t_arr.push(p_item.clone());
+                        added_items += 1;
+                    }
+                }
+            }
+            (Some(Value::Object(t_sub)), Value::Object(p_sub)) => {
+                for (sub_k, sub_v) in p_sub {
+                    if let (Some(Value::Array(ta)), Value::Array(pa)) =
+                        (t_sub.get_mut(sub_k), sub_v)
+                    {
+                        for item in pa {
+                            if !ta.contains(item) {
+                                ta.push(item.clone());
+                                added_items += 1;
+                            }
+                        }
+                    } else if let (Some(Value::Object(to)), Value::Object(po)) =
+                        (t_sub.get_mut(sub_k), sub_v)
+                    {
+                        for (ik, iv) in po {
+                            to.insert(ik.clone(), iv.clone());
+                            updated_keys += 1;
+                        }
+                    } else {
+                        t_sub.insert(sub_k.clone(), sub_v.clone());
+                        updated_keys += 1;
+                    }
+                }
+            }
+            _ => {
+                target_obj.insert(key.clone(), p_val.clone());
+                updated_keys += 1;
+            }
+        }
+    }
+
+    if dry_run {
+        println!(
+            "[DRY-RUN] Would merge '{}' into '{}': +{} list items, {} keys added/updated.",
+            patch_path.display(),
+            target_path.display(),
+            added_items,
+            updated_keys
+        );
+        return Ok(());
+    }
+
+    if backup {
+        let mut bak = target_path.as_os_str().to_os_string();
+        bak.push(".bak");
+        fs::copy(target_path, &bak)?;
+    }
+
+    let formatted = serde_json::to_string_pretty(&target_val)? + "\n";
+    fs::write(target_path, formatted)?;
+    println!(
+        "Merged '{}' into '{}': +{} list items, {} keys added/updated.",
+        patch_path.display(),
+        target_path.display(),
+        added_items,
+        updated_keys
+    );
+    Ok(())
+}

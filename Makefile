@@ -1,5 +1,26 @@
-.PHONY: tui lint audit batch rust-build rust-tui install-py
+.PHONY: help tui lint audit batch install-py rust-build rust-install rust-tui rust-lint rust-audit rust-batch clean
 
+BIN := ./target/release/promptgen
+
+help:
+	@echo "Available targets:"
+	@echo "  Python:"
+	@echo "    make install-py    Install Python CLI entrypoints (editable)"
+	@echo "    make tui           Launch Python curses TUI"
+	@echo "    make lint          Run strict Python config linter"
+	@echo "    make audit         Run Python coverage audit"
+	@echo "    make batch         Generate 10 sample prompts with Python CLI"
+	@echo "  Rust:"
+	@echo "    make rust-build    Compile optimized release binary ($(BIN))"
+	@echo "    make rust-install  Install 'promptgen' globally via cargo"
+	@echo "    make rust-tui      Build & launch Rust ratatui TUI"
+	@echo "    make rust-lint     Build & run strict Rust config linter"
+	@echo "    make rust-audit    Build & run Rust coverage audit"
+	@echo "    make rust-batch    Build & generate 1,000 prompts with stats"
+	@echo "  Cleanup:"
+	@echo "    make clean         Remove Rust target/ and Python build artifacts"
+
+# --- Python Targets ---
 install-py:
 	pip install --no-build-isolation -e .
 
@@ -15,8 +36,26 @@ audit:
 batch:
 	python3 prompt_builder.py --theme random:2 --length long --color on --count 10 --stats
 
+# --- Rust Targets ---
 rust-build:
 	cargo build --release
 
-rust-tui:
-	./target/release/promptgen tui
+rust-install:
+	cargo install --path .
+
+rust-tui: rust-build
+	$(BIN) tui
+
+rust-lint: rust-build
+	$(BIN) lint --strict
+
+rust-audit: rust-build
+	$(BIN) audit
+
+rust-batch: rust-build
+	$(BIN) generate --theme random:2 --length long --color on --count 1000 --stats
+
+# --- Cleanup ---
+clean:
+	cargo clean
+	rm -rf build dist *.egg-info __pycache__ .pytest_cache
