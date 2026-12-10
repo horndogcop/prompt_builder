@@ -3091,6 +3091,10 @@
     {
       "pattern": "{REGIONAL_ARCHITECTURE.cap} at {TIME_OF_DAY}, {PRINT_AND_FILM_PROCESS}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> {VEHICLE_AND_CRAFT_TYPE} amid {FLORA_AND_BOTANICAL_SPECIMEN}, {ATMOSPHERIC_AND_OPTICAL_EFFECT}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6469,6 +6473,10 @@
     {
       "pattern": "<ARCHITECTURAL_MICRO_SCENE>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<WORLDBUILDING_VIGNETTE> <ATMOSPHERIC_STORY_BEAT>",
+      "weight": 0.14
     }
   ],
   "PROMPT_LONG": [
@@ -9663,6 +9671,10 @@
     {
       "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.16
+    },
+    {
+      "pattern": "<WORLDBUILDING_VIGNETTE> <ATMOSPHERIC_STORY_BEAT> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
+      "weight": 0.16
     }
   ],
   "PROMPT_MAX": [
@@ -12580,6 +12592,10 @@
     },
     {
       "pattern": "<ARCHITECTURAL_MICRO_SCENE> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
+      "weight": 0.18
+    },
+    {
+      "pattern": "<WORLDBUILDING_VIGNETTE> <CURATED_ARTIFACT_ITEM.cap> rests nearby. <ATMOSPHERIC_STORY_BEAT> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.18
     }
   ],
@@ -16366,6 +16382,26 @@
     },
     {
       "pattern": "Inside {MICRO_SETTING} tucked within {REGIONAL_ARCHITECTURE}, <CAST_AND_ARCHETYPE> examines <CURATED_ARTIFACT_ITEM>, {CHARACTER_REACTION}. {PRINT_AND_FILM_PROCESS.cap}.",
+      "weight": 0.5
+    }
+  ],
+  "WORLDBUILDING_VIGNETTE": [
+    {
+      "pattern": "Beside {VEHICLE_AND_CRAFT_TYPE}, <CAST_AND_ARCHETYPE> is {CHARACTER_REACTION} amid {FLORA_AND_BOTANICAL_SPECIMEN}, surrounded by {GASTRONOMY_AND_FEAST}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap} of <CAST_AND_ARCHETYPE> arriving via {VEHICLE_AND_CRAFT_TYPE} into {REGIONAL_ARCHITECTURE}, framed by {FLORA_AND_BOTANICAL_SPECIMEN}.",
+      "weight": 0.5
+    }
+  ],
+  "ATMOSPHERIC_STORY_BEAT": [
+    {
+      "pattern": "The scene is bathed in {ATMOSPHERIC_AND_OPTICAL_EFFECT}, with {GASTRONOMY_AND_FEAST} set nearby. {PRINT_AND_FILM_PROCESS.cap}.",
+      "weight": 0.5
+    },
+    {
+      "pattern": "Caught in {ATMOSPHERIC_AND_OPTICAL_EFFECT}, {TEXTURE_AND_BRUSHWORK} brings out <DUAL_COLOR_HARMONY>.",
       "weight": 0.5
     }
   ]

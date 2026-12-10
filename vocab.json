@@ -264692,5 +264692,337 @@
         "moody"
       ]
     }
+  ],
+  "VEHICLE_AND_CRAFT_TYPE": [
+    {
+      "value": "a brass-and-mahogany zeppelin airship with billowing silk fins",
+      "weight": 1.22,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro"
+      ]
+    },
+    {
+      "value": "a sleek chrome-finned 1950s atomic hover-coupe parked under neon",
+      "weight": 1.22,
+      "tags": [
+        "retro",
+        "scifi",
+        "neon"
+      ]
+    },
+    {
+      "value": "a hand-carved Viking dragon-prowed longship cutting through fjord mist",
+      "weight": 1.22,
+      "tags": [
+        "norse",
+        "medieval",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a rain-streaked cybernetic spinner police cruiser hovering above wet asphalt",
+      "weight": 1.22,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "scifi"
+      ]
+    },
+    {
+      "value": "a gilded Venetian ceremonial bucentaur gondola draped in crimson velvet",
+      "weight": 1.22,
+      "tags": [
+        "mediterranean",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a steam-powered brass-and-iron transcontinental locomotive trailing white plumes",
+      "weight": 1.22,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a delicate bioluminescent nautilus bathysphere descending into abyssal blue",
+      "weight": 1.22,
+      "tags": [
+        "biopunk",
+        "underwater",
+        "scifi"
+      ]
+    },
+    {
+      "value": "a canvas-winged 1920s biplane banking through golden sunset clouds",
+      "weight": 1.22,
+      "tags": [
+        "dieselpunk",
+        "retro",
+        "sky"
+      ]
+    },
+    {
+      "value": "a solar-sail orbital clipper unfurling mirrored gold-foil wings above Earth",
+      "weight": 1.22,
+      "tags": [
+        "space",
+        "scifi",
+        "solarpunk"
+      ]
+    },
+    {
+      "value": "a cozy horse-drawn gypsy vardo caravan painted in emerald and gold leaf",
+      "weight": 1.22,
+      "tags": [
+        "whimsical",
+        "pastoral",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bamboo-roofed Japanese river yakatabune pleasure boat hung with paper lanterns",
+      "weight": 1.22,
+      "tags": [
+        "feudal_japan",
+        "cozy",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an armored dieselpunk tracked desert crawler kicking up ochre dust",
+      "weight": 1.22,
+      "tags": [
+        "dieselpunk",
+        "desert",
+        "industrial"
+      ]
+    }
+  ],
+  "GASTRONOMY_AND_FEAST": [
+    {
+      "value": "steaming bamboo baskets of translucent soup dumplings beside porcelain teapots",
+      "weight": 1.22,
+      "tags": [
+        "feudal_japan",
+        "culinary",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a candlelit medieval banquet table laden with roasted game, spiced wine, and pomegranates",
+      "weight": 1.22,
+      "tags": [
+        "medieval",
+        "culinary",
+        "ornate"
+      ]
+    },
+    {
+      "value": "pastel French macarons, mille-feuille pastries, and silver tea service on lace",
+      "weight": 1.22,
+      "tags": [
+        "pastel",
+        "culinary",
+        "cozy"
+      ]
+    },
+    {
+      "value": "sizzling midnight street-food skewers glistening under neon ramen stall lanterns",
+      "weight": 1.22,
+      "tags": [
+        "cyberpunk",
+        "culinary",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a rustic Tuscan harvest spread of crusty sourdough, olive oil, figs, and pecorino",
+      "weight": 1.22,
+      "tags": [
+        "mediterranean",
+        "culinary",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "bubbling apothecary honey-mead goblets and candied violets on dark oak",
+      "weight": 1.22,
+      "tags": [
+        "witchcraft",
+        "culinary",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a 1950s chrome diner counter topped with cherry milkshakes, waffles, and jukebox menus",
+      "weight": 1.22,
+      "tags": [
+        "retro",
+        "culinary",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a Moroccan brass tray of mint tea glasses, baklava, and saffron-spiced tagine",
+      "weight": 1.22,
+      "tags": [
+        "mediterranean",
+        "culinary",
+        "ornate"
+      ]
+    }
+  ],
+  "FLORA_AND_BOTANICAL_SPECIMEN": [
+    {
+      "value": "weeping wisteria vines heavy with cascading lavender blossoms",
+      "weight": 1.22,
+      "tags": [
+        "feudal_japan",
+        "botanical",
+        "pastel"
+      ]
+    },
+    {
+      "value": "glowing bioluminescent moon-ferns and translucent crystal-capped mushrooms",
+      "weight": 1.22,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "gnarled ancient olive trees twisted beside sun-warmed limestone walls",
+      "weight": 1.22,
+      "tags": [
+        "mediterranean",
+        "botanical",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "towering Victorian glasshouse giant Victoria amazonica water-lily pads",
+      "weight": 1.22,
+      "tags": [
+        "botanical",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "scarlet autumn Japanese maple leaves drifting across mossy stepping stones",
+      "weight": 1.22,
+      "tags": [
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "night-blooming cereus cacti opening white starlike petals under desert moonlight",
+      "weight": 1.22,
+      "tags": [
+        "desert",
+        "botanical",
+        "nature"
+      ]
+    },
+    {
+      "value": "tangled Art Nouveau iris, poppy, and wild rose trellises in full bloom",
+      "weight": 1.22,
+      "tags": [
+        "art_nouveau",
+        "botanical",
+        "ornate"
+      ]
+    },
+    {
+      "value": "frost-rimmed pine boughs heavy with winter snow and crimson rowan berries",
+      "weight": 1.22,
+      "tags": [
+        "arctic",
+        "alpine",
+        "botanical"
+      ]
+    }
+  ],
+  "ATMOSPHERIC_AND_OPTICAL_EFFECT": [
+    {
+      "value": "volumetric god-rays of golden afternoon dust motes slanting through tall windows",
+      "weight": 1.22,
+      "tags": [
+        "cinematic",
+        "cozy",
+        "painterly"
+      ]
+    },
+    {
+      "value": "iridescent chromatic aberration and anamorphic teal-and-amber lens flares",
+      "weight": 1.22,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "swirling ribbons of emerald and violet aurora borealis reflected in still water",
+      "weight": 1.22,
+      "tags": [
+        "arctic",
+        "norse",
+        "sky"
+      ]
+    },
+    {
+      "value": "dense silver-blue sea fog diffusing distant gaslights into soft halos",
+      "weight": 1.22,
+      "tags": [
+        "noir",
+        "gothic",
+        "moody"
+      ]
+    },
+    {
+      "value": "drifting cherry-blossom petals caught in a warm spring breeze",
+      "weight": 1.22,
+      "tags": [
+        "feudal_japan",
+        "whimsical",
+        "pastel"
+      ]
+    },
+    {
+      "value": "crackling static sparks and heat-haze rising from glowing forge embers",
+      "weight": 1.22,
+      "tags": [
+        "volcanic",
+        "industrial",
+        "dark"
+      ]
+    },
+    {
+      "value": "shimmering underwater caustic light-webs rippling across stone",
+      "weight": 1.22,
+      "tags": [
+        "underwater",
+        "biopunk",
+        "pastel"
+      ]
+    },
+    {
+      "value": "crisp alpenglow turning jagged granite peaks rose-gold at twilight",
+      "weight": 1.22,
+      "tags": [
+        "alpine",
+        "nature",
+        "sky"
+      ]
+    }
   ]
 }
