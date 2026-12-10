@@ -51,6 +51,13 @@ rust-test:
 manpage:
 	python3 scripts/build_manpage.py README.md dist/man/promptgen.1
 
+termux-pkg: rust-build-arc manpage
+	mkdir -p dist/completions
+	./target/release/promptgen completions bash > dist/completions/promptgen.bash
+	./target/release/promptgen completions zsh > dist/completions/_promptgen
+	./target/release/promptgen completions fish > dist/completions/promptgen.fish
+	python3 scripts/build_termux_deb.py --binary target/release/promptgen
+
 rust-install:
 	cargo install --path .
 
