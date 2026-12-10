@@ -3051,6 +3051,14 @@
     {
       "pattern": "Beneath {CELESTIAL_PHENOMENON}, {VEHICLE_OR_VESSEL_DETAIL.article} glides through {WEATHER_ATMOSPHERE}.",
       "weight": 0.06
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE>, <EMBEDDED_TYPOGRAPHY_CALLOUT>.",
+      "weight": 0.08
+    },
+    {
+      "pattern": "<CAST_AND_ARCHETYPE> <POP_AND_CLASSIC_STILL_LIFE> in {SETTING.article}.",
+      "weight": 0.08
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6397,6 +6405,10 @@
     {
       "pattern": "<PORTRAIT_GARMENT_FOCUS>. <CULINARY_AND_MUSIC_VIGNETTE> <OPTICAL_LIGHT_SIGNATURE>",
       "weight": 0.08
+    },
+    {
+      "pattern": "<CHARACTER_AND_TEXT_STORY>",
+      "weight": 0.12
     }
   ],
   "PROMPT_LONG": [
@@ -9559,6 +9571,10 @@
     {
       "pattern": "<COMPLETE_CINEMATIC_STORY>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12444,6 +12460,10 @@
     },
     {
       "pattern": "<COMPLETE_CINEMATIC_STORY> <ARC_MATERIAL_LIGHT>",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<CHARACTER_AND_TEXT_STORY> <CULINARY_AND_MUSIC_VIGNETTE> <CELESTIAL_WEATHER_PANORAMA>",
       "weight": 0.16
     }
   ],
@@ -15998,6 +16018,54 @@
     },
     {
       "pattern": "<ARTIST_VISION_LEAD> <RICH_STORY_CHARACTER> inside {ARCHITECTURAL_INTERIOR}. <CELESTIAL_WEATHER_PANORAMA> <OPTICAL_LIGHT_SIGNATURE>",
+      "weight": 0.5
+    }
+  ],
+  "CAST_AND_ARCHETYPE": [
+    {
+      "pattern": "{CHILDRENS_STORY_CHARACTER}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{CLASSIC_LITERATURE_FIGURE}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{COMIC_AND_PULP_HERO}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{HISTORICAL_POLITICAL_ARCHETYPE}",
+      "weight": 0.25
+    }
+  ],
+  "POP_AND_CLASSIC_STILL_LIFE": [
+    {
+      "pattern": "beside {POP_CULTURE_ICON_NOUN} and {CLASSIC_PROP_AND_NOUN}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "with {CLASSIC_PROP_AND_NOUN} resting next to {POP_CULTURE_ICON_NOUN}",
+      "weight": 0.5
+    }
+  ],
+  "EMBEDDED_TYPOGRAPHY_CALLOUT": [
+    {
+      "pattern": "featuring {IMAGE_TEXT_MEDIUM} clearly displaying the text \"{IMAGE_TEXT_PHRASE}\"",
+      "weight": 0.5
+    },
+    {
+      "pattern": "where {IMAGE_TEXT_MEDIUM} bears crisp, legible lettering reading \"{IMAGE_TEXT_PHRASE}\"",
+      "weight": 0.5
+    }
+  ],
+  "CHARACTER_AND_TEXT_STORY": [
+    {
+      "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> inside {SETTING.article}, <POP_AND_CLASSIC_STILL_LIFE>. Overhead, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <OPTICAL_LIGHT_SIGNATURE>",
+      "weight": 0.5
+    },
+    {
+      "pattern": "<ARTIST_VISION_LEAD> <CAST_AND_ARCHETYPE> stands {DYNAMIC_POSE} <POP_AND_CLASSIC_STILL_LIFE>, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <ARC_ATMOSPHERE_OPTICS>",
       "weight": 0.5
     }
   ]

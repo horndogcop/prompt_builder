@@ -229325,5 +229325,649 @@
         "architecture"
       ]
     }
+  ],
+  "CHILDRENS_STORY_CHARACTER": [
+    {
+      "value": "a white rabbit in a tailored tweed waistcoat checking a brass pocket watch",
+      "weight": 1.35,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "pastoral",
+        "retro"
+      ]
+    },
+    {
+      "value": "a dapper green frog wearing a corduroy jacket beside a bicycle",
+      "weight": 1.3,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "pastoral",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a tiny field mouse baker carrying a warm glazed blueberry tart",
+      "weight": 1.35,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "culinary",
+        "miniature"
+      ]
+    },
+    {
+      "value": "a polite little bear in a bright blue duffle coat holding a marmalade jar",
+      "weight": 1.3,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "a patchwork velveteen toy rabbit sitting beside a nursery window",
+      "weight": 1.25,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "pastel"
+      ]
+    },
+    {
+      "value": "a cheerful scarecrow stuffed with golden straw tipping a floppy felt hat",
+      "weight": 1.25,
+      "tags": [
+        "whimsical",
+        "pastoral",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a clockwork wooden puppet boy with a painted Tyrolean cap",
+      "weight": 1.25,
+      "tags": [
+        "whimsical",
+        "traditional",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a wise badger scholar wearing half-moon spectacles and a wool cardigan",
+      "weight": 1.3,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "pastoral",
+        "nature"
+      ]
+    },
+    {
+      "value": "a tiny winged fairy lantern-bearer wearing a folded autumn leaf cloak",
+      "weight": 1.3,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "botanical"
+      ]
+    },
+    {
+      "value": "a sea-faring hedgehog captain steering a walnut-shell sailboat",
+      "weight": 1.25,
+      "tags": [
+        "whimsical",
+        "miniature",
+        "norse"
+      ]
+    }
+  ],
+  "CLASSIC_LITERATURE_FIGURE": [
+    {
+      "value": "a Victorian consulting detective in a tweed deerstalker holding a magnifying glass",
+      "weight": 1.35,
+      "tags": [
+        "noir",
+        "retro",
+        "gothic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "an idealistic knight-errant in dented plate armor tilting at hilltop windmills",
+      "weight": 1.3,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "pastoral",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a weathered whaling captain with a carved ivory peg-leg scanning stormy waves",
+      "weight": 1.3,
+      "tags": [
+        "norse",
+        "moody",
+        "cinematic",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a dramatic masked opera phantom in a sweeping black silk cape",
+      "weight": 1.25,
+      "tags": [
+        "gothic",
+        "ornate",
+        "dark",
+        "art_deco"
+      ]
+    },
+    {
+      "value": "a dashing seventeenth-century musketeer in a plumed hat and blue tabard",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "ornate",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a Victorian inventor seated inside a brass-and-crystal time machine",
+      "weight": 1.3,
+      "tags": [
+        "steampunk",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "a Regency-era lady walking across misty moorland hills with a leather-bound novel",
+      "weight": 1.25,
+      "tags": [
+        "pastoral",
+        "moody",
+        "fashion",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a ragged shipwrecked castaway keeping a driftwood tally on a tropical beach",
+      "weight": 1.2,
+      "tags": [
+        "nature",
+        "realistic",
+        "retro"
+      ]
+    }
+  ],
+  "COMIC_AND_PULP_HERO": [
+    {
+      "value": "a Golden Age caped superhero perched heroically atop an Art Deco gargoyle",
+      "weight": 1.35,
+      "tags": [
+        "pulp",
+        "art_deco",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a Silver Age cosmic space ranger wielding a finned chrome raygun",
+      "weight": 1.35,
+      "tags": [
+        "pulp",
+        "space",
+        "scifi",
+        "retro"
+      ]
+    },
+    {
+      "value": "a trench-coated noir vigilante standing beneath a flickering alley streetlamp",
+      "weight": 1.35,
+      "tags": [
+        "noir",
+        "pulp",
+        "moody",
+        "dark"
+      ]
+    },
+    {
+      "value": "a jetpack-equipped 1930s rocketeer soaring above zeppelin mooring towers",
+      "weight": 1.3,
+      "tags": [
+        "dieselpunk",
+        "pulp",
+        "sky",
+        "retro"
+      ]
+    },
+    {
+      "value": "a cybernetic mecha pilot standing before an open hangar cockpit",
+      "weight": 1.3,
+      "tags": [
+        "anime",
+        "cyberpunk",
+        "scifi",
+        "industrial"
+      ]
+    },
+    {
+      "value": "a masked sword-and-planet adventurer standing on a crimson Martian terrace",
+      "weight": 1.25,
+      "tags": [
+        "pulp",
+        "fantasy",
+        "desert",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a cel-shaded teenage manga protagonist holding a glowing spirit blade",
+      "weight": 1.3,
+      "tags": [
+        "anime",
+        "fantasy",
+        "stylized"
+      ]
+    },
+    {
+      "value": "a pulp occult investigator holding a glowing lantern inside a crypt",
+      "weight": 1.25,
+      "tags": [
+        "pulp",
+        "horror",
+        "gothic",
+        "witchcraft"
+      ]
+    }
+  ],
+  "HISTORICAL_POLITICAL_ARCHETYPE": [
+    {
+      "value": "a Roman senator draped in a purple-bordered toga addressing a marble forum",
+      "weight": 1.35,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "architecture",
+        "ornate"
+      ]
+    },
+    {
+      "value": "an eighteenth-century constitutional delegate signing parchment with a goose quill",
+      "weight": 1.3,
+      "tags": [
+        "traditional",
+        "retro",
+        "cozy",
+        "realistic"
+      ]
+    },
+    {
+      "value": "a Victorian suffragette orator speaking beside a hand-stitched purple-and-gold banner",
+      "weight": 1.3,
+      "tags": [
+        "retro",
+        "fashion",
+        "traditional",
+        "realistic"
+      ]
+    },
+    {
+      "value": "a feudal Japanese daimyo warlord seated in lacquered lamellar armor before folding screens",
+      "weight": 1.35,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Renaissance Florentine diplomat in crimson velvet robes holding a sealed letter",
+      "weight": 1.3,
+      "tags": [
+        "mediterranean",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a 1920s whistle-stop campaign speaker addressing crowds from a brass-railed train caboose",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "art_deco",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "an ancient Egyptian royal scribe recording decrees on a papyrus scroll",
+      "weight": 1.3,
+      "tags": [
+        "egypt",
+        "ancient",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a medieval guild alderman holding a wax-sealed municipal charter",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "traditional",
+        "ornate"
+      ]
+    }
+  ],
+  "POP_CULTURE_ICON_NOUN": [
+    {
+      "value": "a glowing 1980s arcade cabinet displaying pixel space invaders",
+      "weight": 1.35,
+      "tags": [
+        "retro",
+        "pixel",
+        "neon",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "a chrome-and-neon Wurlitzer jukebox stocked with 45rpm vinyl records",
+      "weight": 1.35,
+      "tags": [
+        "retro",
+        "neon",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a portable silver boombox cassette player resting on concrete steps",
+      "weight": 1.3,
+      "tags": [
+        "retro",
+        "modern",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "a vintage wood-paneled CRT television displaying colorful SMPTE test bars",
+      "weight": 1.3,
+      "tags": [
+        "retro",
+        "liminal",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "a classic red-and-glass rotary payphone booth glowing at twilight",
+      "weight": 1.3,
+      "tags": [
+        "retro",
+        "noir",
+        "moody"
+      ]
+    },
+    {
+      "value": "a stack of colorful VHS video cassettes beside a glowing VCR clock",
+      "weight": 1.25,
+      "tags": [
+        "retro",
+        "vaporwave",
+        "synthwave"
+      ]
+    },
+    {
+      "value": "a retro pastel Polaroid instant camera surrounded by scattered snapshots",
+      "weight": 1.3,
+      "tags": [
+        "analog_photo",
+        "pastel",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a miniature vinyl kaiju figurine standing beside a potted bonsai",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "whimsical",
+        "modern"
+      ]
+    }
+  ],
+  "CLASSIC_PROP_AND_NOUN": [
+    {
+      "value": "an engraved brass mariner's astrolabe",
+      "weight": 1.3,
+      "tags": [
+        "steampunk",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-carved ivory and ebony chess set mid-gambit",
+      "weight": 1.3,
+      "tags": [
+        "gothic",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a steaming silver Russian samovar tea urn",
+      "weight": 1.25,
+      "tags": [
+        "cozy",
+        "culinary",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilt-edged leather-bound celestial atlas",
+      "weight": 1.3,
+      "tags": [
+        "witchcraft",
+        "medieval",
+        "ornate"
+      ]
+    },
+    {
+      "value": "an apothecary balance scale with nested brass weights",
+      "weight": 1.25,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-painted porcelain music box with a tiny brass key",
+      "weight": 1.25,
+      "tags": [
+        "pastel",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a carved jade seal stamp resting beside a vermilion ink pad",
+      "weight": 1.25,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered brass sextant inside a velvet-lined mahogany case",
+      "weight": 1.25,
+      "tags": [
+        "norse",
+        "steampunk",
+        "retro"
+      ]
+    }
+  ],
+  "IMAGE_TEXT_MEDIUM": [
+    {
+      "value": "a buzzing neon storefront sign",
+      "weight": 1.35,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "modern",
+        "noir"
+      ]
+    },
+    {
+      "value": "a hand-painted wooden village shop shingle",
+      "weight": 1.35,
+      "tags": [
+        "pastoral",
+        "cozy",
+        "whimsical",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bold Golden Age comic-book speech bubble and caption box",
+      "weight": 1.3,
+      "tags": [
+        "pulp",
+        "retro",
+        "stylized"
+      ]
+    },
+    {
+      "value": "an embossed gold-leaf leather book cover and spine",
+      "weight": 1.3,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a vintage lithographed travel poster header",
+      "weight": 1.3,
+      "tags": [
+        "retro",
+        "art_deco",
+        "pulp",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a wax-sealed parchment proclamation banner",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "ancient",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a glowing holographic HUD status readout",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon",
+        "3d"
+      ]
+    },
+    {
+      "value": "a chalk-lettered sidewalk cafe bistro board",
+      "weight": 1.3,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "pastoral"
+      ]
+    }
+  ],
+  "IMAGE_TEXT_PHRASE": [
+    {
+      "value": "OPEN ALL NIGHT",
+      "weight": 1.35,
+      "tags": [
+        "cyberpunk",
+        "noir",
+        "neon",
+        "modern"
+      ]
+    },
+    {
+      "value": "FRESH BREAD & TEA",
+      "weight": 1.35,
+      "tags": [
+        "cozy",
+        "pastoral",
+        "culinary",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "ATLAS OF LOST WORLDS",
+      "weight": 1.3,
+      "tags": [
+        "fantasy",
+        "pulp",
+        "steampunk",
+        "ancient"
+      ]
+    },
+    {
+      "value": "MEANWHILE, IN SECTOR 7...",
+      "weight": 1.3,
+      "tags": [
+        "pulp",
+        "scifi",
+        "retro",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "APOTHECARY & CURIOSITIES",
+      "weight": 1.3,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "cozy",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "VOYAGE TO THE STARS",
+      "weight": 1.3,
+      "tags": [
+        "space",
+        "scifi",
+        "pulp",
+        "retro"
+      ]
+    },
+    {
+      "value": "LIBERTY & JUSTICE",
+      "weight": 1.25,
+      "tags": [
+        "ancient",
+        "traditional",
+        "retro"
+      ]
+    },
+    {
+      "value": "NOODLES & RAMEN",
+      "weight": 1.3,
+      "tags": [
+        "feudal_japan",
+        "cyberpunk",
+        "culinary",
+        "neon"
+      ]
+    }
   ]
 }

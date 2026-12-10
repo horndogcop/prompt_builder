@@ -155966,5 +155966,120 @@
       "pastel",
       "underwater"
     ]
+  },
+  "childrens_storybook_characters": {
+    "tag_multipliers": {
+      "whimsical": 8.5,
+      "cozy": 7.5,
+      "pastoral": 6.5,
+      "miniature": 5.5,
+      "botanical": 5.0
+    },
+    "exclude_tags": [
+      "horror",
+      "dark",
+      "apocalyptic",
+      "cyberpunk",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "classic_literature_tableau": {
+    "tag_multipliers": {
+      "retro": 7.5,
+      "gothic": 6.5,
+      "painterly": 6.0,
+      "medieval": 5.5,
+      "cozy": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "vaporwave",
+      "pixel",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "golden_age_comic_splash": {
+    "tag_multipliers": {
+      "pulp": 9.0,
+      "retro": 7.5,
+      "stylized": 6.5,
+      "cinematic": 6.0,
+      "art_deco": 5.0
+    },
+    "exclude_tags": [
+      "minimalist",
+      "liminal",
+      "clay"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "historical_political_assembly": {
+    "tag_multipliers": {
+      "ancient": 7.5,
+      "traditional": 7.5,
+      "ornate": 6.5,
+      "architecture": 6.0,
+      "realistic": 5.5
+    },
+    "exclude_tags": [
+      "scifi",
+      "cyberpunk",
+      "neon",
+      "vaporwave",
+      "pixel",
+      "biopunk"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "typography_and_signage_showcase": {
+    "tag_multipliers": {
+      "neon": 7.0,
+      "retro": 7.0,
+      "cozy": 6.0,
+      "pulp": 6.0,
+      "culinary": 5.5
+    },
+    "exclude_tags": [
+      "liminal"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<CHARACTER_AND_TEXT_STORY> <CELESTIAL_WEATHER_PANORAMA>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }
