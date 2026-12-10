@@ -134144,5 +134144,253 @@
         }
       ]
     }
+  },
+  "cozy_village_mystery_cover": {
+    "tag_multipliers": {
+      "cozy": 8.5,
+      "pastoral": 7.0,
+      "culinary": 6.0,
+      "whimsical": 5.5,
+      "painterly": 5.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "cyberpunk",
+      "dark",
+      "horror",
+      "noir"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "sword_and_sorcery_80s_paperback": {
+    "tag_multipliers": {
+      "fantasy": 8.5,
+      "pulp": 8.0,
+      "painterly": 6.5,
+      "volcanic": 5.5,
+      "cinematic": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "liminal",
+      "minimalist",
+      "modern",
+      "neon",
+      "pastel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "solarpunk_utopia_novel_cover": {
+    "tag_multipliers": {
+      "solarpunk": 9.0,
+      "botanical": 7.5,
+      "architecture": 6.0,
+      "cozy": 5.5,
+      "sky": 5.5
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "biopunk",
+      "dark",
+      "horror",
+      "noir",
+      "volcanic"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "cosmic_horror_weird_tales_cover": {
+    "tag_multipliers": {
+      "horror": 9.0,
+      "pulp": 8.0,
+      "gothic": 7.0,
+      "dark": 6.5,
+      "underwater": 5.5,
+      "space": 5.0
+    },
+    "exclude_tags": [
+      "cozy",
+      "culinary",
+      "pastel",
+      "pastoral",
+      "solarpunk",
+      "whimsical"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "hard_scifi_starship_edition": {
+    "tag_multipliers": {
+      "space": 9.0,
+      "scifi": 8.0,
+      "cinematic": 6.0,
+      "realistic": 5.5,
+      "industrial": 5.0
+    },
+    "exclude_tags": [
+      "ancient",
+      "fantasy",
+      "medieval",
+      "pastoral",
+      "western",
+      "witchcraft"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "witch_almanac_grimoire_cover": {
+    "tag_multipliers": {
+      "witchcraft": 9.0,
+      "botanical": 7.0,
+      "cozy": 6.0,
+      "gothic": 5.5,
+      "ornate": 5.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial",
+      "modern",
+      "neon",
+      "scifi",
+      "space"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "noir_dime_novel_pulp_cover": {
+    "tag_multipliers": {
+      "noir": 9.0,
+      "pulp": 8.0,
+      "retro": 7.0,
+      "moody": 6.5,
+      "analog_photo": 5.0
+    },
+    "exclude_tags": [
+      "fantasy",
+      "mediterranean",
+      "pastel",
+      "pastoral",
+      "solarpunk",
+      "whimsical"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "magical_realism_literary_jacket": {
+    "tag_multipliers": {
+      "surreal": 8.5,
+      "whimsical": 7.0,
+      "painterly": 6.5,
+      "mediterranean": 5.5,
+      "ornate": 5.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "dieselpunk",
+      "horror",
+      "industrial",
+      "pixel"
+    ],
+    "rule_overrides": {
+      "PROMPT_LONG": [
+        {
+          "pattern": "<BOOK_COVER_STORY>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_MAX": [
+        {
+          "pattern": "<BOOK_COVER_STORY> <TACTILE_SURFACE_STORY>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }

@@ -15876,5 +15876,15 @@
       "pattern": "<ARC_BOOK_COVER_ESTABLISHING> <ARC_BOOK_COVER_COMPOSITION> <ARC_ENSEMBLE_DEPTH> <ARC_ATMOSPHERE_OPTICS>",
       "weight": 0.5
     }
+  ],
+  "SUBSCENE_CHARACTER_TABLEAU": [
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} {DYNAMIC_POSE}, clad in {TEXTILE_DETAIL} and {FOOTWEAR_OR_ATTIRE_DETAIL}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{ADJECTIVE.article} {SUBJECT} {GAZE_OR_EXPRESSION} while holding {BOOK_OR_DOCUMENT} beside {SECONDARY_SUBJECT.article}",
+      "weight": 0.5
+    }
   ]
 }

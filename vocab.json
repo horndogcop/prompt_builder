@@ -220030,6 +220030,125 @@
         "retro",
         "ornate"
       ]
+    },
+    {
+      "value": "a thick 1980s epic-fantasy paperback doorstopper with painted wrap-around battle art and metallic gold foil title lettering",
+      "weight": 1.35,
+      "tags": [
+        "fantasy",
+        "retro",
+        "ornate",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a classic color-coded tri-band paperback edition with crisp modernist Swiss grid typography and a central vignette illustration",
+      "weight": 1.3,
+      "tags": [
+        "retro",
+        "minimalist",
+        "stylized"
+      ]
+    },
+    {
+      "value": "a cozy village-mystery hardcover dust jacket featuring watercolor cottage architecture, magnifying-glass motifs, and serif lettering",
+      "weight": 1.35,
+      "tags": [
+        "cozy",
+        "pastoral",
+        "painterly",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a Soviet-era mid-century sci-fi hardcover with bold constructivist geometric rocket graphics and linen cloth spine",
+      "weight": 1.25,
+      "tags": [
+        "scifi",
+        "space",
+        "retro",
+        "stylized"
+      ]
+    },
+    {
+      "value": "a sun-faded 1960s spaghetti-western pulp novel cover with woodblock wanted-poster typography and scorched canyon hues",
+      "weight": 1.3,
+      "tags": [
+        "western",
+        "desert",
+        "pulp",
+        "retro"
+      ]
+    },
+    {
+      "value": "a botanical press field-guide cover bound in embossed sage linen with gold-stamped fern illustrations",
+      "weight": 1.3,
+      "tags": [
+        "botanical",
+        "pastoral",
+        "cozy",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a translucent frosted-acetate cyberpunk novel jacket revealing neon circuit board endpapers underneath",
+      "weight": 1.25,
+      "tags": [
+        "cyberpunk",
+        "scifi",
+        "neon",
+        "modern"
+      ]
+    },
+    {
+      "value": "a deckle-edged literary magical-realism hardcover with surrealist oil painting art and delicate gold-foil serif type",
+      "weight": 1.3,
+      "tags": [
+        "surreal",
+        "painterly",
+        "ornate",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a vintage 1920s Egyptian archaeology expedition journal cover stamped with scarab gold leaf on faded sand-colored buckram",
+      "weight": 1.25,
+      "tags": [
+        "egypt",
+        "ancient",
+        "art_deco",
+        "retro"
+      ]
+    },
+    {
+      "value": "a tactile stop-motion clay diorama book cover photographed with miniature depth-of-field and stitched cloth spine",
+      "weight": 1.2,
+      "tags": [
+        "clay",
+        "stop_motion",
+        "miniature",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a glowing synthwave cassette-era arcade manual cover with chrome airbrushed gridlines and laser-pink typography",
+      "weight": 1.25,
+      "tags": [
+        "synthwave",
+        "neon",
+        "retro",
+        "vaporwave"
+      ]
+    },
+    {
+      "value": "a weathered monastic parchment bestiary cover bound in blind-tooled calfskin with brass corner bosses",
+      "weight": 1.25,
+      "tags": [
+        "medieval",
+        "gothic",
+        "traditional",
+        "ornate"
+      ]
     }
   ],
   "BOOK_COVER_GENRE": [
@@ -220132,6 +220251,259 @@
         "fantasy",
         "traditional",
         "whimsical"
+      ]
+    },
+    {
+      "value": "a 1980s sword-and-sorcery barbarian epic of volcanic citadels, enchanted broadswords, and storm-lashed peaks",
+      "weight": 1.4,
+      "tags": [
+        "fantasy",
+        "pulp",
+        "volcanic",
+        "cinematic",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a solarpunk botanical utopia of glass-domed sky gardens, wind-sail airships, and sunlit terraced waterfalls",
+      "weight": 1.35,
+      "tags": [
+        "solarpunk",
+        "botanical",
+        "architecture",
+        "sky",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hard-sci-fi generation starship odyssey cruising past bioluminescent nebulae and ringed exoplanets",
+      "weight": 1.35,
+      "tags": [
+        "space",
+        "scifi",
+        "cinematic",
+        "realistic"
+      ]
+    },
+    {
+      "value": "a cozy English village teashop murder mystery complete with freshly baked scones, secret letters, and rainy cobblestone lanes",
+      "weight": 1.4,
+      "tags": [
+        "cozy",
+        "pastoral",
+        "culinary",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a 1930s Art Deco locked-room murder mystery aboard a glamorous transcontinental sleeper train",
+      "weight": 1.35,
+      "tags": [
+        "art_deco",
+        "noir",
+        "retro",
+        "fashion"
+      ]
+    },
+    {
+      "value": "a cosmic Lovecraftian deep-sea horror novel of sunken cyclopean temples and abyssal leviathans",
+      "weight": 1.35,
+      "tags": [
+        "horror",
+        "underwater",
+        "dark",
+        "gothic",
+        "pulp"
+      ]
+    },
+    {
+      "value": "a biopunk genetic-mutation thriller set inside an overgrown, pulsing subterranean spore laboratory",
+      "weight": 1.3,
+      "tags": [
+        "biopunk",
+        "horror",
+        "scifi",
+        "organic",
+        "dark"
+      ]
+    },
+    {
+      "value": "a post-apocalyptic desert wasteland survival saga of armored diesel-rigs and rusted orbital wrecks",
+      "weight": 1.3,
+      "tags": [
+        "apocalyptic",
+        "desert",
+        "dieselpunk",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a retro-futuristic 1950s atomic-age rocketpunk tale of chrome tailfin cruisers and domed lunar colonies",
+      "weight": 1.35,
+      "tags": [
+        "retro",
+        "space",
+        "scifi",
+        "pulp"
+      ]
+    },
+    {
+      "value": "a spaghetti-western frontier revenge novel of sun-baked ghost towns, silver mines, and twilight standoffs",
+      "weight": 1.3,
+      "tags": [
+        "western",
+        "desert",
+        "pulp",
+        "cinematic",
+        "moody"
+      ]
+    },
+    {
+      "value": "a Viking saga historical epic of dragon-prowed longships braving aurora-lit Arctic fjords",
+      "weight": 1.3,
+      "tags": [
+        "norse",
+        "arctic",
+        "medieval",
+        "cinematic",
+        "nature"
+      ]
+    },
+    {
+      "value": "an ancient Egyptian tomb-robber adventure inside torchlit sandstone labyrinth vaults",
+      "weight": 1.3,
+      "tags": [
+        "egypt",
+        "ancient",
+        "desert",
+        "ornate",
+        "pulp"
+      ]
+    },
+    {
+      "value": "a Victorian clockwork heist caper set among fog-shrouded observatory towers and brass automatons",
+      "weight": 1.35,
+      "tags": [
+        "steampunk",
+        "noir",
+        "gothic",
+        "architecture"
+      ]
+    },
+    {
+      "value": "a witch's seasonal herbalist and potion almanac filled with pressed moonflowers, crystal alembics, and black cats",
+      "weight": 1.35,
+      "tags": [
+        "witchcraft",
+        "botanical",
+        "cozy",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a Nordic troll-and-fjord fairy tale illustrated with mossy boulders, northern lights, and lantern-bearing travelers",
+      "weight": 1.3,
+      "tags": [
+        "norse",
+        "fantasy",
+        "whimsical",
+        "nature",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a surrealist magical-realism literary novel where floating libraries drift above mirror-still coastal towns",
+      "weight": 1.35,
+      "tags": [
+        "surreal",
+        "whimsical",
+        "mediterranean",
+        "painterly"
+      ]
+    },
+    {
+      "value": "a sun-drenched Mediterranean culinary travelogue of coastal olive groves, terracotta markets, and seaside feasts",
+      "weight": 1.3,
+      "tags": [
+        "mediterranean",
+        "culinary",
+        "pastoral",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a miniature woodland animal fable of acorn-cap boats, mushroom bakeries, and autumn leaf-lantern parades",
+      "weight": 1.35,
+      "tags": [
+        "whimsical",
+        "cozy",
+        "botanical",
+        "miniature",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "a liminal dream-logic psychological mystery set inside an endless pastel-tiled indoor pool atrium",
+      "weight": 1.25,
+      "tags": [
+        "liminal",
+        "surreal",
+        "pastel",
+        "moody"
+      ]
+    },
+    {
+      "value": "a vaporwave retro-computing cyber-odyssey of marble busts, palm-lined wireframe grids, and sunset horizons",
+      "weight": 1.25,
+      "tags": [
+        "vaporwave",
+        "synthwave",
+        "retro",
+        "neon",
+        "surreal"
+      ]
+    },
+    {
+      "value": "a feudal Japanese samurai ronin vengeance tale unfolding in snow-swept bamboo forests and lantern alleys",
+      "weight": 1.35,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "cinematic",
+        "linocut"
+      ]
+    },
+    {
+      "value": "a dieselpunk polar airship expedition battling blizzards above ice-locked dreadnoughts",
+      "weight": 1.3,
+      "tags": [
+        "dieselpunk",
+        "arctic",
+        "industrial",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a stained-glass Arthurian Grail romance of twilight forest chapels, silver armor, and mystical relics",
+      "weight": 1.3,
+      "tags": [
+        "medieval",
+        "fantasy",
+        "stained_glass",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a whimsical stop-motion clockwork toyshop adventure where tin soldiers and paper airships come alive at midnight",
+      "weight": 1.3,
+      "tags": [
+        "stop_motion",
+        "clay",
+        "whimsical",
+        "cozy",
+        "steampunk"
       ]
     }
   ]
