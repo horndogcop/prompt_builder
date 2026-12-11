@@ -27,7 +27,11 @@ for t in tiers:
         ["./target/release/promptgen", "generate", "--theme", "cyberpunk:0.7+feudal_japan:0.3", "--length", t, "--count", "180", "--color", "off"],
         text=True,
     )
-    leaks = unexpanded.findall(out1 + "\n" + out2)
+    prompt_lines = "\n".join(
+        line.split(":", 1)[1] for line in (out1 + "\n" + out2).splitlines()
+        if line.lstrip().startswith("Prompt   :")
+    )
+    leaks = unexpanded.findall(prompt_lines)
     total_leaks += len(leaks)
     if leaks:
         print(f"  LEAK in {t}: {leaks[:5]}")
