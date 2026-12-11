@@ -1,12 +1,9 @@
-name: Build, Release & Deploy
+name: Release & Deploy Website
 
 on:
   push:
-    branches: [main, master]
     tags:
       - "v*"
-  pull_request:
-    branches: [main, master]
   workflow_dispatch:
 
 permissions:
@@ -15,7 +12,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "ci-${{ github.ref }}"
+  group: "release-${{ github.ref }}"
   cancel-in-progress: false
 
 env:
@@ -81,7 +78,7 @@ jobs:
           targets: ${{ matrix.target }}
       - uses: Swatinem/rust-cache@v2
         with:
-          key: ${{ matrix.target }}
+          key: rel-${{ matrix.target }}
 
       - name: Install cross (for Linux aarch64)
         if: matrix.use_cross
@@ -136,7 +133,7 @@ jobs:
           targets: ${{ matrix.target }}
       - uses: Swatinem/rust-cache@v2
         with:
-          key: ${{ matrix.target }}
+          key: rel-${{ matrix.target }}
 
       - name: Locate or Install NDK & Configure Cargo Linker
         run: |
@@ -148,6 +145,7 @@ jobs:
             NDK_DIR="${ANDROID_HOME:-/usr/local/lib/android/sdk}/ndk/27.2.12479018"
           fi
           NDK_BIN="$NDK_DIR/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          echo "Using Android NDK at $NDK_DIR"
           echo "$NDK_BIN" >> $GITHUB_PATH
 
           mkdir -p ~/.cargo
@@ -203,7 +201,7 @@ jobs:
           targets: ${{ matrix.target }}
       - uses: Swatinem/rust-cache@v2
         with:
-          key: ${{ matrix.target }}
+          key: rel-${{ matrix.target }}
 
       - name: Build Wasm Library (--no-default-features --features "wasm arc-str")
         run: cargo build --release --lib --target ${{ matrix.target }} --no-default-features --features "wasm arc-str"
@@ -214,16 +212,16 @@ jobs:
           cargo install wasm-pack
           wasm-pack build --release --target web -- --no-default-features --features "wasm arc-str"
 
-      - name: Assemble GitHub Pages Artifact (Releases Only)
-        if: startsWith(github.ref, 'refs/tags/v') && matrix.target == 'wasm32-unknown-unknown'
+      - name: Assemble GitHub Pages Artifact
+        if: matrix.target == 'wasm32-unknown-unknown'
         run: |
           mkdir -p _site/pkg
           cp web/index.html _site/index.html
           cp README.md _site/README.md
           cp -r pkg/* _site/pkg/
 
-      - name: Upload Pages Artifact (Releases Only)
-        if: startsWith(github.ref, 'refs/tags/v') && matrix.target == 'wasm32-unknown-unknown'
+      - name: Upload Pages Artifact
+        if: matrix.target == 'wasm32-unknown-unknown'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -261,6 +259,8 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
+        with:
+          key: rel-pkg-${{ matrix.arch }}
 
       - name: Download Built Binaries
         uses: actions/download-artifact@v4
@@ -269,7 +269,7 @@ jobs:
 
       - name: Stage Binary, Shell Completions & Man Page
         run: |
-          mkdir -p target/release dist/completions dist/man
+          mkdir -p target/release "target/${{ matrix.target }}/release" dist/completions dist/man
           cp downloaded-artifacts/promptgen-x86_64-unknown-linux-gnu/promptgen target/release/promptgen-host
           chmod +x target/release/promptgen-host
 
@@ -278,7 +278,6 @@ jobs:
           ./target/release/promptgen-host completions fish > dist/completions/promptgen.fish
           python3 scripts/build_manpage.py README.md dist/man/promptgen.1
 
-          mkdir -p "target/${{ matrix.target }}/release"
           cp downloaded-artifacts/promptgen-${{ matrix.target }}/promptgen target/release/promptgen
           cp downloaded-artifacts/promptgen-${{ matrix.target }}/promptgen "target/${{ matrix.target }}/release/promptgen"
           chmod +x target/release/promptgen "target/${{ matrix.target }}/release/promptgen"
@@ -331,11 +330,9 @@ jobs:
           cp -r raw-artifacts/linux-packages-amd64/completions/* dist/completions/
           cp -r raw-artifacts/linux-packages-amd64/man/* dist/man/
 
-          # 1. Copy .deb and .rpm packages
           cp raw-artifacts/linux-packages-*/*.deb release-assets/
           cp raw-artifacts/linux-packages-*/*.rpm release-assets/
 
-          # 2. Build Termux .debs using scripts/build_termux_deb.py
           for target in aarch64-linux-android armv7-linux-androideabi x86_64-linux-android; do
             bin="raw-artifacts/promptgen-${target}/promptgen"
             chmod +x "$bin"
@@ -343,7 +340,6 @@ jobs:
           done
           cp dist/*termux*.deb release-assets/
 
-          # 3. Tarballs & Zips for Desktop, Android & Wasm
           for dir in raw-artifacts/promptgen-*; do
             target="${dir#raw-artifacts/promptgen-}"
             if [[ "$target" == wasm32-* ]]; then

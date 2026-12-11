@@ -1,0 +1,34 @@
+name: CI (Lint & Native Tests)
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+concurrency:
+  group: "ci-${{ github.ref }}"
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  ci:
+    name: Validate Dataset, Python CLI & Rust Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Strict Lint Audit
+        run: python3 lint_config.py --strict
+      - name: Smoke Test Python CLI
+        run: python3 prompt_builder.py --theme random:2 --length simple --count 25 --stats
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ci-linux-x86_64
+      - name: Run Rust Unit & Dataset Tests
+        run: cargo test --release --features arc-str
