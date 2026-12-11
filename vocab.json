@@ -318840,5 +318840,2173 @@
         "alpine"
       ]
     }
+  ],
+  "HYBRID_CREATURE_BASE": [
+    {
+      "value": "an African bull elephant",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a blue humpback whale",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a Bengal tiger",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a snowy barn owl",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a red panda",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a great white shark",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a emerald tree frog",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a golden-maned lion",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a silver timber wolf",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a giant Pacific octopus",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a monarch butterfly",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a peregrine falcon",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a Komodo dragon",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a platypus",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a chameleon",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a woolly mammoth",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a king cobra",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a snapping turtle",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a peacock",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a grizzly bear",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a snow leopard",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a hammerhead shark",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a flamingo",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a saltwater crocodile",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a highland stag",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a fennec fox",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a giant manta ray",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a praying mantis",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a pangolin",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a narwhal",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a secretary bird",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a poison dart frog",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a Japanese macaque",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a flying squirrel",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a horseshoe crab",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a firefly",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a black panther",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a emperor penguin",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a tarantula",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a seahorse",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a woolly rhinoceros",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a cassowary",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a axolotl",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a capybara",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a badger",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a porcupine",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a shoebill stork",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a moray eel",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a giraffe",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a zebra",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a hippopotamus",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a walrus",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a kiwi bird",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a Luna moth",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a dragonfly",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a scimitar-horned oryx",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a nine-tailed kitsune",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a clockwork brass automaton",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a crystal dragon",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a feathered phoenix",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "fantasy",
+        "whimsical"
+      ]
+    }
+  ],
+  "CHIMERA_ANATOMY_PART": [
+    {
+      "value": "curved sabertooth fangs",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a prehensile elephant trunk",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a sweeping elephant tail",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "the muscular webbed legs of a tree frog",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "iridescent monarch butterfly wings",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "feathered snowy-owl wings",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a venomous scorpion stinger tail",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "an armored pangolin shell",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a bioluminescent anglerfish lure",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "fanning iridescent peacock tail feathers",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "twisted ram horns",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "branching stag antlers",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a hammerhead shark snout",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "eight suction-cupped octopus tentacles",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "armored crocodile dorsal scutes",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a bushy nine-tailed fox tail",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "raptor talons and feathered legs",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "gills and translucent koi fins",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a chameleon's curled tail and turret eyes",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "glowing firefly abdomen lanterns",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "porcupine quills along its spine",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "bat-like leathery dragon wings",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a walrus's twin ivory tusks",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a narwhal's spiraled ivory horn",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a beaver's flat paddle tail",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a kangaroo's powerful hind legs",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "praying-mantis raptorial forelegs",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a kingfisher's dagger-like cobalt beak",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "lion paws with unsheathed claws",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a snake's forked tongue and diamond scales",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a turtle's domed mosaic carapace",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a peacock's crowned head-plumes",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "manta-ray wing-fins",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a woolly mammoth's shaggy coat",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "beetle-shell iridescent elytra",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a giraffe's spotted long neck",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a rhino's keratin nose horn",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a lionfish's venomous striped fin-spines",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "clockwork brass prosthetic gears",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "glowing crystalline dorsal spines",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a scorpion's twin pincer claws",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a hummingbird's iridescent throat feathers",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a tiger's striped tail and whiskers",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "an eagle's hooked golden beak",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a frog's vocal throat sac",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a shark's multiple rows of serrated teeth",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a dragonfly's four gossamer wings",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a crab's armored scarlet claws",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a wolf's pointed ears and silver ruff",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a flamingo's stilt-like pink legs",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a pufferfish's inflatable spines",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a cheetah's tear-striped face and spots",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a swan's graceful S-curved neck",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a hammer-like ankylosaurus tail club",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a stegosaurus's twin rows of dorsal plates",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a triceratops's three-horned frill",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a squid's color-shifting chromatophore skin",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a sea-otter's whiskered muzzle",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a red-panda's ringed tail",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    },
+    {
+      "value": "a toucan's oversized rainbow bill",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "whimsical",
+        "nature",
+        "biopunk"
+      ]
+    }
+  ],
+  "HYBRID_CHARACTER_NAME": [
+    {
+      "value": "Batman",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Superman",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Wonder Woman",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Spider-Man",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Iron Man",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Captain America",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Thor",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Wolverine",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Deadpool",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "The Joker",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Harley Quinn",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Catwoman",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Hello Kitty",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Pikachu",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Charizard",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Eevee",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Kirby",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Mario",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Link",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Princess Zelda",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Samus Aran",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Sonic the Hedgehog",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Rainbow Dash",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Twilight Sparkle",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Pinkie Pie",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "SpongeBob SquarePants",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Scooby-Doo",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Bugs Bunny",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Mickey Mouse",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Donald Duck",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Totoro",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Chihiro",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Howl Pendragon",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Sailor Moon",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Son Goku",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Vegeta",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Naruto Uzumaki",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Monkey D. Luffy",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Spike Spiegel",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Astro Boy",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Godzilla",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "King Kong",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Darth Vader",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Yoda",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Luke Skywalker",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "R2-D2",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "The Mandalorian",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Spock",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Gandalf",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Frodo Baggins",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Gollum",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Smaug",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Sherlock Holmes",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Count Dracula",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Frankenstein's Monster",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Alice in Wonderland",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "The Cheshire Cat",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "The Mad Hatter",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Dorothy Gale",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "The Tin Woodman",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Peter Pan",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Tinker Bell",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Captain Hook",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Robin Hood",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "King Arthur",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Merlin",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Sun Wukong",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Anubis",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Medusa",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Cthulhu",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Optimus Prime",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Megatron",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Leonardo the Ninja Turtle",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Shrek",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Wallace and Gromit",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Snoopy",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Garfield",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Calvin and Hobbes",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Waldo",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    },
+    {
+      "value": "Carmen Sandiego",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "fantasy",
+        "retro"
+      ]
+    }
+  ],
+  "ICONIC_CHARACTER_COSTUME": [
+    {
+      "value": "Superman's blue-and-red caped suit with the golden S-shield",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Batman's armored charcoal batsuit, utility belt, and scalloped cape",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Spider-Man's red-and-blue webbed spandex suit and white-lensed mask",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Iron Man's red-and-gold Mark III motorized armor with glowing arc reactor",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Darth Vader's glossy black helmet, flowing cape, and chest control box",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Sailor Moon's white-and-blue sailor fuku, crimson bow, and crescent tiara",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Sherlock Holmes's houndstooth deerstalker cap and wool Inverness cape",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Gandalf's pointed grey wizard hat, silver beard, and gnarled wooden staff",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Link's emerald Hylian tunic, pointed cap, and Master Sword scabbard",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Mario's red cap, blue denim overalls, and white gloves",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Wonder Woman's golden eagle breastplate, Lasso of Truth, and tiara",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Pikachu's yellow ears, red cheek pouches, and lightning-bolt tail",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Hello Kitty's red hair bow and blue button overalls",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a Victorian steampunk brass-goggled aviator coat and top hat",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a Edo-period samurai's lacquered kabuto helmet and lamellar armor",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a pastel magical-girl frilled dress with star-shaped wand",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a neon-trimmed cyberpunk netrunner jacket with holographic visor",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a medieval knight's fluted Maximilian steel plate armor and heraldic surcoat",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a 1920s pinstripe noir detective trench coat and fedora",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "an Apollo astronaut's white pressurized EVA spacesuit and gold-visored helmet",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a Hogwarts wizard's house-crested wool robes and striped scarf",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a Starfleet gold-and-black command uniform tunic",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Goku's orange-and-blue martial arts gi and weighted wristbands",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Naruto's orange-and-black shinobi jumpsuit and forehead protector",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a pirate captain's gold-braided bicorne hat and crimson velvet coat",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a classical Roman senator's purple-bordered white toga and laurel wreath",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cozy pastel knitted bunny-eared hoodie and oversized scarf",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a Venetian carnival gilded plague-doctor mask and velvet cloak",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "Totoro's fluffy grey-and-cream belly fur and leaf umbrella",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a classic French mime's striped Breton shirt, suspenders, and beret",
+      "weight": 1.18,
+      "tags": [
+        "fashion",
+        "whimsical",
+        "retro",
+        "fantasy"
+      ]
+    }
   ]
 }
