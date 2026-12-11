@@ -86,3 +86,6 @@ rust-batch: rust-build
 clean:
 	cargo clean
 	rm -rf build dist *.egg-info __pycache__ .pytest_cache
+
+quick-test:
+	./scripts/local_test.sh
