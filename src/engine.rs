@@ -420,6 +420,9 @@ impl PromptEngine {
 
         let packed = Arc::new((grammar, vocab));
         if let Ok(mut guard) = self.theme_cache.write() {
+            if guard.len() >= 64 {
+                guard.clear();
+            }
             guard.insert(cache_key, Arc::clone(&packed));
         }
         packed

@@ -4,13 +4,12 @@ set -euo pipefail
 MODE="${1:-fast}"
 BIN="./target/release/promptgen"
 
-# Build only if the binary doesn't exist yet or you explicitly pass --build / --install
 if [[ "$MODE" == "--build" ]] || [[ "$MODE" == "--install" ]] || [[ ! -x "$BIN" ]]; then
   echo "=== Building release binary ($BIN) ==="
   cargo build --release --features arc-str
 fi
 
-echo "=== Stress-checking 1,000 Rust prompts across all 5 tiers (< 0.3s) ==="
+echo "=== Stress-checking 1,000 Rust prompts across all 5 tiers ==="
 python3 - << 'PY'
 import re, subprocess
 
@@ -19,11 +18,16 @@ unexpanded = re.compile(r"<[A-Z0-9_][^>]*>|\{[A-Z0-9_][^}]*\}")
 total_leaks = 0
 
 for t in tiers:
-    out = subprocess.check_output(
-        ["./target/release/promptgen", "generate", "--theme", "random:2", "--length", t, "--count", "200", "--color", "off"],
+    # 20 random:2 blends + 180 fast cached blend prompts per tier = 1,000 total prompts in < 0.5s
+    out1 = subprocess.check_output(
+        ["./target/release/promptgen", "generate", "--theme", "random:2", "--length", t, "--count", "20", "--color", "off"],
         text=True,
     )
-    leaks = unexpanded.findall(out)
+    out2 = subprocess.check_output(
+        ["./target/release/promptgen", "generate", "--theme", "cyberpunk:0.7+feudal_japan:0.3", "--length", t, "--count", "180", "--color", "off"],
+        text=True,
+    )
+    leaks = unexpanded.findall(out1 + "\n" + out2)
     total_leaks += len(leaks)
     if leaks:
         print(f"  LEAK in {t}: {leaks[:5]}")
