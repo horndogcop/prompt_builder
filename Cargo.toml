@@ -52,7 +52,7 @@ zstd = "0.13"
 opt-level = 3
 lto = true
 codegen-units = 1
-strip = true
+strip = "symbols"
 
 [package.metadata.deb]
 maintainer = "PromptGen Contributors"
@@ -76,3 +76,6 @@ assets = [
     { source = "dist/completions/_promptgen", dest = "/usr/share/zsh/site-functions/_promptgen", mode = "644" },
     { source = "dist/completions/promptgen.fish", dest = "/usr/share/fish/vendor_completions.d/promptgen.fish", mode = "644" },
 ]
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = ["-O3", "--enable-bulk-memory", "--enable-nontrapping-float-to-int"]
