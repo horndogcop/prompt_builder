@@ -16245,6 +16245,14 @@
     {
       "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap} of {REGIONAL_ARCHITECTURE} overlooking {BIOME_AND_GEOGRAPHIC_MARVEL}, where {VEHICLE_AND_CRAFT_TYPE} arrives.",
       "weight": 0.35
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <NAUTICAL_AND_AERIAL_VOYAGE> passing {ROOFTOP_AND_SPIRE} during {TIME_OF_DAY}, {LIGHTING_SIGNATURE}.",
+      "weight": 0.3
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <BOTANICAL_AND_FAUNA_SANCTUARY> framed by {STAIRCASE_AND_ARCHWAY}, {ATMOSPHERIC_AND_OPTICAL_EFFECT}.",
+      "weight": 0.3
     }
   ],
   "RICH_STORY_CHARACTER": [
@@ -16262,6 +16270,14 @@
     },
     {
       "pattern": "At the center of the frame, <FRANCHISE_SAME_UNIVERSE_GROUP> gathers in {COSTUME_AND_ARMOR_CRAFT}, {CHARACTER_REACTION}.",
+      "weight": 0.3
+    },
+    {
+      "pattern": "In the foreground, <CAST_AND_ARCHETYPE> accompanied by {MYTHICAL_BEAST_AND_FAMILIAR} examines <ALCHEMIST_AND_SCHOLAR_STUDY>, {CHARACTER_REACTION}.",
+      "weight": 0.3
+    },
+    {
+      "pattern": "At the center of the scene, <CAST_AND_ARCHETYPE> is surrounded by <ARTISAN_AND_CULINARY_TABLE> and <ARMORY_AND_TECH_DISPLAY>.",
       "weight": 0.3
     }
   ],
@@ -16429,6 +16445,14 @@
     {
       "pattern": "<CAST_AND_ARCHETYPE> and <CAST_AND_ARCHETYPE> examine <CURATED_ARTIFACT_ITEM> beside {GASTRONOMY_AND_FEAST}, {CHARACTER_REACTION}",
       "weight": 0.35
+    },
+    {
+      "pattern": "<CAST_AND_ARCHETYPE> and <CAST_AND_ARCHETYPE> sharing <ARTISAN_AND_CULINARY_TABLE> inside {GARDEN_AND_COURTYARD_LAYOUT}, {DIALOGUE_ACTION}",
+      "weight": 0.3
+    },
+    {
+      "pattern": "<CAST_AND_ARCHETYPE> and <CAST_AND_ARCHETYPE> inspecting <ALCHEMIST_AND_SCHOLAR_STUDY> beneath {LANTERN_AND_CHANDELIER}, {CHARACTER_REACTION}",
+      "weight": 0.3
     }
   ],
   "FESTIVAL_AND_EFFECT_BEAT": [

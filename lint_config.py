@@ -340,6 +340,10 @@ def main():
   errors, warnings = lint_configs(grammar, vocab, themes)
 
   total_vocab = sum(len(v) for v in vocab.values() if isinstance(v, list))
+  all_v_tags = {t for entries in vocab.values() for e in entries for t in e.get('tags', [])}
+  all_t_tags = {t for cfg in themes.values() for t in cfg.get('tag_multipliers', {})} | {t for cfg in themes.values() for t in cfg.get('exclude_tags', [])}
+  for ut in sorted(all_v_tags - all_t_tags):
+      warnings.append(f"[tags] Tag '{ut}' in vocab.json is never referenced in themes.json")
   print(
       f"Audited {len(grammar)} grammar rules, {total_vocab} vocab entries "
       f"({len(vocab)} slots), and {len(themes)} themes.\n"
