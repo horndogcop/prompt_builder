@@ -340,16 +340,16 @@ def main():
   errors, warnings = lint_configs(grammar, vocab, themes)
 
   total_vocab = sum(len(v) for v in vocab.values() if isinstance(v, list))
-    bare_token_re = re.compile(r"(?<![<\{A-Z0-9_])([A-Z][A-Z0-9_]{3,})(?![>\}A-Z0-9_])")
-    for r_name, branches in grammar.items():
-        for b in branches:
-            for m in bare_token_re.finditer(b.get("pattern", "")):
-                tok = m.group(1)
-                if tok in grammar:
-                    errors.append(f"[grammar] Rule <{r_name}> has unbracketed rule name '{tok}'")
-                elif tok in vocab:
-                    errors.append(f"[grammar] Rule <{r_name}> has unbracketed slot name '{tok}'")
-    all_v_tags = {t for entries in vocab.values() for e in entries for t in e.get('tags', [])}
+  bare_re = re.compile(r"(?<![<{])\b([A-Z][A-Z0-9_]{3,})\b(?![>}])")
+  for r_name, branches in grammar.items():
+      for b in branches:
+          for m in bare_re.finditer(b.get("pattern", "")):
+              tok = m.group(1)
+              if tok in grammar:
+                  errors.append(f"[grammar] Rule <{r_name}> has unbracketed rule name '{tok}'")
+              elif tok in vocab:
+                  errors.append(f"[grammar] Rule <{r_name}> has unbracketed slot name '{tok}'")
+  all_v_tags = {t for entries in vocab.values() for e in entries for t in e.get('tags', [])}
   all_t_tags = {t for cfg in themes.values() for t in cfg.get('tag_multipliers', {})} | {t for cfg in themes.values() for t in cfg.get('exclude_tags', [])}
   for ut in sorted(all_v_tags - all_t_tags):
       warnings.append(f"[tags] Tag '{ut}' in vocab.json is never referenced in themes.json")
