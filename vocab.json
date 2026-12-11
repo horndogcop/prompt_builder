@@ -277906,5 +277906,7525 @@
         "feudal_japan"
       ]
     }
+  ],
+  "ALCHEMICAL_GLASSWARE_AND_VIAL": [
+    {
+      "value": "a hand-blown cobalt retort alembic bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt retort alembic filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt retort alembic labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt retort alembic resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt spiral condenser flask bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt spiral condenser flask filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt spiral condenser flask labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt spiral condenser flask resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt apothecary dropper vial bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt apothecary dropper vial filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt apothecary dropper vial labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt apothecary dropper vial resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt triple-necked distillation vessel bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt triple-necked distillation vessel filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt triple-necked distillation vessel labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt triple-necked distillation vessel resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt etched reagent ampoule bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt etched reagent ampoule filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt etched reagent ampoule labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a hand-blown cobalt etched reagent ampoule resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass retort alembic bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass retort alembic filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass retort alembic labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass retort alembic resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass spiral condenser flask bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass spiral condenser flask filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass spiral condenser flask labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass spiral condenser flask resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass apothecary dropper vial bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass apothecary dropper vial filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass apothecary dropper vial labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass apothecary dropper vial resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass triple-necked distillation vessel bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass triple-necked distillation vessel filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass triple-necked distillation vessel labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass triple-necked distillation vessel resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass etched reagent ampoule bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass etched reagent ampoule filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass etched reagent ampoule labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a coiled glass etched reagent ampoule resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed retort alembic bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed retort alembic filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed retort alembic labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed retort alembic resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed spiral condenser flask bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed spiral condenser flask filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed spiral condenser flask labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed spiral condenser flask resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed apothecary dropper vial bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed apothecary dropper vial filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed apothecary dropper vial labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed apothecary dropper vial resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed triple-necked distillation vessel bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed triple-necked distillation vessel filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed triple-necked distillation vessel labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed triple-necked distillation vessel resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed etched reagent ampoule bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed etched reagent ampoule filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed etched reagent ampoule labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a wax-sealed etched reagent ampoule resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered retort alembic bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered retort alembic filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered retort alembic labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered retort alembic resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered spiral condenser flask bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered spiral condenser flask filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered spiral condenser flask labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered spiral condenser flask resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered apothecary dropper vial bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered apothecary dropper vial filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered apothecary dropper vial labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered apothecary dropper vial resting in a carved oak rack",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered triple-necked distillation vessel bubbling over a spirit lamp",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered triple-necked distillation vessel filled with luminescent emerald tincture",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-stoppered triple-necked distillation vessel labeled in faded iron-gall script",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "steampunk",
+        "gothic",
+        "ornate"
+      ]
+    }
+  ],
+  "POTION_AND_ELIXIR_BREW": [
+    {
+      "value": "swirling opalescent elixir of memory emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent elixir of memory suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent elixir of memory glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent elixir of memory corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent phoenix-feather draught emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent phoenix-feather draught suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent phoenix-feather draught glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent phoenix-feather draught corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent moon-dew tincture emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent moon-dew tincture suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent moon-dew tincture glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent moon-dew tincture corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent chronos distillation emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent chronos distillation suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent chronos distillation glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent chronos distillation corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent amber honey-mead philter emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent amber honey-mead philter suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent amber honey-mead philter glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "swirling opalescent amber honey-mead philter corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire elixir of memory emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire elixir of memory suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire elixir of memory glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire elixir of memory corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire phoenix-feather draught emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire phoenix-feather draught suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire phoenix-feather draught glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire phoenix-feather draught corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire moon-dew tincture emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire moon-dew tincture suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire moon-dew tincture glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire moon-dew tincture corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire chronos distillation emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire chronos distillation suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire chronos distillation glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire chronos distillation corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire amber honey-mead philter emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire amber honey-mead philter suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire amber honey-mead philter glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "bioluminescent sapphire amber honey-mead philter corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked elixir of memory emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked elixir of memory suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked elixir of memory glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked elixir of memory corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked phoenix-feather draught emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked phoenix-feather draught suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked phoenix-feather draught glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked phoenix-feather draught corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked moon-dew tincture emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked moon-dew tincture suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked moon-dew tincture glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked moon-dew tincture corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked chronos distillation emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked chronos distillation suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked chronos distillation glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked chronos distillation corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked amber honey-mead philter emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked amber honey-mead philter suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked amber honey-mead philter glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "molten gold-flecked amber honey-mead philter corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz elixir of memory emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz elixir of memory suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz elixir of memory glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz elixir of memory corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz phoenix-feather draught emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz phoenix-feather draught suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz phoenix-feather draught glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz phoenix-feather draught corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz moon-dew tincture emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz moon-dew tincture suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz moon-dew tincture glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz moon-dew tincture corked with beeswax and crimson twine",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz chronos distillation emitting delicate silver vapor",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz chronos distillation suspended in a faceted crystal decanter",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "effervescent rose-quartz chronos distillation glowing softly in candlelight",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    }
+  ],
+  "BLADED_WEAPON_AND_HILT": [
+    {
+      "value": "a Damascus-steel claymore broadsword resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel claymore broadsword gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel claymore broadsword inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel claymore broadsword paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel katana with ray-skin tsuka resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel katana with ray-skin tsuka gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel katana with ray-skin tsuka inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel katana with ray-skin tsuka paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel Venetian swept-hilt rapier resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel Venetian swept-hilt rapier gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel Venetian swept-hilt rapier inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel Venetian swept-hilt rapier paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel Norse pattern-welded seax resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel Norse pattern-welded seax gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel Norse pattern-welded seax inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel Norse pattern-welded seax paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel curved Persian shamshir resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel curved Persian shamshir gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel curved Persian shamshir inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a Damascus-steel curved Persian shamshir paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled claymore broadsword resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled claymore broadsword gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled claymore broadsword inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled claymore broadsword paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled katana with ray-skin tsuka resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled katana with ray-skin tsuka gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled katana with ray-skin tsuka inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled katana with ray-skin tsuka paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled Venetian swept-hilt rapier resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled Venetian swept-hilt rapier gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled Venetian swept-hilt rapier inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled Venetian swept-hilt rapier paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled Norse pattern-welded seax resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled Norse pattern-welded seax gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled Norse pattern-welded seax inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled Norse pattern-welded seax paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled curved Persian shamshir resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled curved Persian shamshir gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled curved Persian shamshir inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a jewel-pommeled curved Persian shamshir paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched claymore broadsword resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched claymore broadsword gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched claymore broadsword inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched claymore broadsword paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched katana with ray-skin tsuka resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched katana with ray-skin tsuka gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched katana with ray-skin tsuka inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched katana with ray-skin tsuka paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched Venetian swept-hilt rapier resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched Venetian swept-hilt rapier gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched Venetian swept-hilt rapier inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched Venetian swept-hilt rapier paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched Norse pattern-welded seax resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched Norse pattern-welded seax gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched Norse pattern-welded seax inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched Norse pattern-welded seax paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched curved Persian shamshir resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched curved Persian shamshir gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched curved Persian shamshir inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a runic-etched curved Persian shamshir paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane claymore broadsword resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane claymore broadsword gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane claymore broadsword inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane claymore broadsword paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane katana with ray-skin tsuka resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane katana with ray-skin tsuka gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane katana with ray-skin tsuka inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane katana with ray-skin tsuka paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane Venetian swept-hilt rapier resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane Venetian swept-hilt rapier gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane Venetian swept-hilt rapier inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane Venetian swept-hilt rapier paired with a lacquered scabbard",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane Norse pattern-welded seax resting across a velvet stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane Norse pattern-welded seax gleaming with faint blue arcane runes",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a folded tamahagane Norse pattern-welded seax inlaid with gold filigree along the fuller",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "norse",
+        "ornate"
+      ]
+    }
+  ],
+  "SHIELD_AND_HERALDIC_CREST": [
+    {
+      "value": "a bossed linden-wood heater shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood heater shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood heater shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood heater shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood Norse round shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood Norse round shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood Norse round shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood Norse round shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood Renaissance parade targe emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood Renaissance parade targe painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood Renaissance parade targe studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood Renaissance parade targe mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood byzantine kite shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood byzantine kite shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood byzantine kite shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood byzantine kite shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood royal tournament pavise emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood royal tournament pavise painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood royal tournament pavise studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a bossed linden-wood royal tournament pavise mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled heater shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled heater shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled heater shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled heater shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled Norse round shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled Norse round shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled Norse round shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled Norse round shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled Renaissance parade targe emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled Renaissance parade targe painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled Renaissance parade targe studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled Renaissance parade targe mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled byzantine kite shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled byzantine kite shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled byzantine kite shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled byzantine kite shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled royal tournament pavise emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled royal tournament pavise painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled royal tournament pavise studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an enameled royal tournament pavise mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel heater shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel heater shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel heater shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel heater shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel Norse round shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel Norse round shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel Norse round shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel Norse round shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel Renaissance parade targe emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel Renaissance parade targe painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel Renaissance parade targe studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel Renaissance parade targe mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel byzantine kite shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel byzantine kite shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel byzantine kite shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel byzantine kite shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel royal tournament pavise emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel royal tournament pavise painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel royal tournament pavise studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a fluted steel royal tournament pavise mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded heater shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded heater shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded heater shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded heater shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Norse round shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Norse round shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Norse round shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Norse round shield mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Renaissance parade targe emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Renaissance parade targe painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Renaissance parade targe studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Renaissance parade targe mounted beside tattered tournament banners",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded byzantine kite shield emblazoned with a crowned golden griffin",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded byzantine kite shield painted with interlocking cobalt knotwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded byzantine kite shield studded with riveted brass rim-plates",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "norse",
+        "ornate",
+        "traditional"
+      ]
+    }
+  ],
+  "GEMSTONE_AND_MINERAL_CLUSTER": [
+    {
+      "value": "a raw druzy amethyst geode catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy amethyst geode mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy amethyst geode veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy amethyst geode glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy labradorite feldspar slab catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy labradorite feldspar slab mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy labradorite feldspar slab veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy labradorite feldspar slab glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy bismuth hopper crystal catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy bismuth hopper crystal mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy bismuth hopper crystal veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy bismuth hopper crystal glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy emerald beryl prism catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy emerald beryl prism mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy emerald beryl prism veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy emerald beryl prism glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy fire-opal matrix catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy fire-opal matrix mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy fire-opal matrix veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a raw druzy fire-opal matrix glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted amethyst geode catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted amethyst geode mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted amethyst geode veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted amethyst geode glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted labradorite feldspar slab catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted labradorite feldspar slab mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted labradorite feldspar slab veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted labradorite feldspar slab glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted bismuth hopper crystal catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted bismuth hopper crystal mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted bismuth hopper crystal veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted bismuth hopper crystal glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted emerald beryl prism catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted emerald beryl prism mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted emerald beryl prism veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted emerald beryl prism glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted fire-opal matrix catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted fire-opal matrix mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted fire-opal matrix veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a faceted fire-opal matrix glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent amethyst geode catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent amethyst geode mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent amethyst geode veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent amethyst geode glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent labradorite feldspar slab catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent labradorite feldspar slab mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent labradorite feldspar slab veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent labradorite feldspar slab glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent bismuth hopper crystal catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent bismuth hopper crystal mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent bismuth hopper crystal veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent bismuth hopper crystal glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent emerald beryl prism catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent emerald beryl prism mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent emerald beryl prism veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent emerald beryl prism glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent fire-opal matrix catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent fire-opal matrix mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent fire-opal matrix veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "an iridescent fire-opal matrix glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent amethyst geode catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent amethyst geode mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent amethyst geode veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent amethyst geode glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent labradorite feldspar slab catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent labradorite feldspar slab mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent labradorite feldspar slab veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent labradorite feldspar slab glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent bismuth hopper crystal catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent bismuth hopper crystal mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent bismuth hopper crystal veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent bismuth hopper crystal glowing faintly under ultraviolet light",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent emerald beryl prism catching prismatic shafts of sunlight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent emerald beryl prism mounted on a brass mineralogical stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    },
+    {
+      "value": "a translucent emerald beryl prism veined with native leaf-gold",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "nature",
+        "witchcraft",
+        "macro"
+      ]
+    }
+  ],
+  "ILLUMINATED_MANUSCRIPT_DETAIL": [
+    {
+      "value": "a burnished gold-leaf historiated initial drop-cap painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf historiated initial drop-cap bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf historiated initial drop-cap open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf historiated initial drop-cap annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf celestial zodiacal wheel diagram painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf celestial zodiacal wheel diagram bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf celestial zodiacal wheel diagram open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf celestial zodiacal wheel diagram annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf botanical herbalist folio painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf botanical herbalist folio bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf botanical herbalist folio open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf botanical herbalist folio annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf bestiary dragon border painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf bestiary dragon border bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf bestiary dragon border open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf bestiary dragon border annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf Gregorian musical neume page painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf Gregorian musical neume page bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf Gregorian musical neume page open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a burnished gold-leaf Gregorian musical neume page annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis historiated initial drop-cap painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis historiated initial drop-cap bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis historiated initial drop-cap open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis historiated initial drop-cap annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis celestial zodiacal wheel diagram painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis celestial zodiacal wheel diagram bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis celestial zodiacal wheel diagram open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis celestial zodiacal wheel diagram annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis botanical herbalist folio painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis botanical herbalist folio bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis botanical herbalist folio open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis botanical herbalist folio annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis bestiary dragon border painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis bestiary dragon border bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis bestiary dragon border open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis bestiary dragon border annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis Gregorian musical neume page painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis Gregorian musical neume page bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis Gregorian musical neume page open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a vermilion-and-lapis Gregorian musical neume page annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich historiated initial drop-cap painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich historiated initial drop-cap bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich historiated initial drop-cap open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich historiated initial drop-cap annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich celestial zodiacal wheel diagram painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich celestial zodiacal wheel diagram bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich celestial zodiacal wheel diagram open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich celestial zodiacal wheel diagram annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich botanical herbalist folio painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich botanical herbalist folio bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich botanical herbalist folio open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich botanical herbalist folio annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich bestiary dragon border painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich bestiary dragon border bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich bestiary dragon border open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich bestiary dragon border annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich Gregorian musical neume page painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich Gregorian musical neume page bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich Gregorian musical neume page open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a marginalia-rich Gregorian musical neume page annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked historiated initial drop-cap painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked historiated initial drop-cap bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked historiated initial drop-cap open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked historiated initial drop-cap annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked celestial zodiacal wheel diagram painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked celestial zodiacal wheel diagram bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked celestial zodiacal wheel diagram open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked celestial zodiacal wheel diagram annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked botanical herbalist folio painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked botanical herbalist folio bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked botanical herbalist folio open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked botanical herbalist folio annotated in neat Carolingian minuscule",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked bestiary dragon border painted with crushed ultramarine pigment",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked bestiary dragon border bordered by gilded acanthus vines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "a silver-inked bestiary dragon border open on a carved oak lectern",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "ornate",
+        "traditional",
+        "witchcraft"
+      ]
+    }
+  ],
+  "LIBRARY_AND_ARCHIVE_FIXTURE": [
+    {
+      "value": "a towering walnut rolling ladder bookcase packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut rolling ladder bookcase lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut rolling ladder bookcase smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut rolling ladder bookcase dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut mezzanine gallery balustrade packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut mezzanine gallery balustrade lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut mezzanine gallery balustrade smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut mezzanine gallery balustrade dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut map-drawer cabinet packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut map-drawer cabinet lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut map-drawer cabinet smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut map-drawer cabinet dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut chain-bound folio lectern packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut chain-bound folio lectern lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut chain-bound folio lectern smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut chain-bound folio lectern dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut stained-glass reading alcove packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut stained-glass reading alcove lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut stained-glass reading alcove smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a towering walnut stained-glass reading alcove dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron rolling ladder bookcase packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron rolling ladder bookcase lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron rolling ladder bookcase smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron rolling ladder bookcase dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron mezzanine gallery balustrade packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron mezzanine gallery balustrade lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron mezzanine gallery balustrade smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron mezzanine gallery balustrade dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron map-drawer cabinet packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron map-drawer cabinet lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron map-drawer cabinet smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron map-drawer cabinet dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron chain-bound folio lectern packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron chain-bound folio lectern lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron chain-bound folio lectern smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron chain-bound folio lectern dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron stained-glass reading alcove packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron stained-glass reading alcove lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron stained-glass reading alcove smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spiral cast-iron stained-glass reading alcove dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed rolling ladder bookcase packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed rolling ladder bookcase lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed rolling ladder bookcase smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed rolling ladder bookcase dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed mezzanine gallery balustrade packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed mezzanine gallery balustrade lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed mezzanine gallery balustrade smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed mezzanine gallery balustrade dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed map-drawer cabinet packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed map-drawer cabinet lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed map-drawer cabinet smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed map-drawer cabinet dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed chain-bound folio lectern packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed chain-bound folio lectern lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed chain-bound folio lectern smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed chain-bound folio lectern dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed stained-glass reading alcove packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed stained-glass reading alcove lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed stained-glass reading alcove smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass-railed stained-glass reading alcove dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog rolling ladder bookcase packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog rolling ladder bookcase lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog rolling ladder bookcase smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog rolling ladder bookcase dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog mezzanine gallery balustrade packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog mezzanine gallery balustrade lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog mezzanine gallery balustrade smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog mezzanine gallery balustrade dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog map-drawer cabinet packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog map-drawer cabinet lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog map-drawer cabinet smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog map-drawer cabinet dust motes dancing in high sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog chain-bound folio lectern packed with gilt-spined leather volumes",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog chain-bound folio lectern lit by green-shaded banker's lamps",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a card-catalog chain-bound folio lectern smelling of old parchment and cedar",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "gothic",
+        "steampunk",
+        "ornate"
+      ]
+    }
+  ],
+  "WORKSHOP_AND_FORGE_TOOL": [
+    {
+      "value": "a soot-darkened watchmaker's staking anvil arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened watchmaker's staking anvil beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened watchmaker's staking anvil lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened watchmaker's staking anvil glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened Japanese woodworking kanna plane arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened Japanese woodworking kanna plane beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened Japanese woodworking kanna plane lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened Japanese woodworking kanna plane glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened blacksmith's cross-peen hammer arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened blacksmith's cross-peen hammer beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened blacksmith's cross-peen hammer lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened blacksmith's cross-peen hammer glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened bookbinder's wooden sewing frame arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened bookbinder's wooden sewing frame beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened bookbinder's wooden sewing frame lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened bookbinder's wooden sewing frame glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened engraver's steel burin set arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened engraver's steel burin set beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened engraver's steel burin set lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a soot-darkened engraver's steel burin set glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass watchmaker's staking anvil arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass watchmaker's staking anvil beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass watchmaker's staking anvil lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass watchmaker's staking anvil glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass Japanese woodworking kanna plane arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass Japanese woodworking kanna plane beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass Japanese woodworking kanna plane lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass Japanese woodworking kanna plane glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass blacksmith's cross-peen hammer arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass blacksmith's cross-peen hammer beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass blacksmith's cross-peen hammer lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass blacksmith's cross-peen hammer glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass bookbinder's wooden sewing frame arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass bookbinder's wooden sewing frame beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass bookbinder's wooden sewing frame lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass bookbinder's wooden sewing frame glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass engraver's steel burin set arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass engraver's steel burin set beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass engraver's steel burin set lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a precision brass engraver's steel burin set glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged watchmaker's staking anvil arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged watchmaker's staking anvil beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged watchmaker's staking anvil lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged watchmaker's staking anvil glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged Japanese woodworking kanna plane arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged Japanese woodworking kanna plane beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged Japanese woodworking kanna plane lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged Japanese woodworking kanna plane glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged blacksmith's cross-peen hammer arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged blacksmith's cross-peen hammer beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged blacksmith's cross-peen hammer lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged blacksmith's cross-peen hammer glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged bookbinder's wooden sewing frame arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged bookbinder's wooden sewing frame beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged bookbinder's wooden sewing frame lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged bookbinder's wooden sewing frame glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged engraver's steel burin set arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged engraver's steel burin set beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged engraver's steel burin set lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-forged engraver's steel burin set glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed watchmaker's staking anvil arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed watchmaker's staking anvil beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed watchmaker's staking anvil lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed watchmaker's staking anvil glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed Japanese woodworking kanna plane arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed Japanese woodworking kanna plane beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed Japanese woodworking kanna plane lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed Japanese woodworking kanna plane glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed blacksmith's cross-peen hammer arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed blacksmith's cross-peen hammer beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed blacksmith's cross-peen hammer lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed blacksmith's cross-peen hammer glinting with honed steel edges",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed bookbinder's wooden sewing frame arranged neatly on a scarred oak workbench",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed bookbinder's wooden sewing frame beside curls of shaved cedar and brass filings",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an oil-rubbed bookbinder's wooden sewing frame lit by a focused articulated task lamp",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "traditional",
+        "cozy"
+      ]
+    }
+  ],
+  "OPTICAL_AND_ASTRONOMY_DEVICE": [
+    {
+      "value": "a mahogany-and-brass refracting meridian telescope aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass refracting meridian telescope calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass refracting meridian telescope catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass refracting meridian telescope mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass celestial planetarium orrery aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass celestial planetarium orrery calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass celestial planetarium orrery catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass celestial planetarium orrery mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass mariner's vernier sextant aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass mariner's vernier sextant calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass mariner's vernier sextant catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass mariner's vernier sextant mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass camera obscura prism box aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass camera obscura prism box calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass camera obscura prism box catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass camera obscura prism box mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass spectroscope eyepiece aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass spectroscope eyepiece calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass spectroscope eyepiece catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mahogany-and-brass spectroscope eyepiece mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens refracting meridian telescope aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens refracting meridian telescope calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens refracting meridian telescope catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens refracting meridian telescope mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens celestial planetarium orrery aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens celestial planetarium orrery calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens celestial planetarium orrery catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens celestial planetarium orrery mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens mariner's vernier sextant aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens mariner's vernier sextant calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens mariner's vernier sextant catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens mariner's vernier sextant mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens camera obscura prism box aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens camera obscura prism box calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens camera obscura prism box catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens camera obscura prism box mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens spectroscope eyepiece aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens spectroscope eyepiece calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens spectroscope eyepiece catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a triple-lens spectroscope eyepiece mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared refracting meridian telescope aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared refracting meridian telescope calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared refracting meridian telescope catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared refracting meridian telescope mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared celestial planetarium orrery aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared celestial planetarium orrery calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared celestial planetarium orrery catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared celestial planetarium orrery mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared mariner's vernier sextant aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared mariner's vernier sextant calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared mariner's vernier sextant catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared mariner's vernier sextant mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared camera obscura prism box aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared camera obscura prism box calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared camera obscura prism box catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared camera obscura prism box mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared spectroscope eyepiece aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared spectroscope eyepiece calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared spectroscope eyepiece catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a geared spectroscope eyepiece mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved refracting meridian telescope aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved refracting meridian telescope calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved refracting meridian telescope catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved refracting meridian telescope mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved celestial planetarium orrery aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved celestial planetarium orrery calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved celestial planetarium orrery catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved celestial planetarium orrery mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved mariner's vernier sextant aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved mariner's vernier sextant calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved mariner's vernier sextant catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved mariner's vernier sextant mounted on a heavy tripod",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved camera obscura prism box aimed through an open copper observatory slit",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved camera obscura prism box calibrated with tiny ivory vernier scales",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an engraved camera obscura prism box catching starlight across polished lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "space",
+        "ornate",
+        "retro"
+      ]
+    }
+  ],
+  "CLOCKWORK_AND_AUTOMATON_PART": [
+    {
+      "value": "an interlocking tourbillon escapement cage ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking tourbillon escapement cage gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking tourbillon escapement cage turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking tourbillon escapement cage visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking music-box pinned brass cylinder ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking music-box pinned brass cylinder gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking music-box pinned brass cylinder turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking music-box pinned brass cylinder visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking articulated brass songbird mechanism ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking articulated brass songbird mechanism gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking articulated brass songbird mechanism turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking articulated brass songbird mechanism visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking planetary differential gear-train ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking planetary differential gear-train gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking planetary differential gear-train turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking planetary differential gear-train visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking pendulum regulator movement ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking pendulum regulator movement gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking pendulum regulator movement turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "an interlocking pendulum regulator movement visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled tourbillon escapement cage ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled tourbillon escapement cage gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled tourbillon escapement cage turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled tourbillon escapement cage visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled music-box pinned brass cylinder ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled music-box pinned brass cylinder gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled music-box pinned brass cylinder turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled music-box pinned brass cylinder visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled articulated brass songbird mechanism ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled articulated brass songbird mechanism gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled articulated brass songbird mechanism turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled articulated brass songbird mechanism visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled planetary differential gear-train ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled planetary differential gear-train gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled planetary differential gear-train turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled planetary differential gear-train visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled pendulum regulator movement ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled pendulum regulator movement gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled pendulum regulator movement turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a jewelled pendulum regulator movement visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven tourbillon escapement cage ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven tourbillon escapement cage gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven tourbillon escapement cage turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven tourbillon escapement cage visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven music-box pinned brass cylinder ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven music-box pinned brass cylinder gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven music-box pinned brass cylinder turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven music-box pinned brass cylinder visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven articulated brass songbird mechanism ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven articulated brass songbird mechanism gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven articulated brass songbird mechanism turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven articulated brass songbird mechanism visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven planetary differential gear-train ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven planetary differential gear-train gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven planetary differential gear-train turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven planetary differential gear-train visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven pendulum regulator movement ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven pendulum regulator movement gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven pendulum regulator movement turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a mainspring-driven pendulum regulator movement visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree tourbillon escapement cage ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree tourbillon escapement cage gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree tourbillon escapement cage turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree tourbillon escapement cage visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree music-box pinned brass cylinder ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree music-box pinned brass cylinder gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree music-box pinned brass cylinder turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree music-box pinned brass cylinder visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree articulated brass songbird mechanism ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree articulated brass songbird mechanism gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree articulated brass songbird mechanism turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree articulated brass songbird mechanism visible through a skeletonized dial",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree planetary differential gear-train ticking inside a beveled glass housing",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree planetary differential gear-train gleaming with blued-steel screws",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "a filigree planetary differential gear-train turning miniature ivory cams",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "macro",
+        "ornate",
+        "retro"
+      ]
+    }
   ]
 }
