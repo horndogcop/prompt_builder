@@ -39,31 +39,13 @@ impl PromptEngine {
                 #[cfg(feature = "native")]
                 #[cfg(feature = "native")]
 
+                #[cfg(feature = "native")]
+
+
                 let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
 
+
                     .context("Failed to decompress embedded zstd dataset")?;
-
-                #[cfg(all(not(feature = "native"), feature = "wasm"))]
-
-                let raw_bin = {
-
-                    use std::io::Read;
-
-                    let mut decoder = ruzstd::decoding::StreamingDecoder::new(EMBEDDED_DATA_ZST)
-
-                        .map_err(|e| anyhow::anyhow!("Failed to initialize ruzstd decoder: {:?}", e))?;
-
-                    let mut buf = Vec::new();
-
-                    decoder
-
-                        .read_to_end(&mut buf)
-
-                        .context("Failed to decompress embedded ruzstd dataset")?;
-
-                    buf
-
-                };
                 #[cfg(all(not(feature = "native"), feature = "wasm"))]
                 let raw_bin = {
                     use std::io::Read;
@@ -78,8 +60,33 @@ impl PromptEngine {
             } else {
                 // Only decode embedded fallback if at least one path is omitted
                 if grammar_path.is_none() || vocab_path.is_none() || themes_path.is_none() {
+                    #[cfg(feature = "native")]
+
                     let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
-                        .context("Decompressing embedded binary dataset")?;
+
+                        .context("Failed to decompress embedded zstd dataset")?;
+
+                    #[cfg(all(not(feature = "native"), feature = "wasm"))]
+
+                    let raw_bin = {
+
+                        use std::io::Read;
+
+                        let mut decoder = ruzstd::StreamingDecoder::new(EMBEDDED_DATA_ZST)
+
+                            .map_err(|e| anyhow::anyhow!("Failed to initialize ruzstd decoder: {:?}", e))?;
+
+                        let mut buf = Vec::new();
+
+                        decoder
+
+                            .read_to_end(&mut buf)
+
+                            .context("Failed to decompress embedded ruzstd dataset")?;
+
+                        buf
+
+                    };
                     bincode::deserialize(&raw_bin)
                         .context("Deserializing embedded binary dataset")?
                 } else {
