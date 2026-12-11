@@ -37,8 +37,33 @@ impl PromptEngine {
         let (mut base_grammar, mut base_vocab, mut themes): (GrammarMap, VocabMap, ThemeMap) =
             if grammar_path.is_none() && vocab_path.is_none() && themes_path.is_none() {
                 #[cfg(feature = "native")]
+                #[cfg(feature = "native")]
+
                 let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
-                    .context("Decompressing embedded binary dataset")?;
+
+                    .context("Failed to decompress embedded zstd dataset")?;
+
+                #[cfg(all(not(feature = "native"), feature = "wasm"))]
+
+                let raw_bin = {
+
+                    use std::io::Read;
+
+                    let mut decoder = ruzstd::decoding::StreamingDecoder::new(EMBEDDED_DATA_ZST)
+
+                        .map_err(|e| anyhow::anyhow!("Failed to initialize ruzstd decoder: {:?}", e))?;
+
+                    let mut buf = Vec::new();
+
+                    decoder
+
+                        .read_to_end(&mut buf)
+
+                        .context("Failed to decompress embedded ruzstd dataset")?;
+
+                    buf
+
+                };
                 #[cfg(all(not(feature = "native"), feature = "wasm"))]
                 let raw_bin = {
                     use std::io::Read;
