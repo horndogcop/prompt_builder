@@ -4,7 +4,7 @@
 
 **A fast, creative image prompt builder and interactive terminal playground.**
 
-PromptGen generates detailed, natural-language prompts for AI image models (Midjourney, Flux, Stable Diffusion, DALL-E) by combining recursive sentence grammars, **20,365+ descriptive phrases** across **297+ categories**, and **9,856+ curated themes**.
+PromptGen generates detailed, natural-language prompts for AI image models (Midjourney, Flux, Stable Diffusion, DALL-E) by combining recursive sentence grammars, **24,201+ descriptive phrases** across **351+ categories**, and **9,856+ curated themes**.
 
 * **Interactive Playground (`promptgen tui`):** Live terminal workspace to roll prompts, lock favorite phrases, browse alternatives, and blend two themes with a ratio slider.
 * **Multi-Core CLI (`promptgen generate`):** Generate single prompts to your clipboard or export tens of thousands of unique prompts in seconds.

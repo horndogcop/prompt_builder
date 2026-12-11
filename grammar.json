@@ -6521,6 +6521,14 @@
     {
       "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> accompanied by {MYTHICAL_BEAST_AND_FAMILIAR} beside {ARCHITECTURAL_MATERIAL_AND_CRAFT}, {LIGHTING_SIGNATURE}.",
       "weight": 0.12
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> near <NAUTICAL_AND_AERIAL_VOYAGE>, {LIGHTING_SIGNATURE}.",
+      "weight": 0.12
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <ALCHEMIST_AND_SCHOLAR_STUDY> inside {STAIRCASE_AND_ARCHWAY}, {LANTERN_AND_CHANDELIER}.",
+      "weight": 0.12
     }
   ],
   "PROMPT_LONG": [
@@ -9743,6 +9751,14 @@
     {
       "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> accompanied by {MYTHICAL_BEAST_AND_FAMILIAR} inside {MICRO_SETTING} crafted from {ARCHITECTURAL_MATERIAL_AND_CRAFT}. On the table rest {TIMEPIECE_AND_NAVIGATION_GEAR} and {TABLETOP_GAME_AND_PUZZLE}. <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> beside <NAUTICAL_AND_AERIAL_VOYAGE> near {MARKETPLACE_AND_BAZAAR_STALL}. Nearby, <ARTISAN_AND_CULINARY_TABLE> glows beneath {LANTERN_AND_CHANDELIER}. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.14
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> inside {STAIRCASE_AND_ARCHWAY} overlooking <BOTANICAL_AND_FAUNA_SANCTUARY>. On the table rest <ALCHEMIST_AND_SCHOLAR_STUDY> and <ARMORY_AND_TECH_DISPLAY>. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12680,6 +12696,10 @@
     },
     {
       "pattern": "<MEDIUM_INTRO> <TWO_CHARACTER_ENCOUNTER> accompanied by {MYTHICAL_BEAST_AND_FAMILIAR} inside <UNIFIED_ENVIRONMENT> built with {ARCHITECTURAL_MATERIAL_AND_CRAFT}. Nearby, {TIMEPIECE_AND_NAVIGATION_GEAR} and {TABLETOP_GAME_AND_PUZZLE} sit beside {GASTRONOMY_AND_FEAST}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.16
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <TWO_CHARACTER_ENCOUNTER> beside <NAUTICAL_AND_AERIAL_VOYAGE> and <BOTANICAL_AND_FAUNA_SANCTUARY>. Around them, <ALCHEMIST_AND_SCHOLAR_STUDY>, <ARTISAN_AND_CULINARY_TABLE>, and <ARMORY_AND_TECH_DISPLAY> glow beneath {LANTERN_AND_CHANDELIER}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.16
     }
   ],
@@ -16799,6 +16819,92 @@
     {
       "pattern": "<MEDIUM_INTRO> {TIMEPIECE_AND_NAVIGATION_GEAR} beside {TABLETOP_GAME_AND_PUZZLE} inside {MICRO_SETTING}, {LIGHTING_SIGNATURE}.",
       "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <NAUTICAL_AND_AERIAL_VOYAGE>, {LIGHTING_SIGNATURE}.",
+      "weight": 0.05
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <ALCHEMIST_AND_SCHOLAR_STUDY>, {LANTERN_AND_CHANDELIER}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <BOTANICAL_AND_FAUNA_SANCTUARY>, {LIGHTING_SIGNATURE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <ARTISAN_AND_CULINARY_TABLE>, {LIGHTING_SIGNATURE}.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <ARMORY_AND_TECH_DISPLAY>, {LIGHTING_SIGNATURE}.",
+      "weight": 0.04
+    }
+  ],
+  "NAUTICAL_AND_AERIAL_VOYAGE": [
+    {
+      "pattern": "{MARITIME_SAILING_VESSEL} beneath {CLOUD_AND_SKY_FORMATION}, accompanied by {BIRD_AND_RAPTOR_SPECIES}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{AIRSHIP_AND_SKY_CRAFT} gliding past {ROOFTOP_AND_SPIRE} under {CLOUD_AND_SKY_FORMATION}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{RAILWAY_AND_LOCOMOTIVE} winding past {ANCIENT_TREE_AND_GROVE} during {PRECIPITATION_AND_STORM_EVENT}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{SCI_FI_STARSHIP_CLASS} framed against {COSMIC_NEBULA_AND_RING}",
+      "weight": 0.25
+    }
+  ],
+  "ALCHEMIST_AND_SCHOLAR_STUDY": [
+    {
+      "pattern": "{ALCHEMICAL_GLASSWARE_AND_VIAL} filled with {POTION_AND_ELIXIR_BREW} beside {ILLUMINATED_MANUSCRIPT_DETAIL}",
+      "weight": 0.34
+    },
+    {
+      "pattern": "{OPTICAL_AND_ASTRONOMY_DEVICE} and {CLOCKWORK_AND_AUTOMATON_PART} arranged near {LIBRARY_AND_ARCHIVE_FIXTURE}",
+      "weight": 0.33
+    },
+    {
+      "pattern": "{CARTOGRAPHY_AND_COMPASS} beside {GEMSTONE_AND_MINERAL_CLUSTER} and {WORKSHOP_AND_FORGE_TOOL}",
+      "weight": 0.33
+    }
+  ],
+  "BOTANICAL_AND_FAUNA_SANCTUARY": [
+    {
+      "pattern": "{GARDEN_AND_COURTYARD_LAYOUT} filled with {BLOSSOM_AND_FLOWER_SPECIES}, {MUSHROOM_AND_FUNGAL_CLUSTER}, and {INSECT_AND_BUTTERFLY_SPECIMEN}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{FOUNTAIN_AND_WATERWORK} beside {ANCIENT_RUIN_AND_MONOLITH}, {SCULPTURE_AND_STATUARY}, and {DEEP_SEA_AND_REEF_CREATURE}",
+      "weight": 0.5
+    }
+  ],
+  "ARTISAN_AND_CULINARY_TABLE": [
+    {
+      "pattern": "{ARTISAN_BREAD_AND_PASTRY} and {TEA_AND_COFFEE_RITUAL} served in {PORCELAIN_AND_GLAZE_VESSEL} beside {SPICE_AND_APOTHECARY_JAR}",
+      "weight": 0.34
+    },
+    {
+      "pattern": "{STRING_AND_WIND_INSTRUMENT} and {PERCUSSION_AND_KEYBOARD_CRAFT} beside {THEATRE_AND_STAGE_PROP} draped in {WOVEN_TEXTILE_AND_TAPESTRY}",
+      "weight": 0.33
+    },
+    {
+      "pattern": "{GLASSWORK_AND_CRYSTAL_CRAFT}, {PAPER_AND_ORIGAMI_CRAFT}, and {MASK_AND_HELM_ORNAMENT} trimmed with {EMBROIDERY_AND_LACE_TRIM}",
+      "weight": 0.33
+    }
+  ],
+  "ARMORY_AND_TECH_DISPLAY": [
+    {
+      "pattern": "{BLADED_WEAPON_AND_HILT}, {SHIELD_AND_HERALDIC_CREST}, and {ARMOR_AND_HELM_DETAIL} beside {EXPEDITION_AND_CAMP_GEAR}",
+      "weight": 0.5
+    },
+    {
+      "pattern": "{CYBERNETIC_IMPLANT_AND_VISOR} and {HOLOGRAM_AND_DATA_DISPLAY} beside {RETRO_ELECTRONICS_AND_AUDIO} and {VINTAGE_PACKAGING_AND_LABEL}",
+      "weight": 0.5
     }
   ]
 }

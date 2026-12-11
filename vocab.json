@@ -300466,5 +300466,7525 @@
         "cozy"
       ]
     }
+  ],
+  "COSMIC_NEBULA_AND_RING": [
+    {
+      "value": "a luminous emission nebula pillar arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous emission nebula pillar reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous emission nebula pillar framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous emission nebula pillar glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous ice-crystal ring system arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous ice-crystal ring system reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous ice-crystal ring system framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous ice-crystal ring system glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous binary pulsar accretion disk arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous binary pulsar accretion disk reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous binary pulsar accretion disk framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous binary pulsar accretion disk glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous spiral galaxy arm arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous spiral galaxy arm reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous spiral galaxy arm framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous spiral galaxy arm glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous supernova remnant veil arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous supernova remnant veil reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous supernova remnant veil framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a luminous supernova remnant veil glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer emission nebula pillar arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer emission nebula pillar reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer emission nebula pillar framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer emission nebula pillar glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer ice-crystal ring system arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer ice-crystal ring system reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer ice-crystal ring system framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer ice-crystal ring system glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer binary pulsar accretion disk arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer binary pulsar accretion disk reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer binary pulsar accretion disk framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer binary pulsar accretion disk glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer spiral galaxy arm arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer spiral galaxy arm reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer spiral galaxy arm framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer spiral galaxy arm glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer supernova remnant veil arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer supernova remnant veil reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer supernova remnant veil framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gossamer supernova remnant veil glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary emission nebula pillar arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary emission nebula pillar reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary emission nebula pillar framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary emission nebula pillar glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary ice-crystal ring system arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary ice-crystal ring system reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary ice-crystal ring system framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary ice-crystal ring system glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary binary pulsar accretion disk arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary binary pulsar accretion disk reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary binary pulsar accretion disk framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary binary pulsar accretion disk glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary spiral galaxy arm arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary spiral galaxy arm reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary spiral galaxy arm framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary spiral galaxy arm glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary supernova remnant veil arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary supernova remnant veil reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary supernova remnant veil framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a planetary supernova remnant veil glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal emission nebula pillar arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal emission nebula pillar reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal emission nebula pillar framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal emission nebula pillar glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal ice-crystal ring system arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal ice-crystal ring system reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal ice-crystal ring system framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal ice-crystal ring system glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal binary pulsar accretion disk arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal binary pulsar accretion disk reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal binary pulsar accretion disk framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal binary pulsar accretion disk glowing with ionized hydrogen light",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal spiral galaxy arm arching across a velvet-black night sky",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal spiral galaxy arm reflected in a mirror-still alpine lake",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a crimson-and-teal spiral galaxy arm framing a silhouette of jagged spires",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "sky",
+        "cinematic"
+      ]
+    }
+  ],
+  "ANCIENT_RUIN_AND_MONOLITH": [
+    {
+      "value": "a moss-overgrown basalt standing-stone circle entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown basalt standing-stone circle bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown basalt standing-stone circle covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown basalt standing-stone circle rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown stepped jungle ziggurat entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown stepped jungle ziggurat bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown stepped jungle ziggurat covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown stepped jungle ziggurat rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown fluted marble temple colonnade entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown fluted marble temple colonnade bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown fluted marble temple colonnade covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown fluted marble temple colonnade rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown desert sandstone obelisk entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown desert sandstone obelisk bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown desert sandstone obelisk covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown desert sandstone obelisk rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown sunken Roman aqueduct arch entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown sunken Roman aqueduct arch bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown sunken Roman aqueduct arch covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a moss-overgrown sunken Roman aqueduct arch rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged basalt standing-stone circle entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged basalt standing-stone circle bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged basalt standing-stone circle covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged basalt standing-stone circle rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged stepped jungle ziggurat entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged stepped jungle ziggurat bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged stepped jungle ziggurat covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged stepped jungle ziggurat rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged fluted marble temple colonnade entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged fluted marble temple colonnade bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged fluted marble temple colonnade covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged fluted marble temple colonnade rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged desert sandstone obelisk entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged desert sandstone obelisk bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged desert sandstone obelisk covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged desert sandstone obelisk rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged sunken Roman aqueduct arch entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged sunken Roman aqueduct arch bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged sunken Roman aqueduct arch covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a half-submerged sunken Roman aqueduct arch rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved basalt standing-stone circle entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved basalt standing-stone circle bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved basalt standing-stone circle covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved basalt standing-stone circle rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved stepped jungle ziggurat entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved stepped jungle ziggurat bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved stepped jungle ziggurat covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved stepped jungle ziggurat rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved fluted marble temple colonnade entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved fluted marble temple colonnade bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved fluted marble temple colonnade covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved fluted marble temple colonnade rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved desert sandstone obelisk entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved desert sandstone obelisk bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved desert sandstone obelisk covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved desert sandstone obelisk rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved sunken Roman aqueduct arch entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved sunken Roman aqueduct arch bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved sunken Roman aqueduct arch covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a rune-carved sunken Roman aqueduct arch rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached basalt standing-stone circle entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached basalt standing-stone circle bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached basalt standing-stone circle covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached basalt standing-stone circle rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached stepped jungle ziggurat entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached stepped jungle ziggurat bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached stepped jungle ziggurat covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached stepped jungle ziggurat rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached fluted marble temple colonnade entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached fluted marble temple colonnade bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached fluted marble temple colonnade covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached fluted marble temple colonnade rising out of drifting morning mist",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached desert sandstone obelisk entwined with ancient strangler-fig roots",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached desert sandstone obelisk bathed in golden twilight sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a sun-bleached desert sandstone obelisk covered in weathered relief carvings",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "nature",
+        "fantasy"
+      ]
+    }
+  ],
+  "CARTOGRAPHY_AND_COMPASS": [
+    {
+      "value": "a hand-inked parchment archipelago map pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked parchment archipelago map annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked parchment archipelago map spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked parchment archipelago map marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked mariner's gimbaled compass pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked mariner's gimbaled compass annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked mariner's gimbaled compass spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked mariner's gimbaled compass marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked astral constellation chart pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked astral constellation chart annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked astral constellation chart spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked astral constellation chart marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked topographic mountain survey pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked topographic mountain survey annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked topographic mountain survey spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked topographic mountain survey marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked silk route caravan scroll pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked silk route caravan scroll annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked silk route caravan scroll spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a hand-inked silk route caravan scroll marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed parchment archipelago map pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed parchment archipelago map annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed parchment archipelago map spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed parchment archipelago map marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed mariner's gimbaled compass pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed mariner's gimbaled compass annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed mariner's gimbaled compass spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed mariner's gimbaled compass marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed astral constellation chart pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed astral constellation chart annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed astral constellation chart spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed astral constellation chart marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed topographic mountain survey pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed topographic mountain survey annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed topographic mountain survey spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed topographic mountain survey marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed silk route caravan scroll pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed silk route caravan scroll annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed silk route caravan scroll spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a brass-rimmed silk route caravan scroll marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated parchment archipelago map pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated parchment archipelago map annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated parchment archipelago map spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated parchment archipelago map marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated mariner's gimbaled compass pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated mariner's gimbaled compass annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated mariner's gimbaled compass spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated mariner's gimbaled compass marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated astral constellation chart pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated astral constellation chart annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated astral constellation chart spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated astral constellation chart marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated topographic mountain survey pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated topographic mountain survey annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated topographic mountain survey spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated topographic mountain survey marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated silk route caravan scroll pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated silk route caravan scroll annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated silk route caravan scroll spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "an illuminated silk route caravan scroll marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded parchment archipelago map pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded parchment archipelago map annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded parchment archipelago map spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded parchment archipelago map marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded mariner's gimbaled compass pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded mariner's gimbaled compass annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded mariner's gimbaled compass spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded mariner's gimbaled compass marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded astral constellation chart pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded astral constellation chart annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded astral constellation chart spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded astral constellation chart marked with crimson wax seals",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded topographic mountain survey pinned down with brass dividers",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded topographic mountain survey annotated with sea-serpent vignettes",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    },
+    {
+      "value": "a folded topographic mountain survey spread across a weathered ship's table",
+      "weight": 1.18,
+      "tags": [
+        "traditional",
+        "steampunk",
+        "medieval",
+        "retro"
+      ]
+    }
+  ],
+  "ARMOR_AND_HELM_DETAIL": [
+    {
+      "value": "a fluted Gothic sallet helm resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted Gothic sallet helm gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted Gothic sallet helm draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted Gothic sallet helm catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted samurai kabuto helmet with crescent maedate resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted samurai kabuto helmet with crescent maedate gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted samurai kabuto helmet with crescent maedate draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted samurai kabuto helmet with crescent maedate catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted Corinthian bronze hoplite helm resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted Corinthian bronze hoplite helm gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted Corinthian bronze hoplite helm draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted Corinthian bronze hoplite helm catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted winged hussar breastplate resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted winged hussar breastplate gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted winged hussar breastplate draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted winged hussar breastplate catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted elven silver-leaf pauldrons resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted elven silver-leaf pauldrons gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted elven silver-leaf pauldrons draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a fluted elven silver-leaf pauldrons catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened Gothic sallet helm resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened Gothic sallet helm gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened Gothic sallet helm draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened Gothic sallet helm catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened samurai kabuto helmet with crescent maedate resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened samurai kabuto helmet with crescent maedate gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened samurai kabuto helmet with crescent maedate draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened samurai kabuto helmet with crescent maedate catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened Corinthian bronze hoplite helm resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened Corinthian bronze hoplite helm gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened Corinthian bronze hoplite helm draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened Corinthian bronze hoplite helm catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened winged hussar breastplate resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened winged hussar breastplate gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened winged hussar breastplate draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened winged hussar breastplate catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened elven silver-leaf pauldrons resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened elven silver-leaf pauldrons gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened elven silver-leaf pauldrons draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gold-damascened elven silver-leaf pauldrons catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested Gothic sallet helm resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested Gothic sallet helm gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested Gothic sallet helm draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested Gothic sallet helm catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested samurai kabuto helmet with crescent maedate resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested samurai kabuto helmet with crescent maedate gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested samurai kabuto helmet with crescent maedate draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested samurai kabuto helmet with crescent maedate catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested Corinthian bronze hoplite helm resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested Corinthian bronze hoplite helm gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested Corinthian bronze hoplite helm draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested Corinthian bronze hoplite helm catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested winged hussar breastplate resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested winged hussar breastplate gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested winged hussar breastplate draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested winged hussar breastplate catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested elven silver-leaf pauldrons resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested elven silver-leaf pauldrons gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested elven silver-leaf pauldrons draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a horn-crested elven silver-leaf pauldrons catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered Gothic sallet helm resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered Gothic sallet helm gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered Gothic sallet helm draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered Gothic sallet helm catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered samurai kabuto helmet with crescent maedate resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered samurai kabuto helmet with crescent maedate gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered samurai kabuto helmet with crescent maedate draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered samurai kabuto helmet with crescent maedate catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered Corinthian bronze hoplite helm resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered Corinthian bronze hoplite helm gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered Corinthian bronze hoplite helm draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered Corinthian bronze hoplite helm catching warm torchlight reflections",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered winged hussar breastplate resting on an oak armory stand",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered winged hussar breastplate gleaming with hammered repousse scrollwork",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a lacquered winged hussar breastplate draped with a crimson heraldic sash",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "feudal_japan",
+        "ancient",
+        "ornate"
+      ]
+    }
+  ],
+  "LANTERN_AND_CHANDELIER": [
+    {
+      "value": "a wrought-iron Moroccan star lantern casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Moroccan star lantern glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Moroccan star lantern swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Moroccan star lantern suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Venetian Murano glass chandelier casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Venetian Murano glass chandelier glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Venetian Murano glass chandelier swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Venetian Murano glass chandelier suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Japanese stone toro garden lantern casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Japanese stone toro garden lantern glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Japanese stone toro garden lantern swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Japanese stone toro garden lantern suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron ship's gimbaled oil lamp casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron ship's gimbaled oil lamp glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron ship's gimbaled oil lamp swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron ship's gimbaled oil lamp suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Gothic cathedral wheel candelabrum casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Gothic cathedral wheel candelabrum glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Gothic cathedral wheel candelabrum swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a wrought-iron Gothic cathedral wheel candelabrum suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Moroccan star lantern casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Moroccan star lantern glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Moroccan star lantern swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Moroccan star lantern suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Venetian Murano glass chandelier casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Venetian Murano glass chandelier glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Venetian Murano glass chandelier swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Venetian Murano glass chandelier suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Japanese stone toro garden lantern casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Japanese stone toro garden lantern glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Japanese stone toro garden lantern swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Japanese stone toro garden lantern suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal ship's gimbaled oil lamp casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal ship's gimbaled oil lamp glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal ship's gimbaled oil lamp swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal ship's gimbaled oil lamp suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Gothic cathedral wheel candelabrum casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Gothic cathedral wheel candelabrum glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Gothic cathedral wheel candelabrum swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a tiered crystal Gothic cathedral wheel candelabrum suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Moroccan star lantern casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Moroccan star lantern glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Moroccan star lantern swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Moroccan star lantern suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Venetian Murano glass chandelier casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Venetian Murano glass chandelier glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Venetian Murano glass chandelier swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Venetian Murano glass chandelier suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Japanese stone toro garden lantern casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Japanese stone toro garden lantern glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Japanese stone toro garden lantern swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Japanese stone toro garden lantern suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted ship's gimbaled oil lamp casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted ship's gimbaled oil lamp glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted ship's gimbaled oil lamp swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted ship's gimbaled oil lamp suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Gothic cathedral wheel candelabrum casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Gothic cathedral wheel candelabrum glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Gothic cathedral wheel candelabrum swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a hand-painted Gothic cathedral wheel candelabrum suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Moroccan star lantern casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Moroccan star lantern glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Moroccan star lantern swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Moroccan star lantern suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Venetian Murano glass chandelier casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Venetian Murano glass chandelier glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Venetian Murano glass chandelier swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Venetian Murano glass chandelier suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Japanese stone toro garden lantern casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Japanese stone toro garden lantern glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Japanese stone toro garden lantern swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass Japanese stone toro garden lantern suspended from vaulted timber beams",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass ship's gimbaled oil lamp casting intricate geometric shadow-webs",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass ship's gimbaled oil lamp glowing with warm beeswax flame",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a pierced-brass ship's gimbaled oil lamp swaying gently in an evening breeze",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "mediterranean",
+        "feudal_japan",
+        "gothic"
+      ]
+    }
+  ],
+  "FOUNTAIN_AND_WATERWORK": [
+    {
+      "value": "a moss-velveted courtyard lion fountain rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted courtyard lion fountain catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted courtyard lion fountain surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted courtyard lion fountain mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted Japanese shishi-odoshi water rocker rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted Japanese shishi-odoshi water rocker catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted Japanese shishi-odoshi water rocker surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted Japanese shishi-odoshi water rocker mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted Baroque marble triton basin rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted Baroque marble triton basin catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted Baroque marble triton basin surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted Baroque marble triton basin mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted alpine spring stone trough rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted alpine spring stone trough catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted alpine spring stone trough surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted alpine spring stone trough mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted lotus-filled temple pool rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted lotus-filled temple pool catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted lotus-filled temple pool surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a moss-velveted lotus-filled temple pool mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled courtyard lion fountain rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled courtyard lion fountain catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled courtyard lion fountain surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled courtyard lion fountain mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled Japanese shishi-odoshi water rocker rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled Japanese shishi-odoshi water rocker catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled Japanese shishi-odoshi water rocker surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled Japanese shishi-odoshi water rocker mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled Baroque marble triton basin rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled Baroque marble triton basin catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled Baroque marble triton basin surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled Baroque marble triton basin mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled alpine spring stone trough rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled alpine spring stone trough catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled alpine spring stone trough surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled alpine spring stone trough mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled lotus-filled temple pool rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled lotus-filled temple pool catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled lotus-filled temple pool surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a zellij-tiled lotus-filled temple pool mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted courtyard lion fountain rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted courtyard lion fountain catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted courtyard lion fountain surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted courtyard lion fountain mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted Japanese shishi-odoshi water rocker rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted Japanese shishi-odoshi water rocker catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted Japanese shishi-odoshi water rocker surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted Japanese shishi-odoshi water rocker mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted Baroque marble triton basin rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted Baroque marble triton basin catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted Baroque marble triton basin surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted Baroque marble triton basin mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted alpine spring stone trough rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted alpine spring stone trough catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted alpine spring stone trough surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted alpine spring stone trough mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted lotus-filled temple pool rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted lotus-filled temple pool catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted lotus-filled temple pool surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bronze-sculpted lotus-filled temple pool mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered courtyard lion fountain rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered courtyard lion fountain catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered courtyard lion fountain surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered courtyard lion fountain mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered Japanese shishi-odoshi water rocker rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered Japanese shishi-odoshi water rocker catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered Japanese shishi-odoshi water rocker surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered Japanese shishi-odoshi water rocker mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered Baroque marble triton basin rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered Baroque marble triton basin catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered Baroque marble triton basin surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered Baroque marble triton basin mirroring overhanging lantern light",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered alpine spring stone trough rippling with concentric silver rings",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered alpine spring stone trough catching prismatic afternoon spray",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a tiered alpine spring stone trough surrounded by potted citrus and ferns",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "feudal_japan",
+        "botanical",
+        "cozy"
+      ]
+    }
+  ],
+  "SCULPTURE_AND_STATUARY": [
+    {
+      "value": "a weathered Carrara marble classical bust standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered Carrara marble classical bust draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered Carrara marble classical bust lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered Carrara marble classical bust chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered Japanese Jizo stone guardian standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered Japanese Jizo stone guardian draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered Japanese Jizo stone guardian lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered Japanese Jizo stone guardian chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered bronze Art Deco dancer standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered bronze Art Deco dancer draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered bronze Art Deco dancer lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered bronze Art Deco dancer chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered wooden Norse dragon prow-head standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered wooden Norse dragon prow-head draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered wooden Norse dragon prow-head lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered wooden Norse dragon prow-head chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered sandstone temple bodhisattva standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered sandstone temple bodhisattva draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered sandstone temple bodhisattva lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a weathered sandstone temple bodhisattva chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated Carrara marble classical bust standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated Carrara marble classical bust draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated Carrara marble classical bust lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated Carrara marble classical bust chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated Japanese Jizo stone guardian standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated Japanese Jizo stone guardian draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated Japanese Jizo stone guardian lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated Japanese Jizo stone guardian chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated bronze Art Deco dancer standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated bronze Art Deco dancer draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated bronze Art Deco dancer lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated bronze Art Deco dancer chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated wooden Norse dragon prow-head standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated wooden Norse dragon prow-head draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated wooden Norse dragon prow-head lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated wooden Norse dragon prow-head chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated sandstone temple bodhisattva standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated sandstone temple bodhisattva draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated sandstone temple bodhisattva lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated sandstone temple bodhisattva chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Carrara marble classical bust standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Carrara marble classical bust draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Carrara marble classical bust lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Carrara marble classical bust chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Japanese Jizo stone guardian standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Japanese Jizo stone guardian draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Japanese Jizo stone guardian lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded Japanese Jizo stone guardian chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded bronze Art Deco dancer standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded bronze Art Deco dancer draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded bronze Art Deco dancer lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded bronze Art Deco dancer chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded wooden Norse dragon prow-head standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded wooden Norse dragon prow-head draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded wooden Norse dragon prow-head lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded wooden Norse dragon prow-head chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded sandstone temple bodhisattva standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded sandstone temple bodhisattva draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded sandstone temple bodhisattva lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a gilded sandstone temple bodhisattva chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered Carrara marble classical bust standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered Carrara marble classical bust draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered Carrara marble classical bust lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered Carrara marble classical bust chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered Japanese Jizo stone guardian standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered Japanese Jizo stone guardian draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered Japanese Jizo stone guardian lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered Japanese Jizo stone guardian chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered bronze Art Deco dancer standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered bronze Art Deco dancer draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered bronze Art Deco dancer lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered bronze Art Deco dancer chiseled with expressive drapery folds",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered wooden Norse dragon prow-head standing inside a quiet museum alcove",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered wooden Norse dragon prow-head draped in blooming ivy and moss",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a moss-covered wooden Norse dragon prow-head lit by dramatic chiaroscuro sidelight",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "feudal_japan",
+        "art_deco",
+        "ornate"
+      ]
+    }
+  ],
+  "PAPER_AND_ORIGAMI_CRAFT": [
+    {
+      "value": "a gold-flecked washi paper origami crane mobile backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked washi paper origami crane mobile suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked washi paper origami crane mobile resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked washi paper origami crane mobile showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked kirigami architectural pop-up backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked kirigami architectural pop-up suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked kirigami architectural pop-up resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked kirigami architectural pop-up showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked marbled Florentine bookbinding endpaper backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked marbled Florentine bookbinding endpaper suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked marbled Florentine bookbinding endpaper resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked marbled Florentine bookbinding endpaper showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked cut-paper silhouette diorama backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked cut-paper silhouette diorama suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked cut-paper silhouette diorama resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked cut-paper silhouette diorama showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked Japanese mizuhiki knotwork ornament backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked Japanese mizuhiki knotwork ornament suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked Japanese mizuhiki knotwork ornament resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a gold-flecked Japanese mizuhiki knotwork ornament showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate washi paper origami crane mobile backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate washi paper origami crane mobile suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate washi paper origami crane mobile resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate washi paper origami crane mobile showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate kirigami architectural pop-up backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate kirigami architectural pop-up suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate kirigami architectural pop-up resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate kirigami architectural pop-up showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate marbled Florentine bookbinding endpaper backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate marbled Florentine bookbinding endpaper suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate marbled Florentine bookbinding endpaper resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate marbled Florentine bookbinding endpaper showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate cut-paper silhouette diorama backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate cut-paper silhouette diorama suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate cut-paper silhouette diorama resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate cut-paper silhouette diorama showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate Japanese mizuhiki knotwork ornament backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate Japanese mizuhiki knotwork ornament suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate Japanese mizuhiki knotwork ornament resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate Japanese mizuhiki knotwork ornament showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent washi paper origami crane mobile backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent washi paper origami crane mobile suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent washi paper origami crane mobile resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent washi paper origami crane mobile showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent kirigami architectural pop-up backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent kirigami architectural pop-up suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent kirigami architectural pop-up resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent kirigami architectural pop-up showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent marbled Florentine bookbinding endpaper backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent marbled Florentine bookbinding endpaper suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent marbled Florentine bookbinding endpaper resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent marbled Florentine bookbinding endpaper showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent cut-paper silhouette diorama backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent cut-paper silhouette diorama suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent cut-paper silhouette diorama resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent cut-paper silhouette diorama showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent Japanese mizuhiki knotwork ornament backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent Japanese mizuhiki knotwork ornament suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent Japanese mizuhiki knotwork ornament resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a translucent Japanese mizuhiki knotwork ornament showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded washi paper origami crane mobile backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded washi paper origami crane mobile suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded washi paper origami crane mobile resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded washi paper origami crane mobile showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded kirigami architectural pop-up backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded kirigami architectural pop-up suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded kirigami architectural pop-up resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded kirigami architectural pop-up showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded marbled Florentine bookbinding endpaper backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded marbled Florentine bookbinding endpaper suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded marbled Florentine bookbinding endpaper resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded marbled Florentine bookbinding endpaper showing crisp folded geometric facets",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded cut-paper silhouette diorama backlit by warm golden lamp light",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded cut-paper silhouette diorama suspended on fine silk threads",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a hand-folded cut-paper silhouette diorama resting beside bamboo calligraphy brushes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "papercraft",
+        "whimsical",
+        "cozy"
+      ]
+    }
+  ],
+  "MASK_AND_HELM_ORNAMENT": [
+    {
+      "value": "a lacquered Venetian bauta masquerade mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Venetian bauta masquerade mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Venetian bauta masquerade mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Venetian bauta masquerade mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Japanese kitsune fox festival mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Japanese kitsune fox festival mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Japanese kitsune fox festival mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Japanese kitsune fox festival mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Mayan jade mosaic funerary mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Mayan jade mosaic funerary mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Mayan jade mosaic funerary mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Mayan jade mosaic funerary mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered steampunk brass-goggled respirator tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered steampunk brass-goggled respirator inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered steampunk brass-goggled respirator displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered steampunk brass-goggled respirator catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Norse ceremonial raven visor tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Norse ceremonial raven visor inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Norse ceremonial raven visor displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a lacquered Norse ceremonial raven visor catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Venetian bauta masquerade mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Venetian bauta masquerade mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Venetian bauta masquerade mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Venetian bauta masquerade mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Japanese kitsune fox festival mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Japanese kitsune fox festival mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Japanese kitsune fox festival mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Japanese kitsune fox festival mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Mayan jade mosaic funerary mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Mayan jade mosaic funerary mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Mayan jade mosaic funerary mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Mayan jade mosaic funerary mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded steampunk brass-goggled respirator tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded steampunk brass-goggled respirator inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded steampunk brass-goggled respirator displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded steampunk brass-goggled respirator catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Norse ceremonial raven visor tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Norse ceremonial raven visor inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Norse ceremonial raven visor displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a gilded Norse ceremonial raven visor catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Venetian bauta masquerade mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Venetian bauta masquerade mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Venetian bauta masquerade mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Venetian bauta masquerade mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Japanese kitsune fox festival mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Japanese kitsune fox festival mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Japanese kitsune fox festival mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Japanese kitsune fox festival mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Mayan jade mosaic funerary mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Mayan jade mosaic funerary mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Mayan jade mosaic funerary mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Mayan jade mosaic funerary mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered steampunk brass-goggled respirator tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered steampunk brass-goggled respirator inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered steampunk brass-goggled respirator displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered steampunk brass-goggled respirator catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Norse ceremonial raven visor tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Norse ceremonial raven visor inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Norse ceremonial raven visor displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a feathered Norse ceremonial raven visor catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Venetian bauta masquerade mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Venetian bauta masquerade mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Venetian bauta masquerade mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Venetian bauta masquerade mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Japanese kitsune fox festival mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Japanese kitsune fox festival mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Japanese kitsune fox festival mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Japanese kitsune fox festival mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Mayan jade mosaic funerary mask tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Mayan jade mosaic funerary mask inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Mayan jade mosaic funerary mask displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain Mayan jade mosaic funerary mask catching soft candlelit reflections",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain steampunk brass-goggled respirator tied with braided crimson silk ribbons",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain steampunk brass-goggled respirator inlaid with mother-of-pearl and gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    },
+    {
+      "value": "a porcelain steampunk brass-goggled respirator displayed on a velvet collector's stand",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "feudal_japan",
+        "mediterranean",
+        "steampunk"
+      ]
+    }
+  ],
+  "EXPEDITION_AND_CAMP_GEAR": [
+    {
+      "value": "a canvas-and-leather explorer's rucksack and bedroll set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather explorer's rucksack and bedroll resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather explorer's rucksack and bedroll illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather explorer's rucksack and bedroll ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather portable brass camp stove and kettle set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather portable brass camp stove and kettle resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather portable brass camp stove and kettle illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather portable brass camp stove and kettle ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather leather-bound field sketching kit set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather leather-bound field sketching kit resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather leather-bound field sketching kit illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather leather-bound field sketching kit ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather wooden snowshoes and ice axe set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather wooden snowshoes and ice axe resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather wooden snowshoes and ice axe illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather wooden snowshoes and ice axe ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather collapsible canvas camp stool set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather collapsible canvas camp stool resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather collapsible canvas camp stool illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a canvas-and-leather collapsible canvas camp stool ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled explorer's rucksack and bedroll set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled explorer's rucksack and bedroll resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled explorer's rucksack and bedroll illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled explorer's rucksack and bedroll ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled portable brass camp stove and kettle set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled portable brass camp stove and kettle resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled portable brass camp stove and kettle illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled portable brass camp stove and kettle ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled leather-bound field sketching kit set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled leather-bound field sketching kit resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled leather-bound field sketching kit illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled leather-bound field sketching kit ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled wooden snowshoes and ice axe set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled wooden snowshoes and ice axe resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled wooden snowshoes and ice axe illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled wooden snowshoes and ice axe ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled collapsible canvas camp stool set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled collapsible canvas camp stool resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled collapsible canvas camp stool illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a brass-buckled collapsible canvas camp stool ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn explorer's rucksack and bedroll set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn explorer's rucksack and bedroll resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn explorer's rucksack and bedroll illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn explorer's rucksack and bedroll ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn portable brass camp stove and kettle set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn portable brass camp stove and kettle resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn portable brass camp stove and kettle illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn portable brass camp stove and kettle ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn leather-bound field sketching kit set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn leather-bound field sketching kit resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn leather-bound field sketching kit illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn leather-bound field sketching kit ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn wooden snowshoes and ice axe set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn wooden snowshoes and ice axe resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn wooden snowshoes and ice axe illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn wooden snowshoes and ice axe ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn collapsible canvas camp stool set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn collapsible canvas camp stool resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn collapsible canvas camp stool illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a weather-worn collapsible canvas camp stool ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed explorer's rucksack and bedroll set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed explorer's rucksack and bedroll resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed explorer's rucksack and bedroll illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed explorer's rucksack and bedroll ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed portable brass camp stove and kettle set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed portable brass camp stove and kettle resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed portable brass camp stove and kettle illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed portable brass camp stove and kettle ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed leather-bound field sketching kit set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed leather-bound field sketching kit resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed leather-bound field sketching kit illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed leather-bound field sketching kit ready for a dawn mountain ascent",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed wooden snowshoes and ice axe set beside a crackling pinewood campfire",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed wooden snowshoes and ice axe resting on a mossy granite boulder",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    },
+    {
+      "value": "a neatly packed wooden snowshoes and ice axe illuminated by a warm storm lantern",
+      "weight": 1.18,
+      "tags": [
+        "nature",
+        "cozy",
+        "retro",
+        "alpine"
+      ]
+    }
   ]
 }
