@@ -49,12 +49,12 @@ jobs:
             ext: ""
             use_cross: true
           - name: macOS Apple Silicon (aarch64)
-            os: macos-latest
+            os: macos-15
             target: aarch64-apple-darwin
             ext: ""
             use_cross: false
           - name: macOS Intel (x86_64)
-            os: macos-13
+            os: macos-15
             target: x86_64-apple-darwin
             ext: ""
             use_cross: false
@@ -89,7 +89,7 @@ jobs:
         uses: taiki-e/install-action@cross
 
       - name: Run Rust Tests
-        if: ${{ !matrix.use_cross }}
+        if: ${{ !matrix.use_cross && matrix.target != 'x86_64-apple-darwin' }}
         run: cargo test --release --features arc-str
 
       - name: Build Release Binary (native)
