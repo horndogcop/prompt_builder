@@ -172255,12 +172255,6 @@
       "pixel"
     ],
     "rule_overrides": {
-      "CURATED_ARTIFACT_ITEM": [
-        {
-          "pattern": "<CURATED_ARTIFACT_ITEM>",
-          "weight": 1.0
-        }
-      ],
       "PROMPT_LONG": [
         {
           "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
@@ -172283,12 +172277,6 @@
       "pixel"
     ],
     "rule_overrides": {
-      "CURATED_ARTIFACT_ITEM": [
-        {
-          "pattern": "<CURATED_ARTIFACT_ITEM>",
-          "weight": 1.0
-        }
-      ],
       "PROMPT_LONG": [
         {
           "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
@@ -172310,12 +172298,6 @@
       "pixel"
     ],
     "rule_overrides": {
-      "CURATED_ARTIFACT_ITEM": [
-        {
-          "pattern": "<CURATED_ARTIFACT_ITEM>",
-          "weight": 1.0
-        }
-      ],
       "PROMPT_LONG": [
         {
           "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
@@ -172338,12 +172320,6 @@
       "pixel"
     ],
     "rule_overrides": {
-      "CURATED_ARTIFACT_ITEM": [
-        {
-          "pattern": "<CURATED_ARTIFACT_ITEM>",
-          "weight": 1.0
-        }
-      ],
       "PROMPT_LONG": [
         {
           "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
@@ -172365,12 +172341,6 @@
       "pixel"
     ],
     "rule_overrides": {
-      "CURATED_ARTIFACT_ITEM": [
-        {
-          "pattern": "<CURATED_ARTIFACT_ITEM>",
-          "weight": 1.0
-        }
-      ],
       "PROMPT_LONG": [
         {
           "pattern": "<ARTIFACT_DISCOVERY_STORY> <EMBEDDED_TYPOGRAPHY_CALLOUT.cap>.",
