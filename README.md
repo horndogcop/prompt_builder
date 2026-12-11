@@ -1,5 +1,7 @@
 # PromptGen
 
+> This code was **100% vibeslopped** by Gemini.
+
 **A fast, creative image prompt builder and interactive terminal playground.**
 
 PromptGen generates detailed, natural-language prompts for AI image models (Midjourney, Flux, Stable Diffusion, DALL-E) by combining recursive sentence grammars, **20,365+ descriptive phrases** across **297+ categories**, and **9,856+ curated themes**.
