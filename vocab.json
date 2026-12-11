@@ -229250,6 +229250,150 @@
         "arctic",
         "sky"
       ]
+    },
+    {
+      "value": "cool silver-blue moonlight filtering through high Gothic tracery",
+      "weight": 1.18,
+      "tags": [
+        "gothic",
+        "dark",
+        "moody"
+      ]
+    },
+    {
+      "value": "neon magenta and electric cyan reflections shimmering across rain-slicked asphalt",
+      "weight": 1.18,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "noir"
+      ]
+    },
+    {
+      "value": "warm flickering beeswax candlelight casting soft amber halos",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "medieval",
+        "witchcraft"
+      ]
+    },
+    {
+      "value": "dramatic chiaroscuro spotlighting cutting across deep velvet shadows",
+      "weight": 1.18,
+      "tags": [
+        "noir",
+        "cinematic",
+        "painterly"
+      ]
+    },
+    {
+      "value": "soft diffused overcast skylight wrapping pastel surfaces in gentle glow",
+      "weight": 1.18,
+      "tags": [
+        "pastel",
+        "botanical",
+        "analog_photo"
+      ]
+    },
+    {
+      "value": "bioluminescent turquoise and emerald glow radiating from underwater flora",
+      "weight": 1.18,
+      "tags": [
+        "biopunk",
+        "underwater",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "crisp alpine dawn alpenglow turning snowy peaks rose-gold",
+      "weight": 1.18,
+      "tags": [
+        "alpine",
+        "arctic",
+        "nature"
+      ]
+    },
+    {
+      "value": "warm tungsten lamp-glow spilling from cozy shopfront windows onto cobblestones",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "retro",
+        "noir"
+      ]
+    },
+    {
+      "value": "hazy crimson and burnt-amber sunset rays slanting through desert dust",
+      "weight": 1.18,
+      "tags": [
+        "desert",
+        "western",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "ethereal prismatic rainbow caustics refracting through crystal glass",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "ornate",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "stark high-contrast silver-gelatin side lighting etching crisp textures",
+      "weight": 1.18,
+      "tags": [
+        "noir",
+        "analog_photo",
+        "photo"
+      ]
+    },
+    {
+      "value": "soft lantern-lit paper screen glow diffusing warm ochre shadows",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "cozy",
+        "traditional"
+      ]
+    },
+    {
+      "value": "iridescent aurora borealis curtains illuminating snow-covered pines in emerald",
+      "weight": 1.18,
+      "tags": [
+        "arctic",
+        "norse",
+        "sky"
+      ]
+    },
+    {
+      "value": "amber forge-fire embers glowing against soot-darkened ironwork",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "dappled emerald canopy sunlight filtering through ancient forest leaves",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "nature",
+        "pastoral"
+      ]
+    },
+    {
+      "value": "retro 1980s grid-horizon sunset glow in magenta, violet, and tangerine",
+      "weight": 1.18,
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon"
+      ]
     }
   ],
   "CAMERA_OPTICAL_FINISH": [
@@ -241171,6 +241315,75 @@
         "mediterranean",
         "pastoral"
       ]
+    },
+    {
+      "value": "a hand-painted wooden tavern sign swinging from wrought-iron brackets",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "cozy",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a gilded Art Deco brass theatre marquee lit with warm incandescent bulbs",
+      "weight": 1.18,
+      "tags": [
+        "art_deco",
+        "retro",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weathered Victorian apothecary glass jar label inked in copperplate script",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "witchcraft",
+        "retro"
+      ]
+    },
+    {
+      "value": "a vertical indigo-dyed noren fabric shop curtain stenciled with white kanji",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a holographic street-level cybernetic billboard flickering in rain",
+      "weight": 1.18,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "scifi"
+      ]
+    },
+    {
+      "value": "an embossed gold-leaf spine of a leather-bound antiquarian folio",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a retro 1950s porcelain enamel diner sign mounted on chrome",
+      "weight": 1.18,
+      "tags": [
+        "retro",
+        "culinary"
+      ]
+    },
+    {
+      "value": "a carved limestone Roman triumphal arch inscription weathered by centuries",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "mediterranean"
+      ]
     }
   ],
   "IMAGE_TEXT_PHRASE": [
@@ -241251,6 +241464,78 @@
         "cyberpunk",
         "culinary",
         "neon"
+      ]
+    },
+    {
+      "value": "CURIOSITIES & RELICS",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "cozy",
+        "retro"
+      ]
+    },
+    {
+      "value": "MIDNIGHT RAMEN",
+      "weight": 1.18,
+      "tags": [
+        "cyberpunk",
+        "feudal_japan",
+        "culinary"
+      ]
+    },
+    {
+      "value": "AD ASTRA PER ASPERA",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "ancient"
+      ]
+    },
+    {
+      "value": "THE ASTRONOMER'S TAVERN",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "cozy",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "APOTHECARY & BOTANICALS",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "LAST STOP BEFORE ORBIT",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "retro"
+      ]
+    },
+    {
+      "value": "NOCTURNE JAZZ CLUB",
+      "weight": 1.18,
+      "tags": [
+        "noir",
+        "art_deco",
+        "retro"
+      ]
+    },
+    {
+      "value": "TEA HOUSE OF THE FLOATING WORLD",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "cozy"
       ]
     }
   ],
@@ -256758,6 +257043,96 @@
         "underwater",
         "pastel"
       ]
+    },
+    {
+      "value": "holographic wireframe star-charts orbiting above a glass console",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "translucent violet spectral wisps curling from an open grimoire",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "crackling arcs of cobalt Tesla coil lightning between brass spheres",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "scifi",
+        "industrial"
+      ]
+    },
+    {
+      "value": "floating origami cranes trailing trails of warm golden stardust",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "whimsical",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "bioluminescent spore clouds drifting upward in slow spirals",
+      "weight": 1.18,
+      "tags": [
+        "biopunk",
+        "botanical",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "shimmering volumetric data-streams cascading like emerald rain",
+      "weight": 1.18,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "scifi"
+      ]
+    },
+    {
+      "value": "swirling celestial astrolabe rings of liquid gold suspended in midair",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "ornate",
+        "ancient"
+      ]
+    },
+    {
+      "value": "frost crystals rapidly feathering across stone in shimmering blue light",
+      "weight": 1.18,
+      "tags": [
+        "arctic",
+        "fantasy",
+        "norse"
+      ]
+    },
+    {
+      "value": "anti-gravity droplets of glowing amber tea floating above a porcelain cup",
+      "weight": 1.18,
+      "tags": [
+        "whimsical",
+        "surreal",
+        "scifi"
+      ]
+    },
+    {
+      "value": "runic Norse knotwork igniting in molten silver along an ancient blade",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "medieval",
+        "fantasy"
+      ]
     }
   ],
   "SEASONAL_FESTIVAL_DETAIL": [
@@ -256831,6 +257206,78 @@
         "pastoral",
         "culinary",
         "cozy"
+      ]
+    },
+    {
+      "value": "blossoming sakura branches framing outdoor wooden tea stalls in spring",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "botanical",
+        "pastel"
+      ]
+    },
+    {
+      "value": "carved glowing jack-o'-lanterns lining mossy stone steps on Samhain night",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "gilded Venetian carnival masks and crimson velvet banners above a canal",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "ornate",
+        "retro"
+      ]
+    },
+    {
+      "value": "midwinter evergreen garlands, brass bells, and candlelit market stalls in snow",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "arctic",
+        "medieval"
+      ]
+    },
+    {
+      "value": "marigold petal carpets and painted calavera lanterns glowing at twilight",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "midsummer floral maypole ribbons fluttering over a sunlit village green",
+      "weight": 1.18,
+      "tags": [
+        "pastoral",
+        "whimsical",
+        "botanical"
+      ]
+    },
+    {
+      "value": "crimson silk lion-dance drums and firecracker sparks illuminating a night street",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "autumn harvest cider barrels, golden wheat sheaves, and copper kettles",
+      "weight": 1.18,
+      "tags": [
+        "pastoral",
+        "cozy",
+        "culinary"
       ]
     }
   ],
@@ -269606,6 +270053,337 @@
         "fantasy",
         "witchcraft",
         "ornate"
+      ]
+    }
+  ],
+  "MYTHICAL_BEAST_AND_FAMILIAR": [
+    {
+      "value": "a nine-tailed silver-furred kitsune spirit with glowing amber eyes",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "an ancient moss-backed forest tortoise carrying a miniature stone lantern",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "botanical",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a clockwork brass-and-porcelain owl perched atop a stack of leather tomes",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a diminutive iridescent jade dragon curled around a steaming porcelain teapot",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "fantasy",
+        "whimsical"
+      ]
+    },
+    {
+      "value": "a snowy white barn owl wearing a tiny brass astrolabe charm",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "arctic",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a bioluminescent deep-sea manta ray gliding silently through starry mist",
+      "weight": 1.18,
+      "tags": [
+        "biopunk",
+        "underwater",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a winged golden-maned griffin resting beside carved marble columns",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "medieval",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a spectral three-eyed raven perched on a wrought-iron cemetery gate",
+      "weight": 1.18,
+      "tags": [
+        "gothic",
+        "witchcraft",
+        "dark"
+      ]
+    },
+    {
+      "value": "a miniature phoenix with embers trailing from its crimson-and-gold plumage",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "ornate",
+        "volcanic"
+      ]
+    },
+    {
+      "value": "a cybernetic holographic koi fish swimming through rain-filled neon air",
+      "weight": 1.18,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a gentle moss-antlered woodland spirit stag standing in morning fog",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "nature",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a brass-collared mechanical hound with glowing sapphire optical lenses",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "scifi",
+        "retro"
+      ]
+    }
+  ],
+  "TIMEPIECE_AND_NAVIGATION_GEAR": [
+    {
+      "value": "an intricate eighteenth-century brass armillary sphere mounted on walnut",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "a salt-weathered marine chronometer gimbaled inside a mahogany box",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "retro",
+        "traditional"
+      ]
+    },
+    {
+      "value": "an illuminated vellum portolan sea chart covered in crimson rhumb lines",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a skeletonized gold pocket watch revealing ruby jewels and balance wheel",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a blown-glass hourglass filled with shimmering cobalt-blue stardust",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "fantasy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a holographic 3D star-sector navigation projector humming over a cockpit",
+      "weight": 1.18,
+      "tags": [
+        "space",
+        "scifi",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an engraved silver pocket compass paired with a folding brass telescope",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "nature"
+      ]
+    },
+    {
+      "value": "a monumental astronomical clock dial painted with gilded zodiac constellations",
+      "weight": 1.18,
+      "tags": [
+        "medieval",
+        "gothic",
+        "ornate"
+      ]
+    }
+  ],
+  "TABLETOP_GAME_AND_PUZZLE": [
+    {
+      "value": "a hand-carved ivory-and-ebony Staunton chess set mid-gambit on inlaid walnut",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "traditional",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a spread of gold-foiled Marseille tarot cards beside beeswax candles",
+      "weight": 1.18,
+      "tags": [
+        "witchcraft",
+        "gothic",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a thick kaya-wood Japanese Go board with slate and clamshell stones",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "cozy"
+      ]
+    },
+    {
+      "value": "an intricate Japanese Yosegi inlaid wooden puzzle box half-opened",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a vintage 1920s bone-and-bamboo mahjong set arranged on green baize",
+      "weight": 1.18,
+      "tags": [
+        "art_deco",
+        "retro",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a polyhedral set of translucent amethyst-and-gold RPG dice beside a parchment map",
+      "weight": 1.18,
+      "tags": [
+        "fantasy",
+        "cozy",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a brass mechanical cipher cylinder engraved with rotating alchemical glyphs",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "witchcraft",
+        "ornate"
+      ]
+    },
+    {
+      "value": "a holographic 3D strategy tabletop board glowing inside a starship lounge",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cyberpunk"
+      ]
+    }
+  ],
+  "ARCHITECTURAL_MATERIAL_AND_CRAFT": [
+    {
+      "value": "hand-cut cobalt and emerald Moroccan zellij geometric mosaic tilework",
+      "weight": 1.18,
+      "tags": [
+        "mediterranean",
+        "ornate",
+        "traditional"
+      ]
+    },
+    {
+      "value": "charred Japanese yakisugi cedar siding paired with translucent washi shoji screens",
+      "weight": 1.18,
+      "tags": [
+        "feudal_japan",
+        "traditional",
+        "minimalist"
+      ]
+    },
+    {
+      "value": "fluted limestone Corinthian columns inlaid with weathered gold leaf",
+      "weight": 1.18,
+      "tags": [
+        "ancient",
+        "mediterranean",
+        "ornate"
+      ]
+    },
+    {
+      "value": "riveted verdigris-patinated copper panels framed by wrought-iron girders",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "industrial",
+        "retro"
+      ]
+    },
+    {
+      "value": "jewel-toned Tiffany stained-glass floral tracery catching afternoon sun",
+      "weight": 1.18,
+      "tags": [
+        "art_nouveau",
+        "ornate",
+        "cozy"
+      ]
+    },
+    {
+      "value": "board-formed raw architectural concrete accented with warm walnut louvers",
+      "weight": 1.18,
+      "tags": [
+        "modern",
+        "minimalist",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "hand-carved Norse stave-church dragon-head timber joinery",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "medieval",
+        "traditional"
+      ]
+    },
+    {
+      "value": "iridescent dichroic glass facade panels reflecting neon city lights",
+      "weight": 1.18,
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "modern"
       ]
     }
   ]
