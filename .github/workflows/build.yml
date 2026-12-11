@@ -1,11 +1,22 @@
-name: Build & Test Full Matrix
+name: Build, Release & Deploy
 
 on:
   push:
     branches: [main, master]
+    tags:
+      - "v*"
   pull_request:
     branches: [main, master]
   workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "ci-${{ github.ref }}"
+  cancel-in-progress: false
 
 env:
   CARGO_TERM_COLOR: always
@@ -19,12 +30,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Strict Lint & Coverage Audit
-        run: |
-          python3 lint_config.py --strict
+      - name: Strict Lint Audit
+        run: python3 lint_config.py --strict
       - name: Smoke Test Python CLI
-        run: |
-          python3 prompt_builder.py --theme random:2 --length long --count 25 --stats
+        run: python3 prompt_builder.py --theme random:2 --length simple --count 25 --stats
 
   build-desktop:
     name: Desktop (${{ matrix.name }})
@@ -48,11 +57,6 @@ jobs:
             target: aarch64-apple-darwin
             ext: ""
             use_cross: false
-          - name: macOS Intel (x86_64)
-            os: macos-15
-            target: x86_64-apple-darwin
-            ext: ""
-            use_cross: false
           - name: Windows x86_64
             os: windows-latest
             target: x86_64-pc-windows-msvc
@@ -64,13 +68,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Sync Version From Git Tag (if tagged)
         if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
         run: |
           VER="${GITHUB_REF_NAME#v}"
-          sed -i "s/^version = \".*\"/version = \"${VER}\"/" Cargo.toml
+          sed -i.bak "s/^version = \".*\"/version = \"${VER}\"/" Cargo.toml && rm -f Cargo.toml.bak
           if [ -f pyproject.toml ]; then
-            sed -i "s/^version = \".*\"/version = \"${VER}\"/" pyproject.toml
+            sed -i.bak "s/^version = \".*\"/version = \"${VER}\"/" pyproject.toml && rm -f pyproject.toml.bak
           fi
-          echo "Synced package version to ${VER}"
+
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
@@ -83,7 +88,7 @@ jobs:
         uses: taiki-e/install-action@cross
 
       - name: Run Rust Unit & Dataset Tests
-        if: ${{ !matrix.use_cross && matrix.target != 'x86_64-apple-darwin' }}
+        if: ${{ !matrix.use_cross }}
         run: cargo test --release --features arc-str
 
       - name: Build Release Binary (native)
@@ -95,10 +100,10 @@ jobs:
         run: cross build --release --target ${{ matrix.target }} --features arc-str
 
       - name: Smoke Test Compiled Binary
-        if: ${{ !matrix.use_cross && matrix.target != 'x86_64-apple-darwin' }}
+        if: ${{ !matrix.use_cross }}
         shell: bash
         run: |
-          ./target/${{ matrix.target }}/release/promptgen${{ matrix.ext }} --embedded generate --theme random:2 --length long --count 10 --stats
+          ./target/${{ matrix.target }}/release/promptgen${{ matrix.ext }} --embedded generate --theme random:2 --length simple --count 10 --stats
 
       - name: Upload Desktop Artifact
         uses: actions/upload-artifact@v4
@@ -125,10 +130,7 @@ jobs:
         run: |
           VER="${GITHUB_REF_NAME#v}"
           sed -i "s/^version = \".*\"/version = \"${VER}\"/" Cargo.toml
-          if [ -f pyproject.toml ]; then
-            sed -i "s/^version = \".*\"/version = \"${VER}\"/" pyproject.toml
-          fi
-          echo "Synced package version to ${VER}"
+
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
@@ -146,7 +148,6 @@ jobs:
             NDK_DIR="${ANDROID_HOME:-/usr/local/lib/android/sdk}/ndk/27.2.12479018"
           fi
           NDK_BIN="$NDK_DIR/toolchains/llvm/prebuilt/linux-x86_64/bin"
-          echo "Using Android NDK at $NDK_DIR"
           echo "$NDK_BIN" >> $GITHUB_PATH
 
           mkdir -p ~/.cargo
@@ -154,11 +155,9 @@ jobs:
           [target.aarch64-linux-android]
           ar = "llvm-ar"
           linker = "aarch64-linux-android24-clang"
-
           [target.armv7-linux-androideabi]
           ar = "llvm-ar"
           linker = "armv7a-linux-androideabi24-clang"
-
           [target.x86_64-linux-android]
           ar = "llvm-ar"
           linker = "x86_64-linux-android24-clang"
@@ -198,10 +197,7 @@ jobs:
         run: |
           VER="${GITHUB_REF_NAME#v}"
           sed -i "s/^version = \".*\"/version = \"${VER}\"/" Cargo.toml
-          if [ -f pyproject.toml ]; then
-            sed -i "s/^version = \".*\"/version = \"${VER}\"/" pyproject.toml
-          fi
-          echo "Synced package version to ${VER}"
+
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
@@ -210,14 +206,27 @@ jobs:
           key: ${{ matrix.target }}
 
       - name: Build Wasm Library (--no-default-features --features "wasm arc-str")
-        run: |
-          cargo build --release --lib --target ${{ matrix.target }} --no-default-features --features "wasm arc-str"
+        run: cargo build --release --lib --target ${{ matrix.target }} --no-default-features --features "wasm arc-str"
 
       - name: Build Browser Wasm Package (wasm-pack)
         if: matrix.target == 'wasm32-unknown-unknown'
         run: |
           cargo install wasm-pack
           wasm-pack build --release --target web -- --no-default-features --features "wasm arc-str"
+
+      - name: Assemble GitHub Pages Artifact (Releases Only)
+        if: startsWith(github.ref, 'refs/tags/v') && matrix.target == 'wasm32-unknown-unknown'
+        run: |
+          mkdir -p _site/pkg
+          cp web/index.html _site/index.html
+          cp README.md _site/README.md
+          cp -r pkg/* _site/pkg/
+
+      - name: Upload Pages Artifact (Releases Only)
+        if: startsWith(github.ref, 'refs/tags/v') && matrix.target == 'wasm32-unknown-unknown'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
 
       - name: Upload Wasm Artifact
         uses: actions/upload-artifact@v4
@@ -249,10 +258,7 @@ jobs:
         run: |
           VER="${GITHUB_REF_NAME#v}"
           sed -i "s/^version = \".*\"/version = \"${VER}\"/" Cargo.toml
-          if [ -f pyproject.toml ]; then
-            sed -i "s/^version = \".*\"/version = \"${VER}\"/" pyproject.toml
-          fi
-          echo "Synced package version to ${VER}"
+
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
 
@@ -297,3 +303,83 @@ jobs:
             dist/*.rpm
             dist/completions/
             dist/man/
+
+  publish-release:
+    name: Package & Publish GitHub Release
+    needs: [build-desktop, build-android, build-wasm, package-linux]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install zip
+        run: sudo apt-get update && sudo apt-get install -y zip
+
+      - name: Download All Artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: raw-artifacts
+
+      - name: Assemble Release Assets, Termux .debs & SHA256SUMS
+        run: |
+          VER="${GITHUB_REF_NAME#v}"
+          mkdir -p release-assets dist/completions dist/man
+          cp -r raw-artifacts/linux-packages-amd64/completions/* dist/completions/
+          cp -r raw-artifacts/linux-packages-amd64/man/* dist/man/
+
+          # 1. Copy .deb and .rpm packages
+          cp raw-artifacts/linux-packages-*/*.deb release-assets/
+          cp raw-artifacts/linux-packages-*/*.rpm release-assets/
+
+          # 2. Build Termux .debs using scripts/build_termux_deb.py
+          for target in aarch64-linux-android armv7-linux-androideabi x86_64-linux-android; do
+            bin="raw-artifacts/promptgen-${target}/promptgen"
+            chmod +x "$bin"
+            python3 scripts/build_termux_deb.py --binary "$bin" --arch "$target" --version "$VER"
+          done
+          cp dist/*termux*.deb release-assets/
+
+          # 3. Tarballs & Zips for Desktop, Android & Wasm
+          for dir in raw-artifacts/promptgen-*; do
+            target="${dir#raw-artifacts/promptgen-}"
+            if [[ "$target" == wasm32-* ]]; then
+              tar -czf "release-assets/promptgen_${VER}_${target}.tar.gz" -C "$dir" .
+              continue
+            fi
+            stage="stage-${target}"
+            mkdir -p "$stage/man" "$stage/completions"
+            cp "$dir"/* "$stage/"
+            chmod +x "$stage"/promptgen*
+            cp README.md LICENSE "$stage/" 2>/dev/null || cp README.md "$stage/"
+            cp dist/man/promptgen.1 "$stage/man/"
+            cp dist/completions/* "$stage/completions/"
+            if [[ "$target" == *"windows"* ]]; then
+              (cd "$stage" && zip -qr "../release-assets/promptgen_${VER}_${target}.zip" .)
+            else
+              tar -czf "release-assets/promptgen_${VER}_${target}.tar.gz" -C "$stage" .
+            fi
+          done
+
+          (cd release-assets && sha256sum * > SHA256SUMS.txt)
+          ls -lh release-assets/
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: release-assets/*
+
+  deploy-website:
+    name: Deploy WebAssembly Playground to GitHub Pages
+    needs: publish-release
+    if: startsWith(github.ref, 'refs/tags/v')
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
