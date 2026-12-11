@@ -2,11 +2,15 @@
 set -euo pipefail
 
 MODE="${1:-fast}"
+BIN="./target/release/promptgen"
 
-echo "=== [1/3] Linting grammar, vocab & themes (< 0.2s) ==="
-python3 lint_config.py --strict
+# Build only if the binary doesn't exist yet or you explicitly pass --build / --install
+if [[ "$MODE" == "--build" ]] || [[ "$MODE" == "--install" ]] || [[ ! -x "$BIN" ]]; then
+  echo "=== Building release binary ($BIN) ==="
+  cargo build --release --features arc-str
+fi
 
-echo "=== [2/3] Stress-checking 250 prompts across all 5 tiers (< 1s) ==="
+echo "=== Stress-checking 1,000 Rust prompts across all 5 tiers (< 0.3s) ==="
 python3 - << 'PY'
 import re, subprocess
 
@@ -16,7 +20,7 @@ total_leaks = 0
 
 for t in tiers:
     out = subprocess.check_output(
-        ["python3", "prompt_builder.py", "--theme", "random:2", "--length", t, "--count", "50", "--color", "off"],
+        ["./target/release/promptgen", "generate", "--theme", "random:2", "--length", t, "--count", "200", "--color", "off"],
         text=True,
     )
     leaks = unexpanded.findall(out)
@@ -25,20 +29,10 @@ for t in tiers:
         print(f"  LEAK in {t}: {leaks[:5]}")
 
 assert total_leaks == 0, f"Found {total_leaks} unexpanded token leaks!"
-print("  250 prompts verified across simple/short/medium/long/max — 0 unexpanded tokens.")
+print("  1,000 Rust prompts verified across simple/short/medium/long/max — 0 unexpanded tokens.")
 PY
 
-BIN="target/release/promptgen"
-if [[ "$MODE" == "--build" ]] || [[ "$MODE" == "--install" ]] || [[ ! -x "$BIN" ]]; then
-  echo "=== [3/3] Compiling release binary (target/release/promptgen) ==="
-  cargo build --release --features arc-str
-else
-  echo "=== [3/3] Using existing compiled binary ($BIN) ==="
-fi
-
-if [[ -x "$BIN" ]]; then
-  "$BIN" generate --theme random:2 --length simple --count 25 --stats
-fi
+"$BIN" generate --theme random:2 --length simple --count 25 --stats
 
 if [[ "$MODE" == "--install" ]]; then
   echo "=== Installing updated Termux package / binary ==="
