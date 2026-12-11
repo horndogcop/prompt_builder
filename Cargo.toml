@@ -1,6 +1,7 @@
 [package]
 name = "promptgen"
 version = "0.4.0"
+description = "Fast grammar-based natural-language image prompt generator and interactive TUI"
 edition = "2021"
 license = "Unlicense"
 build = "build.rs"
