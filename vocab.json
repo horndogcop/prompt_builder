@@ -270386,5 +270386,7525 @@
         "modern"
       ]
     }
+  ],
+  "MARITIME_SAILING_VESSEL": [
+    {
+      "value": "a weather-beaten three-masted galleon cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten three-masted galleon anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten three-masted galleon rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten three-masted galleon gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten clinker-built Viking longship cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten clinker-built Viking longship anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten clinker-built Viking longship rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten clinker-built Viking longship gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten Chinese junk with battened red sails cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten Chinese junk with battened red sails anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten Chinese junk with battened red sails rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten Chinese junk with battened red sails gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten Venetian ceremonial galley cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten Venetian ceremonial galley anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten Venetian ceremonial galley rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten Venetian ceremonial galley gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten clipper schooner cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten clipper schooner anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten clipper schooner rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a weather-beaten clipper schooner gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded three-masted galleon cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded three-masted galleon anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded three-masted galleon rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded three-masted galleon gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded clinker-built Viking longship cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded clinker-built Viking longship anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded clinker-built Viking longship rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded clinker-built Viking longship gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded Chinese junk with battened red sails cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded Chinese junk with battened red sails anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded Chinese junk with battened red sails rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded Chinese junk with battened red sails gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded Venetian ceremonial galley cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded Venetian ceremonial galley anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded Venetian ceremonial galley rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded Venetian ceremonial galley gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded clipper schooner cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded clipper schooner anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded clipper schooner rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gilded clipper schooner gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked three-masted galleon cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked three-masted galleon anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked three-masted galleon rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked three-masted galleon gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked clinker-built Viking longship cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked clinker-built Viking longship anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked clinker-built Viking longship rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked clinker-built Viking longship gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked Chinese junk with battened red sails cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked Chinese junk with battened red sails anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked Chinese junk with battened red sails rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked Chinese junk with battened red sails gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked Venetian ceremonial galley cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked Venetian ceremonial galley anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked Venetian ceremonial galley rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked Venetian ceremonial galley gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked clipper schooner cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked clipper schooner anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked clipper schooner rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a tar-caulked clipper schooner gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung three-masted galleon cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung three-masted galleon anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung three-masted galleon rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung three-masted galleon gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung clinker-built Viking longship cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung clinker-built Viking longship anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung clinker-built Viking longship rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung clinker-built Viking longship gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung Chinese junk with battened red sails cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung Chinese junk with battened red sails anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung Chinese junk with battened red sails rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung Chinese junk with battened red sails gliding past volcanic sea stacks",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung Venetian ceremonial galley cutting through silver fjord mist",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung Venetian ceremonial galley anchored in a turquoise coral cove",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a lantern-hung Venetian ceremonial galley rigged with billowing linen canvas",
+      "weight": 1.18,
+      "tags": [
+        "norse",
+        "traditional",
+        "medieval",
+        "cinematic"
+      ]
+    }
+  ],
+  "AIRSHIP_AND_SKY_CRAFT": [
+    {
+      "value": "a riveted brass-and-mahogany zeppelin dirigible moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany zeppelin dirigible banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany zeppelin dirigible trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany zeppelin dirigible hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany ornithopter glider moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany ornithopter glider banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany ornithopter glider trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany ornithopter glider hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany hot-air observation balloon moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany hot-air observation balloon banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany hot-air observation balloon trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany hot-air observation balloon hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany aerial catamaran moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany aerial catamaran banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany aerial catamaran trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany aerial catamaran hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany gyrocopter skiff moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany gyrocopter skiff banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany gyrocopter skiff trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a riveted brass-and-mahogany gyrocopter skiff hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied zeppelin dirigible moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied zeppelin dirigible banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied zeppelin dirigible trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied zeppelin dirigible hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied ornithopter glider moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied ornithopter glider banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied ornithopter glider trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied ornithopter glider hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied hot-air observation balloon moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied hot-air observation balloon banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied hot-air observation balloon trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied hot-air observation balloon hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied aerial catamaran moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied aerial catamaran banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied aerial catamaran trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied aerial catamaran hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied gyrocopter skiff moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied gyrocopter skiff banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied gyrocopter skiff trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a silk-canopied gyrocopter skiff hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail zeppelin dirigible moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail zeppelin dirigible banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail zeppelin dirigible trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail zeppelin dirigible hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail ornithopter glider moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail ornithopter glider banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail ornithopter glider trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail ornithopter glider hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail hot-air observation balloon moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail hot-air observation balloon banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail hot-air observation balloon trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail hot-air observation balloon hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail aerial catamaran moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail aerial catamaran banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail aerial catamaran trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail aerial catamaran hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail gyrocopter skiff moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail gyrocopter skiff banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail gyrocopter skiff trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a solar-sail gyrocopter skiff hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming zeppelin dirigible moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming zeppelin dirigible banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming zeppelin dirigible trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming zeppelin dirigible hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming ornithopter glider moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming ornithopter glider banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming ornithopter glider trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming ornithopter glider hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming hot-air observation balloon moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming hot-air observation balloon banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming hot-air observation balloon trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming hot-air observation balloon hovering above misty mountain peaks",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming aerial catamaran moored to a copper sky-dock",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming aerial catamaran banking through golden cumulonimbus clouds",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    },
+    {
+      "value": "a cloud-skimming aerial catamaran trailing ribbons of white steam",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "sky",
+        "retro",
+        "fantasy"
+      ]
+    }
+  ],
+  "RAILWAY_AND_LOCOMOTIVE": [
+    {
+      "value": "a gleaming emerald-and-brass 4-6-2 Pacific steam locomotive crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass 4-6-2 Pacific steam locomotive idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass 4-6-2 Pacific steam locomotive climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass 4-6-2 Pacific steam locomotive streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass Orient Express observation carriage crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass Orient Express observation carriage idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass Orient Express observation carriage climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass Orient Express observation carriage streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass alpine cogwheel funicular crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass alpine cogwheel funicular idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass alpine cogwheel funicular climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass alpine cogwheel funicular streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass elevated monorail express crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass elevated monorail express idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass elevated monorail express climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass elevated monorail express streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass armored desert rail-cruiser crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass armored desert rail-cruiser idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass armored desert rail-cruiser climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a gleaming emerald-and-brass armored desert rail-cruiser streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing 4-6-2 Pacific steam locomotive crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing 4-6-2 Pacific steam locomotive idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing 4-6-2 Pacific steam locomotive climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing 4-6-2 Pacific steam locomotive streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing Orient Express observation carriage crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing Orient Express observation carriage idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing Orient Express observation carriage climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing Orient Express observation carriage streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing alpine cogwheel funicular crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing alpine cogwheel funicular idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing alpine cogwheel funicular climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing alpine cogwheel funicular streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing elevated monorail express crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing elevated monorail express idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing elevated monorail express climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing elevated monorail express streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing armored desert rail-cruiser crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing armored desert rail-cruiser idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing armored desert rail-cruiser climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a snow-plowing armored desert rail-cruiser streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled 4-6-2 Pacific steam locomotive crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled 4-6-2 Pacific steam locomotive idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled 4-6-2 Pacific steam locomotive climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled 4-6-2 Pacific steam locomotive streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled Orient Express observation carriage crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled Orient Express observation carriage idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled Orient Express observation carriage climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled Orient Express observation carriage streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled alpine cogwheel funicular crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled alpine cogwheel funicular idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled alpine cogwheel funicular climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled alpine cogwheel funicular streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled elevated monorail express crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled elevated monorail express idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled elevated monorail express climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled elevated monorail express streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled armored desert rail-cruiser crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled armored desert rail-cruiser idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled armored desert rail-cruiser climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a mahogany-paneled armored desert rail-cruiser streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit 4-6-2 Pacific steam locomotive crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit 4-6-2 Pacific steam locomotive idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit 4-6-2 Pacific steam locomotive climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit 4-6-2 Pacific steam locomotive streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit Orient Express observation carriage crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit Orient Express observation carriage idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit Orient Express observation carriage climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit Orient Express observation carriage streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit alpine cogwheel funicular crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit alpine cogwheel funicular idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit alpine cogwheel funicular climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit alpine cogwheel funicular streaking across a twilight salt flat",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit elevated monorail express crossing a stone viaduct in fog",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit elevated monorail express idling beside a gaslit iron station platform",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a neon-lit elevated monorail express climbing a snowy mountain pass",
+      "weight": 1.18,
+      "tags": [
+        "steampunk",
+        "retro",
+        "industrial",
+        "cinematic"
+      ]
+    }
+  ],
+  "SCI_FI_STARSHIP_CLASS": [
+    {
+      "value": "a weathered titanium deep-space exploration frigate orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium deep-space exploration frigate docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium deep-space exploration frigate emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium deep-space exploration frigate descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium orbital solar-sail clipper orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium orbital solar-sail clipper docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium orbital solar-sail clipper emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium orbital solar-sail clipper descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium generation ark vessel orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium generation ark vessel docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium generation ark vessel emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium generation ark vessel descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium quantum courier interceptor orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium quantum courier interceptor docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium quantum courier interceptor emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium quantum courier interceptor descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium cryo-sleep colony liner orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium cryo-sleep colony liner docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium cryo-sleep colony liner emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a weathered titanium cryo-sleep colony liner descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent deep-space exploration frigate orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent deep-space exploration frigate docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent deep-space exploration frigate emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent deep-space exploration frigate descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent orbital solar-sail clipper orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent orbital solar-sail clipper docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent orbital solar-sail clipper emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent orbital solar-sail clipper descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent generation ark vessel orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent generation ark vessel docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent generation ark vessel emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent generation ark vessel descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent quantum courier interceptor orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent quantum courier interceptor docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent quantum courier interceptor emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent quantum courier interceptor descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent cryo-sleep colony liner orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent cryo-sleep colony liner docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent cryo-sleep colony liner emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "an iridescent cryo-sleep colony liner descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited deep-space exploration frigate orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited deep-space exploration frigate docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited deep-space exploration frigate emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited deep-space exploration frigate descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited orbital solar-sail clipper orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited orbital solar-sail clipper docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited orbital solar-sail clipper emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited orbital solar-sail clipper descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited generation ark vessel orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited generation ark vessel docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited generation ark vessel emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited generation ark vessel descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited quantum courier interceptor orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited quantum courier interceptor docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited quantum courier interceptor emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited quantum courier interceptor descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited cryo-sleep colony liner orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited cryo-sleep colony liner docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited cryo-sleep colony liner emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a ring-habited cryo-sleep colony liner descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed deep-space exploration frigate orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed deep-space exploration frigate docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed deep-space exploration frigate emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed deep-space exploration frigate descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed orbital solar-sail clipper orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed orbital solar-sail clipper docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed orbital solar-sail clipper emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed orbital solar-sail clipper descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed generation ark vessel orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed generation ark vessel docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed generation ark vessel emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed generation ark vessel descending through an alien atmosphere",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed quantum courier interceptor orbiting a ringed turquoise gas giant",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed quantum courier interceptor docked at an illuminated orbital ring",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "value": "a needle-prowed quantum courier interceptor emerging from a violet nebula",
+      "weight": 1.18,
+      "tags": [
+        "scifi",
+        "space",
+        "cinematic",
+        "cyberpunk"
+      ]
+    }
+  ],
+  "CLOUD_AND_SKY_FORMATION": [
+    {
+      "value": "towering anvil-headed cumulonimbus thunderheads illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed cumulonimbus thunderheads reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed cumulonimbus thunderheads drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed cumulonimbus thunderheads parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed stratocumulus cloud banks illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed stratocumulus cloud banks reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed stratocumulus cloud banks drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed stratocumulus cloud banks parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed cirrus mare's-tail wisps illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed cirrus mare's-tail wisps reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed cirrus mare's-tail wisps drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed cirrus mare's-tail wisps parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed noctilucent twilight clouds illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed noctilucent twilight clouds reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed noctilucent twilight clouds drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed noctilucent twilight clouds parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed golden sunset cloud-seas illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed golden sunset cloud-seas reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed golden sunset cloud-seas drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "towering anvil-headed golden sunset cloud-seas parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl cumulonimbus thunderheads illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl cumulonimbus thunderheads reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl cumulonimbus thunderheads drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl cumulonimbus thunderheads parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl stratocumulus cloud banks illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl stratocumulus cloud banks reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl stratocumulus cloud banks drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl stratocumulus cloud banks parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl cirrus mare's-tail wisps illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl cirrus mare's-tail wisps reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl cirrus mare's-tail wisps drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl cirrus mare's-tail wisps parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl noctilucent twilight clouds illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl noctilucent twilight clouds reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl noctilucent twilight clouds drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl noctilucent twilight clouds parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl golden sunset cloud-seas illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl golden sunset cloud-seas reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl golden sunset cloud-seas drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "iridescent mother-of-pearl golden sunset cloud-seas parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular cumulonimbus thunderheads illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular cumulonimbus thunderheads reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular cumulonimbus thunderheads drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular cumulonimbus thunderheads parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular stratocumulus cloud banks illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular stratocumulus cloud banks reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular stratocumulus cloud banks drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular stratocumulus cloud banks parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular cirrus mare's-tail wisps illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular cirrus mare's-tail wisps reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular cirrus mare's-tail wisps drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular cirrus mare's-tail wisps parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular noctilucent twilight clouds illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular noctilucent twilight clouds reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular noctilucent twilight clouds drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular noctilucent twilight clouds parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular golden sunset cloud-seas illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular golden sunset cloud-seas reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular golden sunset cloud-seas drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "wind-sculpted lenticular golden sunset cloud-seas parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit cumulonimbus thunderheads illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit cumulonimbus thunderheads reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit cumulonimbus thunderheads drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit cumulonimbus thunderheads parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit stratocumulus cloud banks illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit stratocumulus cloud banks reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit stratocumulus cloud banks drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit stratocumulus cloud banks parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit cirrus mare's-tail wisps illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit cirrus mare's-tail wisps reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit cirrus mare's-tail wisps drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit cirrus mare's-tail wisps parting around shafts of sunbeams",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit noctilucent twilight clouds illuminated by forks of violet sheet lightning",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit noctilucent twilight clouds reflecting rose-gold alpenglow",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "crimson-lit noctilucent twilight clouds drifting below jagged alpine summits",
+      "weight": 1.18,
+      "tags": [
+        "sky",
+        "nature",
+        "painterly",
+        "cinematic"
+      ]
+    }
+  ],
+  "PRECIPITATION_AND_STORM_EVENT": [
+    {
+      "value": "a torrential monsoon downpour rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential monsoon downpour haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential monsoon downpour veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential monsoon downpour glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential diamond-dust ice squall rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential diamond-dust ice squall haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential diamond-dust ice squall veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential diamond-dust ice squall glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential golden sun-shower rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential golden sun-shower haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential golden sun-shower veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential golden sun-shower glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential electric desert dust-storm rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential electric desert dust-storm haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential electric desert dust-storm veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential electric desert dust-storm glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential coastal sea-fog bank rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential coastal sea-fog bank haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential coastal sea-fog bank veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a torrential coastal sea-fog bank glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering monsoon downpour rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering monsoon downpour haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering monsoon downpour veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering monsoon downpour glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering diamond-dust ice squall rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering diamond-dust ice squall haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering diamond-dust ice squall veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering diamond-dust ice squall glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering golden sun-shower rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering golden sun-shower haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering golden sun-shower veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering golden sun-shower glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering electric desert dust-storm rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering electric desert dust-storm haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering electric desert dust-storm veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering electric desert dust-storm glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering coastal sea-fog bank rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering coastal sea-fog bank haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering coastal sea-fog bank veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a shimmering coastal sea-fog bank glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped monsoon downpour rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped monsoon downpour haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped monsoon downpour veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped monsoon downpour glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped diamond-dust ice squall rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped diamond-dust ice squall haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped diamond-dust ice squall veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped diamond-dust ice squall glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped golden sun-shower rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped golden sun-shower haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped golden sun-shower veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped golden sun-shower glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped electric desert dust-storm rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped electric desert dust-storm haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped electric desert dust-storm veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped electric desert dust-storm glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped coastal sea-fog bank rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped coastal sea-fog bank haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped coastal sea-fog bank veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a wind-whipped coastal sea-fog bank glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent monsoon downpour rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent monsoon downpour haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent monsoon downpour veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent monsoon downpour glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent diamond-dust ice squall rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent diamond-dust ice squall haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent diamond-dust ice squall veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent diamond-dust ice squall glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent golden sun-shower rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent golden sun-shower haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent golden sun-shower veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent golden sun-shower glinting in dramatic rim-lighting",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent electric desert dust-storm rippling across dark cobblestone streets",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent electric desert dust-storm haloing distant wrought-iron streetlamps",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    },
+    {
+      "value": "a silent electric desert dust-storm veiling towering cedar silhouettes",
+      "weight": 1.18,
+      "tags": [
+        "moody",
+        "noir",
+        "nature",
+        "cinematic"
+      ]
+    }
+  ],
+  "STAIRCASE_AND_ARCHWAY": [
+    {
+      "value": "a sweeping double-helix cantilevered stone staircase ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix cantilevered stone staircase opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix cantilevered stone staircase framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix cantilevered stone staircase casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix horseshoe Moorish keyhole archway ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix horseshoe Moorish keyhole archway opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix horseshoe Moorish keyhole archway framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix horseshoe Moorish keyhole archway casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix vermilion torii colonnade ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix vermilion torii colonnade opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix vermilion torii colonnade framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix vermilion torii colonnade casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix Gothic pointed-arch cloister ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix Gothic pointed-arch cloister opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix Gothic pointed-arch cloister framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix Gothic pointed-arch cloister casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix Art Nouveau botanical iron arch ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix Art Nouveau botanical iron arch opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix Art Nouveau botanical iron arch framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a sweeping double-helix Art Nouveau botanical iron arch casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped cantilevered stone staircase ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped cantilevered stone staircase opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped cantilevered stone staircase framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped cantilevered stone staircase casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped horseshoe Moorish keyhole archway ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped horseshoe Moorish keyhole archway opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped horseshoe Moorish keyhole archway framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped horseshoe Moorish keyhole archway casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped vermilion torii colonnade ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped vermilion torii colonnade opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped vermilion torii colonnade framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped vermilion torii colonnade casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped Gothic pointed-arch cloister ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped Gothic pointed-arch cloister opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped Gothic pointed-arch cloister framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped Gothic pointed-arch cloister casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped Art Nouveau botanical iron arch ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped Art Nouveau botanical iron arch opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped Art Nouveau botanical iron arch framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a moss-draped Art Nouveau botanical iron arch casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone cantilevered stone staircase ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone cantilevered stone staircase opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone cantilevered stone staircase framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone cantilevered stone staircase casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone horseshoe Moorish keyhole archway ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone horseshoe Moorish keyhole archway opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone horseshoe Moorish keyhole archway framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone horseshoe Moorish keyhole archway casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone vermilion torii colonnade ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone vermilion torii colonnade opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone vermilion torii colonnade framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone vermilion torii colonnade casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone Gothic pointed-arch cloister ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone Gothic pointed-arch cloister opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone Gothic pointed-arch cloister framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone Gothic pointed-arch cloister casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone Art Nouveau botanical iron arch ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone Art Nouveau botanical iron arch opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone Art Nouveau botanical iron arch framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a carved limestone Art Nouveau botanical iron arch casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron cantilevered stone staircase ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron cantilevered stone staircase opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron cantilevered stone staircase framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron cantilevered stone staircase casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron horseshoe Moorish keyhole archway ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron horseshoe Moorish keyhole archway opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron horseshoe Moorish keyhole archway framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron horseshoe Moorish keyhole archway casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron vermilion torii colonnade ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron vermilion torii colonnade opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron vermilion torii colonnade framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron vermilion torii colonnade casting geometric lattice shadows",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron Gothic pointed-arch cloister ascending toward a sunlit glass dome",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron Gothic pointed-arch cloister opening onto a tranquil courtyard fountain",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a wrought-iron Gothic pointed-arch cloister framed by climbing wisteria vines",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "medieval",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    }
+  ],
+  "ROOFTOP_AND_SPIRE": [
+    {
+      "value": "a verdigris-patinated copper observatory dome rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper observatory dome outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper observatory dome gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper observatory dome overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper pagoda tiered eaves rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper pagoda tiered eaves outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper pagoda tiered eaves gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper pagoda tiered eaves overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper Byzantine onion cupola rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper Byzantine onion cupola outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper Byzantine onion cupola gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper Byzantine onion cupola overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper mansard slate roofline rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper mansard slate roofline outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper mansard slate roofline gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper mansard slate roofline overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper stepped Mayan temple crest rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper stepped Mayan temple crest outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper stepped Mayan temple crest gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a verdigris-patinated copper stepped Mayan temple crest overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile observatory dome rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile observatory dome outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile observatory dome gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile observatory dome overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile pagoda tiered eaves rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile pagoda tiered eaves outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile pagoda tiered eaves gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile pagoda tiered eaves overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile Byzantine onion cupola rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile Byzantine onion cupola outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile Byzantine onion cupola gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile Byzantine onion cupola overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile mansard slate roofline rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile mansard slate roofline outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile mansard slate roofline gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile mansard slate roofline overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile stepped Mayan temple crest rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile stepped Mayan temple crest outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile stepped Mayan temple crest gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a glazed cobalt-tile stepped Mayan temple crest overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden observatory dome rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden observatory dome outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden observatory dome gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden observatory dome overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden pagoda tiered eaves rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden pagoda tiered eaves outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden pagoda tiered eaves gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden pagoda tiered eaves overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden Byzantine onion cupola rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden Byzantine onion cupola outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden Byzantine onion cupola gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden Byzantine onion cupola overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden mansard slate roofline rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden mansard slate roofline outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden mansard slate roofline gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden mansard slate roofline overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden stepped Mayan temple crest rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden stepped Mayan temple crest outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden stepped Mayan temple crest gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a snow-laden stepped Mayan temple crest overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded observatory dome rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded observatory dome outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded observatory dome gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded observatory dome overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded pagoda tiered eaves rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded pagoda tiered eaves outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded pagoda tiered eaves gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded pagoda tiered eaves overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded Byzantine onion cupola rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded Byzantine onion cupola outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded Byzantine onion cupola gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded Byzantine onion cupola overlooking terracotta city rooftops",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded mansard slate roofline rising above morning river mist",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded mansard slate roofline outlined against a twilight starfield",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    },
+    {
+      "value": "a gargoyle-guarded mansard slate roofline gleaming with gilded weathervanes",
+      "weight": 1.18,
+      "tags": [
+        "ornate",
+        "traditional",
+        "feudal_japan",
+        "gothic"
+      ]
+    }
+  ],
+  "GARDEN_AND_COURTYARD_LAYOUT": [
+    {
+      "value": "a raked white-gravel Zen karesansui rock garden centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel Zen karesansui rock garden bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel Zen karesansui rock garden fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel Zen karesansui rock garden shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel zellij-tiled citrus courtyard centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel zellij-tiled citrus courtyard bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel zellij-tiled citrus courtyard fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel zellij-tiled citrus courtyard shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel apothecary knot-herb garden centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel apothecary knot-herb garden bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel apothecary knot-herb garden fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel apothecary knot-herb garden shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel water-lily reflecting pool centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel water-lily reflecting pool bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel water-lily reflecting pool fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel water-lily reflecting pool shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel hanging fern conservatory centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel hanging fern conservatory bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel hanging fern conservatory fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a raked white-gravel hanging fern conservatory shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan Zen karesansui rock garden centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan Zen karesansui rock garden bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan Zen karesansui rock garden fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan Zen karesansui rock garden shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan zellij-tiled citrus courtyard centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan zellij-tiled citrus courtyard bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan zellij-tiled citrus courtyard fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan zellij-tiled citrus courtyard shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan apothecary knot-herb garden centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan apothecary knot-herb garden bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan apothecary knot-herb garden fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan apothecary knot-herb garden shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan water-lily reflecting pool centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan water-lily reflecting pool bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan water-lily reflecting pool fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan water-lily reflecting pool shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan hanging fern conservatory centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan hanging fern conservatory bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan hanging fern conservatory fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a sunken Moroccan hanging fern conservatory shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor Zen karesansui rock garden centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor Zen karesansui rock garden bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor Zen karesansui rock garden fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor Zen karesansui rock garden shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor zellij-tiled citrus courtyard centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor zellij-tiled citrus courtyard bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor zellij-tiled citrus courtyard fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor zellij-tiled citrus courtyard shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor apothecary knot-herb garden centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor apothecary knot-herb garden bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor apothecary knot-herb garden fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor apothecary knot-herb garden shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor water-lily reflecting pool centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor water-lily reflecting pool bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor water-lily reflecting pool fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor water-lily reflecting pool shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor hanging fern conservatory centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor hanging fern conservatory bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor hanging fern conservatory fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a walled Tudor hanging fern conservatory shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced Zen karesansui rock garden centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced Zen karesansui rock garden bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced Zen karesansui rock garden fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced Zen karesansui rock garden shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced zellij-tiled citrus courtyard centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced zellij-tiled citrus courtyard bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced zellij-tiled citrus courtyard fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced zellij-tiled citrus courtyard shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced apothecary knot-herb garden centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced apothecary knot-herb garden bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced apothecary knot-herb garden fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced apothecary knot-herb garden shaded by ancient gnarled olive trees",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced water-lily reflecting pool centered around a mossy granite water basin",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced water-lily reflecting pool bordered by clipped boxwood hedges",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    },
+    {
+      "value": "a terraced water-lily reflecting pool fed by a trickling bamboo spout",
+      "weight": 1.18,
+      "tags": [
+        "botanical",
+        "feudal_japan",
+        "mediterranean",
+        "cozy"
+      ]
+    }
+  ],
+  "MARKETPLACE_AND_BAZAAR_STALL": [
+    {
+      "value": "a canvas-awninged Marrakech brassware stall overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Marrakech brassware stall steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Marrakech brassware stall stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Marrakech brassware stall glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Edo-period wooden noodle cart overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Edo-period wooden noodle cart steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Edo-period wooden noodle cart stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Edo-period wooden noodle cart glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged medieval apothecary booth overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged medieval apothecary booth steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged medieval apothecary booth stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged medieval apothecary booth glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged cyberpunk night-market kiosk overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged cyberpunk night-market kiosk steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged cyberpunk night-market kiosk stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged cyberpunk night-market kiosk glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Mediterranean flower-and-citrus stand overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Mediterranean flower-and-citrus stand steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Mediterranean flower-and-citrus stand stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a canvas-awninged Mediterranean flower-and-citrus stand glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Marrakech brassware stall overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Marrakech brassware stall steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Marrakech brassware stall stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Marrakech brassware stall glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Edo-period wooden noodle cart overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Edo-period wooden noodle cart steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Edo-period wooden noodle cart stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Edo-period wooden noodle cart glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung medieval apothecary booth overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung medieval apothecary booth steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung medieval apothecary booth stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung medieval apothecary booth glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung cyberpunk night-market kiosk overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung cyberpunk night-market kiosk steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung cyberpunk night-market kiosk stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung cyberpunk night-market kiosk glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Mediterranean flower-and-citrus stand overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Mediterranean flower-and-citrus stand steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Mediterranean flower-and-citrus stand stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a lantern-strung Mediterranean flower-and-citrus stand glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Marrakech brassware stall overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Marrakech brassware stall steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Marrakech brassware stall stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Marrakech brassware stall glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Edo-period wooden noodle cart overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Edo-period wooden noodle cart steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Edo-period wooden noodle cart stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Edo-period wooden noodle cart glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented medieval apothecary booth overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented medieval apothecary booth steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented medieval apothecary booth stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented medieval apothecary booth glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented cyberpunk night-market kiosk overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented cyberpunk night-market kiosk steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented cyberpunk night-market kiosk stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented cyberpunk night-market kiosk glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Mediterranean flower-and-citrus stand overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Mediterranean flower-and-citrus stand steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Mediterranean flower-and-citrus stand stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a spice-scented Mediterranean flower-and-citrus stand glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit Marrakech brassware stall overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit Marrakech brassware stall steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit Marrakech brassware stall stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit Marrakech brassware stall glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit Edo-period wooden noodle cart overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit Edo-period wooden noodle cart steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit Edo-period wooden noodle cart stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit Edo-period wooden noodle cart glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit medieval apothecary booth overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit medieval apothecary booth steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit medieval apothecary booth stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit medieval apothecary booth glowing warmly against evening crowds",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit cyberpunk night-market kiosk overflowing with saffron, indigo, and hammered copper",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit cyberpunk night-market kiosk steaming beneath hand-painted noren banners",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    },
+    {
+      "value": "a neon-lit cyberpunk night-market kiosk stacked with woven baskets and glazed jars",
+      "weight": 1.18,
+      "tags": [
+        "cozy",
+        "culinary",
+        "mediterranean",
+        "feudal_japan"
+      ]
+    }
   ]
 }
