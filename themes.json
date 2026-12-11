@@ -205028,5 +205028,162 @@
       "industrial",
       "pixel"
     ]
+  },
+  "hybrid_character_crossover_fusion": {
+    "tag_multipliers": {
+      "whimsical": 8.5,
+      "fantasy": 8.0,
+      "retro": 7.0,
+      "stylized": 7.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "horror"
+    ],
+    "rule_overrides": {
+      "HYBRID_AND_CHIMERA": [
+        {
+          "pattern": "<HYBRID_CHARACTER_FUSION>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_SIMPLE": [
+        {
+          "pattern": "<MEDIUM_INTRO> <HYBRID_CHARACTER_FUSION>, {LIGHTING_SIGNATURE}.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "character_costume_swap_mashup": {
+    "tag_multipliers": {
+      "whimsical": 8.5,
+      "retro": 8.0,
+      "fashion": 7.5,
+      "cinematic": 7.0
+    },
+    "exclude_tags": [
+      "liminal",
+      "minimalist"
+    ],
+    "rule_overrides": {
+      "HYBRID_AND_CHIMERA": [
+        {
+          "pattern": "<CHARACTER_SPECIES_OR_COSTUME_SWAP>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_SIMPLE": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CHARACTER_SPECIES_OR_COSTUME_SWAP>, {LIGHTING_SIGNATURE}.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "anatomical_chimera_menagerie": {
+    "tag_multipliers": {
+      "fantasy": 9.0,
+      "biopunk": 8.5,
+      "nature": 8.0,
+      "whimsical": 7.0
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "industrial"
+    ],
+    "rule_overrides": {
+      "HYBRID_AND_CHIMERA": [
+        {
+          "pattern": "<ANATOMICAL_CHIMERA_CREATURE>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_SIMPLE": [
+        {
+          "pattern": "<MEDIUM_INTRO> <ANATOMICAL_CHIMERA_CREATURE>, {LIGHTING_SIGNATURE}.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "chimera_naturalist_field_plate": {
+    "tag_multipliers": {
+      "botanical": 8.5,
+      "nature": 8.5,
+      "manuscript": 8.0,
+      "traditional": 7.5
+    },
+    "exclude_tags": [
+      "cyberpunk",
+      "neon",
+      "scifi"
+    ],
+    "rule_overrides": {
+      "HYBRID_AND_CHIMERA": [
+        {
+          "pattern": "<ANATOMICAL_CHIMERA_CREATURE>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_SIMPLE": [
+        {
+          "pattern": "A nineteenth-century naturalist lithograph plate of <ANATOMICAL_CHIMERA_CREATURE>.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "character_as_animal_reimagining": {
+    "tag_multipliers": {
+      "whimsical": 9.0,
+      "fantasy": 8.5,
+      "nature": 7.5,
+      "painterly": 7.0
+    },
+    "exclude_tags": [
+      "horror",
+      "industrial"
+    ],
+    "rule_overrides": {
+      "HYBRID_CHARACTER_FUSION": [
+        {
+          "pattern": "{HYBRID_CHARACTER_NAME} reimagined as {HYBRID_CREATURE_BASE}",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_SIMPLE": [
+        {
+          "pattern": "<MEDIUM_INTRO> {HYBRID_CHARACTER_NAME} reimagined as {HYBRID_CREATURE_BASE}, {LIGHTING_SIGNATURE}.",
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "multiverse_costume_party_portrait": {
+    "tag_multipliers": {
+      "whimsical": 8.5,
+      "cozy": 8.0,
+      "retro": 7.5,
+      "ornate": 7.0
+    },
+    "exclude_tags": [
+      "apocalyptic",
+      "horror"
+    ],
+    "rule_overrides": {
+      "HYBRID_AND_CHIMERA": [
+        {
+          "pattern": "<CHARACTER_SPECIES_OR_COSTUME_SWAP>",
+          "weight": 1.0
+        }
+      ],
+      "PROMPT_LONG": [
+        {
+          "pattern": "<MEDIUM_INTRO> <CHARACTER_SPECIES_OR_COSTUME_SWAP> alongside <CHARACTER_SPECIES_OR_COSTUME_SWAP> inside <UNIFIED_ENVIRONMENT>, {CHARACTER_REACTION}. <UNIFIED_ATMOSPHERE_FINISH>",
+          "weight": 1.0
+        }
+      ]
+    }
   }
 }

@@ -3115,6 +3115,10 @@
     {
       "pattern": "{CAMERA_ANGLE_AND_FRAMING.cap} of <CAST_AND_ARCHETYPE> wearing {COSTUME_AND_ARMOR_CRAFT} amidst {BIOME_AND_GEOGRAPHIC_MARVEL}.",
       "weight": 0.08
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <HYBRID_AND_CHIMERA> inside {SETTING.article}, {LIGHTING_SIGNATURE}.",
+      "weight": 0.1
     }
   ],
   "PROMPT_MEDIUM": [
@@ -6529,6 +6533,10 @@
     {
       "pattern": "<MEDIUM_INTRO> <ALCHEMIST_AND_SCHOLAR_STUDY> inside {STAIRCASE_AND_ARCHWAY}, {LANTERN_AND_CHANDELIER}.",
       "weight": 0.12
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <HYBRID_AND_CHIMERA> inside {SETTING.article}, {CHARACTER_REACTION}, {LIGHTING_SIGNATURE}.",
+      "weight": 0.12
     }
   ],
   "PROMPT_LONG": [
@@ -9759,6 +9767,10 @@
     {
       "pattern": "<MEDIUM_INTRO> <CAST_AND_ARCHETYPE> inside {STAIRCASE_AND_ARCHWAY} overlooking <BOTANICAL_AND_FAUNA_SANCTUARY>. On the table rest <ALCHEMIST_AND_SCHOLAR_STUDY> and <ARMORY_AND_TECH_DISPLAY>. <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.14
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <HYBRID_AND_CHIMERA> inside <UNIFIED_ENVIRONMENT> during {TIME_OF_DAY}, {CHARACTER_REACTION}. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.14
     }
   ],
   "PROMPT_MAX": [
@@ -12701,6 +12713,10 @@
     {
       "pattern": "<MEDIUM_INTRO> <TWO_CHARACTER_ENCOUNTER> beside <NAUTICAL_AND_AERIAL_VOYAGE> and <BOTANICAL_AND_FAUNA_SANCTUARY>. Around them, <ALCHEMIST_AND_SCHOLAR_STUDY>, <ARTISAN_AND_CULINARY_TABLE>, and <ARMORY_AND_TECH_DISPLAY> glow beneath {LANTERN_AND_CHANDELIER}, <EMBEDDED_TYPOGRAPHY_CALLOUT>. <UNIFIED_ATMOSPHERE_FINISH>",
       "weight": 0.16
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <HYBRID_AND_CHIMERA> alongside <CAST_AND_ARCHETYPE> inside <UNIFIED_ENVIRONMENT> during {TIME_OF_DAY}, {CHARACTER_REACTION}. Nearby, <CURATED_ARTIFACT_ITEM> rests beside {GASTRONOMY_AND_FEAST}. <UNIFIED_ATMOSPHERE_FINISH>",
+      "weight": 0.15
     }
   ],
   "SUBJECT_GROUP": [
@@ -16863,6 +16879,18 @@
     {
       "pattern": "<MEDIUM_INTRO> <ARMORY_AND_TECH_DISPLAY>, {LIGHTING_SIGNATURE}.",
       "weight": 0.04
+    },
+    {
+      "pattern": "<HYBRID_AND_CHIMERA.cap>.",
+      "weight": 0.04
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <HYBRID_AND_CHIMERA>, {LIGHTING_SIGNATURE}.",
+      "weight": 0.06
+    },
+    {
+      "pattern": "<MEDIUM_INTRO> <HYBRID_AND_CHIMERA> inside {SETTING.article}.",
+      "weight": 0.05
     }
   ],
   "NAUTICAL_AND_AERIAL_VOYAGE": [
@@ -16929,6 +16957,74 @@
     {
       "pattern": "{CYBERNETIC_IMPLANT_AND_VISOR} and {HOLOGRAM_AND_DATA_DISPLAY} beside {RETRO_ELECTRONICS_AND_AUDIO} and {VINTAGE_PACKAGING_AND_LABEL}",
       "weight": 0.5
+    }
+  ],
+  "HYBRID_CHARACTER_FUSION": [
+    {
+      "pattern": "a seamless character hybrid fusion of {HYBRID_CHARACTER_NAME} and {HYBRID_CHARACTER_NAME}",
+      "weight": 0.3
+    },
+    {
+      "pattern": "an imaginative mashup hybrid blending {HYBRID_CHARACTER_NAME} with {HYBRID_CHARACTER_NAME}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{HYBRID_CHARACTER_NAME} reimagined as {HYBRID_CREATURE_BASE}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{HYBRID_CHARACTER_NAME} transformed into a hybrid of {HYBRID_CREATURE_BASE} and {HYBRID_CREATURE_BASE}",
+      "weight": 0.2
+    }
+  ],
+  "CHARACTER_SPECIES_OR_COSTUME_SWAP": [
+    {
+      "pattern": "{HYBRID_CHARACTER_NAME} wearing {ICONIC_CHARACTER_COSTUME}",
+      "weight": 0.45
+    },
+    {
+      "pattern": "{HYBRID_CHARACTER_NAME} dressed in {ICONIC_CHARACTER_COSTUME}, {CHARACTER_REACTION}",
+      "weight": 0.3
+    },
+    {
+      "pattern": "{HYBRID_CREATURE_BASE} wearing {ICONIC_CHARACTER_COSTUME}",
+      "weight": 0.25
+    }
+  ],
+  "ANATOMICAL_CHIMERA_CREATURE": [
+    {
+      "pattern": "an imaginative hybrid creature blending {HYBRID_CREATURE_BASE} and {HYBRID_CREATURE_BASE}",
+      "weight": 0.24
+    },
+    {
+      "pattern": "a surreal three-way chimera fusion of {HYBRID_CREATURE_BASE}, {HYBRID_CREATURE_BASE}, and {HYBRID_CREATURE_BASE}",
+      "weight": 0.16
+    },
+    {
+      "pattern": "{HYBRID_CREATURE_BASE} with {CHIMERA_ANATOMY_PART} and {CHIMERA_ANATOMY_PART}",
+      "weight": 0.25
+    },
+    {
+      "pattern": "{HYBRID_CREATURE_BASE} sporting {CHIMERA_ANATOMY_PART}, {CHIMERA_ANATOMY_PART}, and {CHIMERA_ANATOMY_PART}",
+      "weight": 0.2
+    },
+    {
+      "pattern": "{HYBRID_CREATURE_BASE} equipped with {CHIMERA_ANATOMY_PART}, {CHIMERA_ANATOMY_PART}, {CHIMERA_ANATOMY_PART}, and {CHIMERA_ANATOMY_PART}",
+      "weight": 0.15
+    }
+  ],
+  "HYBRID_AND_CHIMERA": [
+    {
+      "pattern": "<HYBRID_CHARACTER_FUSION>",
+      "weight": 0.34
+    },
+    {
+      "pattern": "<CHARACTER_SPECIES_OR_COSTUME_SWAP>",
+      "weight": 0.33
+    },
+    {
+      "pattern": "<ANATOMICAL_CHIMERA_CREATURE>",
+      "weight": 0.33
     }
   ]
 }
