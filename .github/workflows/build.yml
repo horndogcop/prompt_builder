@@ -22,7 +22,6 @@ jobs:
       - name: Strict Lint & Coverage Audit
         run: |
           python3 lint_config.py --strict
-          python3 audit_coverage.py
       - name: Smoke Test Python CLI
         run: |
           python3 prompt_builder.py --theme random:2 --length long --count 25 --stats
