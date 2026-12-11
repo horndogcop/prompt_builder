@@ -58,7 +58,7 @@ strip = "symbols"
 [package.metadata.deb]
 maintainer = "PromptGen Contributors"
 copyright = "2026, PromptGen Contributors"
-extended-description = "Creative image prompt builder and responsive terminal playground with 10,066+ themes, 24,201+ vocabulary phrases, and multi-genre book cover & cutaway modes."
+extended-description = "Creative image prompt builder and responsive terminal playground with 10,072+ themes, 24,431+ vocabulary phrases, and multi-genre book cover & cutaway modes."
 section = "graphics"
 priority = "optional"
 assets = [
