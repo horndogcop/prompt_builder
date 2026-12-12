@@ -61,7 +61,7 @@ enum Commands {
         exclude_artists: bool,
         #[arg(long, default_value_t = 0.55)]
         tag_balance: f64,
-        #[arg(long, default_value_t = 4)]
+        #[arg(long, default_value_t = 2)]
         max_depth: usize,
         #[arg(long)]
         min_words: Option<usize>,
@@ -133,7 +133,7 @@ enum Commands {
     Audit {
         #[arg(long, default_value_t = 12)]
         min_tag_count: usize,
-        #[arg(long, default_value_t = 4)]
+        #[arg(long, default_value_t = 2)]
         min_theme_boosts: usize,
         #[arg(long, default_value_t = 8)]
         min_slot_size: usize,
@@ -214,7 +214,7 @@ fn main() -> Result<()> {
         exclude: None,
         exclude_artists: false,
         tag_balance: 0.55,
-        max_depth: 4,
+        max_depth: 2,
         min_words: None,
         max_words: None,
         count: 1,

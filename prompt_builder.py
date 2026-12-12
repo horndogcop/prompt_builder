@@ -323,7 +323,7 @@ class PromptBuilder:
       exclude_artists: bool = False,
       group_only: bool = False,
       max_iterations: int = 80,
-      max_recursion_depth: int = 4,
+      max_recursion_depth: int = 2,
   ) -> str:
     """Phase 1: Iteratively expands <GRAMMAR_RULES> into a slot template with bounded recursion."""
     grammar, _ = self._apply_themes(
@@ -492,7 +492,7 @@ class PromptBuilder:
       extra_exclude_tags: Optional[Set[str]] = None,
       exclude_artists: bool = False,
       group_only: bool = False,
-      max_recursion_depth: int = 4,
+      max_recursion_depth: int = 2,
   ) -> Dict[str, Any]:
     """Generates a prompt from scratch or rerolls vocabulary on an existing template."""
     weighted_themes = self.resolve_themes(theme)
@@ -800,7 +800,7 @@ def main():
       help="Path to themes JSON.",
   )
 
-  parser.add_argument("--max-depth", type=int, default=4, help="Maximum recursion depth for nested grammar rules (default: 4).")
+  parser.add_argument("--max-depth", type=int, default=2, help="Maximum recursion depth for nested grammar rules (default: 4).")
   parser.add_argument("--tag-balance", type=float, default=0.55, help="IDF rarity balancing strength for tags (0.0 = off, 1.0 = strong; default: 0.55).")
   parser.add_argument("--save-theme", default=None, help="Save the resolved --theme blend into themes.json under this custom name.")
   parser.add_argument("--sequence", type=int, default=None, help="Generate N connected storyboard frames sharing character, setting, and lighting.")
