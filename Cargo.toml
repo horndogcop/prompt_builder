@@ -55,6 +55,9 @@ lto = true
 codegen-units = 1
 strip = "symbols"
 
+[package.metadata]
+codename = "Alchemist's Omnibus"
+
 [package.metadata.deb]
 maintainer = "PromptGen Contributors"
 copyright = "2026, PromptGen Contributors"

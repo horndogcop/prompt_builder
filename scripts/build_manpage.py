@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Convert user-facing sections of README.md into a Unix roff man page (promptgen.1)."""
 from datetime import date

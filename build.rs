@@ -8,6 +8,23 @@ mod model;
 use model::{GrammarMap, ThemeMap, VocabMap};
 
 fn main() {
+    println!("cargo:rerun-if-env-changed=PROMPTGEN_CODENAME");
+    let codename = std::env::var("PROMPTGEN_CODENAME")
+        .ok()
+        .filter(|s| !s.trim().is_empty())
+        .unwrap_or_else(|| {
+            std::fs::read_to_string("Cargo.toml")
+                .ok()
+                .and_then(|s| {
+                    s.lines()
+                        .find(|l| l.trim_start().starts_with("codename"))
+                        .and_then(|l| l.split('=').nth(1))
+                        .map(|v| v.trim().trim_matches('"').to_string())
+                })
+                .unwrap_or_else(|| "Alchemist's Omnibus".to_string())
+        });
+    println!("cargo:rustc-env=PROMPTGEN_CODENAME={}", codename);
+
     println!("cargo:rerun-if-changed=grammar.json");
     println!("cargo:rerun-if-changed=vocab.json");
     println!("cargo:rerun-if-changed=themes.json");
