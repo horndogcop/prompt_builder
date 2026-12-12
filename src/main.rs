@@ -19,8 +19,21 @@ use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 use tui::{run_tui, TuiLaunchConfig};
 
+fn cli_styles() -> clap::builder::styling::Styles {
+    use clap::builder::styling::{AnsiColor, Effects, Styles};
+    Styles::styled()
+        .header(AnsiColor::BrightCyan.on_default() | Effects::BOLD)
+        .usage(AnsiColor::BrightCyan.on_default() | Effects::BOLD)
+        .literal(AnsiColor::BrightGreen.on_default() | Effects::BOLD)
+        .placeholder(AnsiColor::Cyan.on_default())
+        .valid(AnsiColor::BrightGreen.on_default())
+        .invalid(AnsiColor::BrightYellow.on_default() | Effects::BOLD)
+        .error(AnsiColor::BrightRed.on_default() | Effects::BOLD)
+}
+
 #[derive(Parser)]
 #[command(
+    styles = cli_styles(),
     name = "promptgen",
     version,
     about = "Compiled Rust grammar-based image prompt builder, responsive TUI, linter, auditor, and config merger."
