@@ -2,11 +2,11 @@
 set -euo pipefail
 
 MODE="${1:-fast}"
-BIN="./target/release/promptgen"
+BIN="./target/release-fast/promptgen"
 
 if [[ "$MODE" == "--build" ]] || [[ "$MODE" == "--install" ]] || [[ ! -x "$BIN" ]]; then
   echo "=== Building release binary ($BIN) ==="
-  cargo build --release --features arc-str
+  cargo build --profile release-fast --features arc-str
 fi
 
 echo "=== Stress-checking 1,000 Rust prompts across all 5 tiers ==="
@@ -20,11 +20,11 @@ total_leaks = 0
 for t in tiers:
     # 20 random:2 blends + 180 fast cached blend prompts per tier = 1,000 total prompts in < 0.5s
     out1 = subprocess.check_output(
-        ["./target/release/promptgen", "generate", "--theme", "random:2", "--length", t, "--count", "20", "--color", "off"],
+        ["./target/release-fast/promptgen", "generate", "--theme", "random:2", "--length", t, "--count", "20", "--color", "off"],
         text=True,
     )
     out2 = subprocess.check_output(
-        ["./target/release/promptgen", "generate", "--theme", "cyberpunk:0.7+feudal_japan:0.3", "--length", t, "--count", "180", "--color", "off"],
+        ["./target/release-fast/promptgen", "generate", "--theme", "cyberpunk:0.7+feudal_japan:0.3", "--length", t, "--count", "180", "--color", "off"],
         text=True,
     )
     prompt_lines = "\n".join(
@@ -45,7 +45,7 @@ PY
 if [[ "$MODE" == "--install" ]]; then
   echo "=== Installing updated Termux package / binary ==="
   if command -v pkg >/dev/null 2>&1; then
-    make termux-pkg
+    python3 scripts/build_manpage.py README.md dist/man/promptgen.1 && mkdir -p dist/completions && ./target/release-fast/promptgen completions bash > dist/completions/promptgen.bash && ./target/release-fast/promptgen completions zsh > dist/completions/_promptgen && ./target/release-fast/promptgen completions fish > dist/completions/promptgen.fish && python3 scripts/build_termux_deb.py --binary target/release-fast/promptgen
     pkg install -y ./dist/*termux*.deb
   else
     make rust-install-arc
