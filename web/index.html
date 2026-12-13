@@ -416,7 +416,8 @@
 
   <script src="https://jsdelivr.net"></script>
   <script type="module">
-    import init, { list_wasm_themes, generate_wasm_prompt, inspect_wasm_theme, similar_wasm_themes, generate_wasm_sequence } from "./pkg/promptgen_core.js";
+    import init, {
+      init_wasm_dataset, list_wasm_themes, generate_wasm_prompt, inspect_wasm_theme, similar_wasm_themes, generate_wasm_sequence } from "./pkg/promptgen_core.js";
 
     // Tab navigation
     document.querySelectorAll(".tab-btn").forEach(btn => {
@@ -957,18 +958,34 @@
       loadDownloads();
       loadReadme();
       renderFavorites();
+      async function fetchGzipBytes(url) {
+        const resp = await fetch(url);
+        if (!resp.ok) throw new Error(`Failed to fetch ${url}: HTTP ${resp.status}`);
+        const ds = resp.body.pipeThrough(new DecompressionStream("gzip"));
+        const buf = await new Response(ds).arrayBuffer();
+        return new Uint8Array(buf);
+      }
+
       const t0 = performance.now();
       await init();
-      const gzResp = await fetch("./pkg/dataset.bin.gz");
-      if (!gzResp.ok) throw new Error(`Failed to fetch dataset.bin.gz: HTTP ${gzResp.status}`);
-      const decompStream = gzResp.body.pipeThrough(new DecompressionStream("gzip"));
-      const rawBuf = await new Response(decompStream).arrayBuffer();
-      init_wasm_dataset(new Uint8Array(rawBuf));
+      const coreBytes = await fetchGzipBytes("./pkg/core.bin.gz");
+      init_wasm_dataset(coreBytes);
       const bootMs = Math.round(performance.now() - t0);
       allThemes = JSON.parse(list_wasm_themes());
       populateThemeSelects();
       applyHashParams();
-      statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes · ${bootMs}ms)`;
+      statusBadge.textContent = `Wasm Ready (Core ${allThemes.length} themes · ${bootMs}ms — loading full pack...)`;
+      fetchGzipBytes("./pkg/dataset.bin.gz").then((fullBytes) => {
+        init_wasm_dataset(fullBytes);
+        const prevSelection = themeSelect.value;
+        allThemes = JSON.parse(list_wasm_themes());
+        populateThemeSelects();
+        if (prevSelection) themeSelect.value = prevSelection;
+        const totalMs = Math.round(performance.now() - t0);
+        statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes · core ${bootMs}ms / full ${totalMs}ms)`;
+      }).catch((err) => {
+        console.warn("Background full dataset load failed, staying on core pack:", err);
+      });
       rollBtn.disabled = false;
       mashupBtn.disabled = false;
       dailyBtn.disabled = false;
