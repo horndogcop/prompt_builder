@@ -418,13 +418,94 @@
     window.marked = window.marked || {
       parse(md) {
         const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-        return esc(md)
-          .replace(/^### (.*)$/gm, "<h3>$1</h3>")
-          .replace(/^## (.*)$/gm, "<h2>$1</h2>")
-          .replace(/^# (.*)$/gm, "<h1>$1</h1>")
-          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+        const inline = (s) => esc(s)
           .replace(/`([^`]+)`/g, "<code>$1</code>")
-          .replace(/\n\n+/g, "</p><p>");
+          .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+          .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+          .replace(/\*([^*]+)\*/g, "<em>$1</em>");
+
+        const lines = md.replace(\(/\\)n/g, "\n").split("\n");
+        const out = [];
+        let i = 0;
+        while (i < lines.length) {
+          const line = lines[i];
+          if (line.trim().startsWith("```")) {
+            const lang = line.trim().slice(3).trim();
+            const codeLines = [];
+            i++;
+            while (i < lines.length && !lines[i].trim().startsWith("```")) {
+              codeLines.push(esc(lines[i]));
+              i++;
+            }
+            i++;
+            out.push(`<pre><code class="lang-${esc(lang)}">${codeLines.join("\n")}</code></pre>`);
+            continue;
+          }
+          if (/^---+$/.test(line.trim())) {
+            out.push("<hr />");
+            i++;
+            continue;
+          }
+          const hMatch = line.match(/^(#{1,4})\s+(.*)$/);
+          if (hMatch) {
+            const lvl = hMatch[1].length;
+            out.push(`<h${lvl}>${inline(hMatch[2])}</h${lvl}>`);
+            i++;
+            continue;
+          }
+          if (line.trim().startsWith("> ")) {
+            const qLines = [];
+            while (i < lines.length && lines[i].trim().startsWith("> ")) {
+              qLines.push(inline(lines[i].trim().slice(2)));
+              i++;
+            }
+            out.push(`<blockquote><p>${qLines.join("<br />")}</p></blockquote>`);
+            continue;
+          }
+          if (line.includes("|") && i + 1 < lines.length && /^\s*\|?[\s:-]+\|[\s|:-]+$/.test(lines[i + 1])) {
+            const parseRow = (r) => r.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+            const headers = parseRow(line);
+            i += 2;
+            const bodyRows = [];
+            while (i < lines.length && lines[i].includes("|") && lines[i].trim() !== "") {
+              bodyRows.push(parseRow(lines[i]));
+              i++;
+            }
+            const thead = `<thead><tr>${headers.map(h => `<th>${inline(h)}</th>`).join("")}</tr></thead>`;
+            const tbody = `<tbody>${bodyRows.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+            out.push(`<table>${thead}${tbody}</table>`);
+            continue;
+          }
+          if (/^\s*[*+-]\s+/.test(line)) {
+            const items = [];
+            while (i < lines.length && /^\s*[*+-]\s+/.test(lines[i])) {
+              items.push(`<li>${inline(lines[i].replace(/^\s*[*+-]\s+/, ""))}</li>`);
+              i++;
+            }
+            out.push(`<ul>${items.join("")}</ul>`);
+            continue;
+          }
+          if (/^\s*\d+\.\s+/.test(line)) {
+            const items = [];
+            while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
+              items.push(`<li>${inline(lines[i].replace(/^\s*\d+\.\s+/, ""))}</li>`);
+              i++;
+            }
+            out.push(`<ol>${items.join("")}</ol>`);
+            continue;
+          }
+          if (line.trim() === "") {
+            i++;
+            continue;
+          }
+          const pLines = [];
+          while (i < lines.length && lines[i].trim() !== "" && !lines[i].trim().startsWith("```") && !lines[i].match(/^#{1,4}\s+/) && !lines[i].trim().startsWith("> ") && !/^\s*[*+-]\s+/.test(lines[i]) && !/^\s*\d+\.\s+/.test(lines[i]) && !/^---+$/.test(lines[i].trim())) {
+            pLines.push(inline(lines[i]));
+            i++;
+          }
+          out.push(`<p>${pLines.join(" ")}</p>`);
+        }
+        return out.join("\n");
       }
     };
     import init, {
@@ -982,11 +1063,55 @@
     async function bootstrap() {
       loadReadme();
       renderFavorites();
+      const IDB_NAME = "promptgen-dataset-cache-v1";
+      const IDB_STORE = "packs";
+      const CACHE_VER = document.title;
+
+      function openCacheDb() {
+        return new Promise((resolve) => {
+          if (!("indexedDB" in window)) return resolve(null);
+          const req = indexedDB.open(IDB_NAME, 1);
+          req.onupgradeneeded = () => req.result.createObjectStore(IDB_STORE);
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => resolve(null);
+        });
+      }
+
+      async function idbGet(db, key) {
+        if (!db) return null;
+        return new Promise((resolve) => {
+          const tx = db.transaction(IDB_STORE, "readonly");
+          const req = tx.objectStore(IDB_STORE).get(key);
+          req.onsuccess = () => resolve(req.result || null);
+          req.onerror = () => resolve(null);
+        });
+      }
+
+      async function idbPut(db, key, val) {
+        if (!db) return;
+        return new Promise((resolve) => {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).put(val, key);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => resolve();
+        });
+      }
+
+      const cacheDb = await openCacheDb();
+      let cacheHit = false;
+
       async function fetchGzipBytes(url) {
+        const cacheKey = `${CACHE_VER}::${url}`;
+        const cached = await idbGet(cacheDb, cacheKey);
+        if (cached instanceof ArrayBuffer) {
+          cacheHit = true;
+          return new Uint8Array(cached);
+        }
         const resp = await fetch(url);
         if (!resp.ok) throw new Error(`Failed to fetch ${url}: HTTP ${resp.status}`);
         const ds = resp.body.pipeThrough(new DecompressionStream("gzip"));
         const buf = await new Response(ds).arrayBuffer();
+        idbPut(cacheDb, cacheKey, buf);
         return new Uint8Array(buf);
       }
 
@@ -1012,7 +1137,8 @@
         if (sSel && prevSec) sSel.value = prevSec;
         const totalMs = Math.round(performance.now() - t0);
         const readyTotalMs = Math.round(performance.now());
-        statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes · nav->wasm ${wasmInitMs}ms, core +${bootMs}ms, total ${readyTotalMs}ms)`;
+        const srcLabel = cacheHit ? 'IDB' : 'net';
+        statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes · ${srcLabel} · nav->wasm ${wasmInitMs}ms, core +${bootMs}ms, total ${readyTotalMs}ms)`;
       }).catch((err) => {
         console.warn("Background full dataset load failed, staying on core pack:", err);
       }).finally(() => loadDownloads());
