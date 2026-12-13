@@ -424,10 +424,7 @@
           .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
           .replace(/\*([^*]+)\*/g, "<em>$1</em>");
 
-                const lines = md.split("
-").join("").split("
-");
-\\)n/g, "\n").split("\n");
+        const lines = md.split(String.fromCharCode(13)).join("").split(String.fromCharCode(10));
         const out = [];
         let i = 0;
         while (i < lines.length) {
