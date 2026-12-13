@@ -20,7 +20,7 @@ required-features = ["native"]
 default = ["native"]
 native = ["dep:clap", "dep:clap_complete", "dep:crossterm", "dep:ratatui", "dep:rayon", "dep:zstd"]
 arc-str = ["serde/rc"]
-wasm = ["dep:wasm-bindgen", "dep:ruzstd", "getrandom/js"]
+wasm = ["dep:wasm-bindgen", "getrandom/js"]
 
 [dependencies]
 anyhow = "1.0"
@@ -40,7 +40,6 @@ zstd = { version = "0.13", optional = true }
 
 # Wasm-only pure-Rust decompression & JS bindings
 wasm-bindgen = { version = "0.2", optional = true }
-ruzstd = { version = "0.7", optional = true }
 getrandom = { version = "0.2", optional = true }
 
 [build-dependencies]

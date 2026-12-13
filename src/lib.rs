@@ -2,15 +2,36 @@ pub mod engine;
 pub mod model;
 
 #[cfg(feature = "wasm")]
+use std::sync::OnceLock;
+#[cfg(feature = "wasm")]
 use wasm_bindgen::prelude::*;
+
+#[cfg(feature = "wasm")]
+static WASM_ENGINE: OnceLock<engine::PromptEngine> = OnceLock::new();
+
+#[cfg(feature = "wasm")]
+#[wasm_bindgen]
+pub fn init_wasm_dataset(decompressed_bincode: &[u8]) -> Result<(), JsValue> {
+    if WASM_ENGINE.get().is_some() {
+        return Ok(());
+    }
+    let eng = engine::PromptEngine::from_bincode_bytes(decompressed_bincode, 0.55)
+        .map_err(|e| JsValue::from_str(&e.to_string()))?;
+    let _ = WASM_ENGINE.set(eng);
+    Ok(())
+}
+
+#[cfg(feature = "wasm")]
+fn get_wasm_engine() -> Result<&'static engine::PromptEngine, JsValue> {
+    WASM_ENGINE
+        .get()
+        .ok_or_else(|| JsValue::from_str("Wasm dataset not initialized; call init_wasm_dataset() first"))
+}
 
 #[cfg(feature = "wasm")]
 #[wasm_bindgen]
 pub fn list_wasm_themes() -> Result<String, JsValue> {
-    use engine::PromptEngine;
-
-    let eng = PromptEngine::load(None, None, None, 0.55)
-        .map_err(|e| JsValue::from_str(&e.to_string()))?;
+    let eng = get_wasm_engine()?;
     let mut names: Vec<&str> = eng.themes.keys().map(|k| &**k).collect();
     names.sort_unstable();
     serde_json::to_string(&names).map_err(|e| JsValue::from_str(&e.to_string()))
@@ -30,8 +51,7 @@ pub fn generate_wasm_prompt(
     use rand::prelude::*;
     use std::collections::HashSet;
 
-    let eng = PromptEngine::load(None, None, None, 0.55)
-        .map_err(|e| JsValue::from_str(&e.to_string()))?;
+    let eng = get_wasm_engine()?;
     let mut rng = StdRng::seed_from_u64(seed);
     let theme_opt = if theme.trim().is_empty() || theme == "random" {
         None
@@ -64,10 +84,7 @@ pub fn generate_wasm_prompt(
 #[cfg(feature = "wasm")]
 #[wasm_bindgen]
 pub fn inspect_wasm_theme(theme: &str) -> Result<String, JsValue> {
-    use engine::PromptEngine;
-
-    let eng = PromptEngine::load(None, None, None, 0.55)
-        .map_err(|e| JsValue::from_str(&e.to_string()))?;
+    let eng = get_wasm_engine()?;
     let query = theme.trim().to_ascii_lowercase();
     let key = if eng.themes.contains_key(query.as_str()) {
         query
@@ -102,10 +119,7 @@ pub fn inspect_wasm_theme(theme: &str) -> Result<String, JsValue> {
 #[cfg(feature = "wasm")]
 #[wasm_bindgen]
 pub fn similar_wasm_themes(theme: &str, top: usize, contrast: bool) -> Result<String, JsValue> {
-    use engine::PromptEngine;
-
-    let eng = PromptEngine::load(None, None, None, 0.55)
-        .map_err(|e| JsValue::from_str(&e.to_string()))?;
+    let eng = get_wasm_engine()?;
     let query = theme.trim().to_ascii_lowercase();
     let ref_key = if eng.themes.contains_key(query.as_str()) {
         query
@@ -193,8 +207,7 @@ pub fn generate_wasm_sequence(
     use rand::prelude::*;
     use std::collections::{HashMap, HashSet};
 
-    let eng = PromptEngine::load(None, None, None, 0.55)
-        .map_err(|e| JsValue::from_str(&e.to_string()))?;
+    let eng = get_wasm_engine()?;
     let total_frames = frames.clamp(1, 12);
     let mut seq_rng = StdRng::seed_from_u64(seed);
     let theme_opt = if theme.trim().is_empty() || theme == "random" {

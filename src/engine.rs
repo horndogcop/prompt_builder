@@ -8,6 +8,7 @@ use std::fs;
 use std::sync::{Arc, RwLock};
 use std::path::Path;
 
+#[cfg(feature = "native")]
 pub const EMBEDDED_DATA_ZST: &[u8] = include_bytes!(concat!(env!("OUT_DIR"), "/embedded_data.bin.zst"));
 
 const ARTIST_SUFFIXES: [&str; 2] = ["_ARTIST", "_DIRECTOR_STYLE"];
@@ -37,58 +38,30 @@ impl PromptEngine {
         let (mut base_grammar, mut base_vocab, mut themes): (GrammarMap, VocabMap, ThemeMap) =
             if grammar_path.is_none() && vocab_path.is_none() && themes_path.is_none() {
                 #[cfg(feature = "native")]
-                #[cfg(feature = "native")]
-
-                #[cfg(feature = "native")]
-
-
-                let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
-
-
-                    .context("Failed to decompress embedded zstd dataset")?;
-                #[cfg(all(not(feature = "native"), feature = "wasm"))]
-                let raw_bin = {
-                    use std::io::Read;
-                    let mut decoder = ruzstd::StreamingDecoder::new(EMBEDDED_DATA_ZST)
-                        .map_err(|e| anyhow::anyhow!("ruzstd init: {:?}", e))?;
-                    let mut buf = Vec::new();
-                    decoder.read_to_end(&mut buf).context("ruzstd read")?;
-                    buf
-                };
-                bincode::deserialize(&raw_bin)
-                    .context("Deserializing embedded binary dataset")?
+                {
+                    let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
+                        .context("Failed to decompress embedded zstd dataset")?;
+                    bincode::deserialize(&raw_bin)
+                        .context("Deserializing embedded binary dataset")?
+                }
+                #[cfg(not(feature = "native"))]
+                {
+                    bail!("Wasm build requires init_wasm_dataset(bytes) from DecompressionStream('gzip')");
+                }
             } else {
                 // Only decode embedded fallback if at least one path is omitted
                 if grammar_path.is_none() || vocab_path.is_none() || themes_path.is_none() {
                     #[cfg(feature = "native")]
-
-                    let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
-
-                        .context("Failed to decompress embedded zstd dataset")?;
-
-                    #[cfg(all(not(feature = "native"), feature = "wasm"))]
-
-                    let raw_bin = {
-
-                        use std::io::Read;
-
-                        let mut decoder = ruzstd::StreamingDecoder::new(EMBEDDED_DATA_ZST)
-
-                            .map_err(|e| anyhow::anyhow!("Failed to initialize ruzstd decoder: {:?}", e))?;
-
-                        let mut buf = Vec::new();
-
-                        decoder
-
-                            .read_to_end(&mut buf)
-
-                            .context("Failed to decompress embedded ruzstd dataset")?;
-
-                        buf
-
-                    };
-                    bincode::deserialize(&raw_bin)
-                        .context("Deserializing embedded binary dataset")?
+                    {
+                        let raw_bin = zstd::decode_all(EMBEDDED_DATA_ZST)
+                            .context("Failed to decompress embedded zstd dataset")?;
+                        bincode::deserialize(&raw_bin)
+                            .context("Deserializing embedded binary dataset")?
+                    }
+                    #[cfg(not(feature = "native"))]
+                    {
+                        bail!("Wasm build requires explicit dataset bytes");
+                    }
                 } else {
                     (HashMap::new(), HashMap::new(), HashMap::new())
                 }
@@ -106,6 +79,47 @@ impl PromptEngine {
             let s = fs::read_to_string(p).with_context(|| format!("Reading {}", p.display()))?;
             themes = serde_json::from_str(&s).context("Parsing themes JSON")?;
         }
+
+        let mut tag_doc_freq: HashMap<String, usize> = HashMap::new();
+        for entries in base_vocab.values() {
+            for entry in entries {
+                for t in &entry.tags {
+                    let norm = t.trim().to_lowercase();
+                    *tag_doc_freq.entry(norm).or_insert(0) += 1;
+                }
+            }
+        }
+
+        let mut freqs: Vec<usize> = tag_doc_freq.values().copied().collect();
+        freqs.sort_unstable();
+        let median_tag_freq = if freqs.is_empty() {
+            1.0
+        } else if freqs.len() % 2 == 1 {
+            freqs[freqs.len() / 2] as f64
+        } else {
+            (freqs[freqs.len() / 2 - 1] + freqs[freqs.len() / 2]) as f64 / 2.0
+        };
+
+        Ok(Self {
+            base_grammar,
+            base_vocab,
+            themes,
+            tag_balance: tag_balance.clamp(0.0, 1.0),
+            tag_doc_freq,
+            median_tag_freq,
+            rule_re: Regex::new(r"<([A-Z0-9_]+)>").unwrap(),
+            slot_re: Regex::new(r"\{([A-Z0-9_]+)((?:\.[a-z]+)*)\}").unwrap(),
+            space_re: Regex::new(r"\s+").unwrap(),
+            punct_re: Regex::new(r"\s+([,.!?;:])").unwrap(),
+            sentence_re: Regex::new(r"([.!?]\s+)").unwrap(),
+            theme_cache: RwLock::new(HashMap::new()),
+        })
+    }
+
+
+    pub fn from_bincode_bytes(raw_bin: &[u8], tag_balance: f64) -> Result<Self> {
+        let (base_grammar, base_vocab, themes): (GrammarMap, VocabMap, ThemeMap) =
+            bincode::deserialize(raw_bin).context("Deserializing bincode dataset bytes")?;
 
         let mut tag_doc_freq: HashMap<String, usize> = HashMap::new();
         for entries in base_vocab.values() {
