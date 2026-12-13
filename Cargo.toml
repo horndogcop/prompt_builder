@@ -1,6 +1,6 @@
 [package]
 name = "promptgen"
-version = "0.6.0"
+version = "0.7.0"
 description = "Fast grammar-based natural-language image prompt generator and interactive TUI"
 edition = "2021"
 license = "Unlicense"
@@ -55,7 +55,7 @@ codegen-units = 1
 strip = "symbols"
 
 [package.metadata]
-codename = "Alchemist's Omnibus"
+codename = "Chimera & Clockwork"
 
 [package.metadata.deb]
 maintainer = "PromptGen Contributors"
