@@ -15,3 +15,5 @@ venv/
 *.jsonl
 batch_*.txt
 favorites.txt
+
+_site/

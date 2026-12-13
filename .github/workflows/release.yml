@@ -257,11 +257,12 @@ jobs:
       - name: Build Wasm Library (--no-default-features --features "wasm arc-str")
         run: cargo build --release --lib --target ${{ matrix.target }} --no-default-features --features "wasm arc-str"
 
-      - name: Build Browser Wasm Package (wasm-pack)
+      - name: Build Browser Wasm Package & Two-Stage Gzip Packs
         if: matrix.target == 'wasm32-unknown-unknown'
         run: |
           cargo install wasm-pack
           wasm-pack build --release --target web -- --no-default-features --features "wasm arc-str"
+          python3 scripts/build_wasm_packs.py
 
       - name: Assemble GitHub Pages Artifact
         if: matrix.target == 'wasm32-unknown-unknown'
