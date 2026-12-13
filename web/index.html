@@ -414,8 +414,19 @@
     </section>
   </div>
 
-  <script src="https://jsdelivr.net"></script>
   <script type="module">
+    window.marked = window.marked || {
+      parse(md) {
+        const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        return esc(md)
+          .replace(/^### (.*)$/gm, "<h3>$1</h3>")
+          .replace(/^## (.*)$/gm, "<h2>$1</h2>")
+          .replace(/^# (.*)$/gm, "<h1>$1</h1>")
+          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+          .replace(/`([^`]+)`/g, "<code>$1</code>")
+          .replace(/\n\n+/g, "</p><p>");
+      }
+    };
     import init, {
       init_wasm_dataset, list_wasm_themes, generate_wasm_prompt, inspect_wasm_theme, similar_wasm_themes, generate_wasm_sequence } from "./pkg/promptgen_core.js";
 
@@ -969,7 +980,6 @@
     });
 
     async function bootstrap() {
-      loadDownloads();
       loadReadme();
       renderFavorites();
       async function fetchGzipBytes(url) {
@@ -984,6 +994,7 @@
       await init();
       const coreBytes = await fetchGzipBytes("./pkg/core.bin.gz");
       init_wasm_dataset(coreBytes);
+      const wasmInitMs = Math.round(t0);
       const bootMs = Math.round(performance.now() - t0);
       allThemes = JSON.parse(list_wasm_themes());
       populateThemeSelects();
@@ -1000,10 +1011,11 @@
         if (pSel && prevPrim) pSel.value = prevPrim;
         if (sSel && prevSec) sSel.value = prevSec;
         const totalMs = Math.round(performance.now() - t0);
-        statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes · core ${bootMs}ms / full ${totalMs}ms)`;
+        const readyTotalMs = Math.round(performance.now());
+        statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes · nav->wasm ${wasmInitMs}ms, core +${bootMs}ms, total ${readyTotalMs}ms)`;
       }).catch((err) => {
         console.warn("Background full dataset load failed, staying on core pack:", err);
-      });
+      }).finally(() => loadDownloads());
       rollBtn.disabled = false;
       mashupBtn.disabled = false;
       dailyBtn.disabled = false;
