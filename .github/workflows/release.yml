@@ -257,10 +257,14 @@ jobs:
       - name: Build Wasm Library (--no-default-features --features "wasm arc-str")
         run: cargo build --release --lib --target ${{ matrix.target }} --no-default-features --features "wasm arc-str"
 
+      - name: Install cargo-binstall (Wasm)
+        if: matrix.target == 'wasm32-unknown-unknown'
+        uses: cargo-bins/cargo-binstall@main
+
       - name: Build Browser Wasm Package & Two-Stage Gzip Packs
         if: matrix.target == 'wasm32-unknown-unknown'
         run: |
-          cargo install wasm-pack
+          cargo binstall -y wasm-pack
           wasm-pack build --release --target web -- --no-default-features --features "wasm arc-str"
           python3 scripts/build_wasm_packs.py
 
@@ -350,8 +354,11 @@ jobs:
           cp downloaded-artifacts/promptgen-${{ matrix.target }}/promptgen "target/${{ matrix.target }}/release/promptgen"
           chmod +x target/release/promptgen "target/${{ matrix.target }}/release/promptgen"
 
+      - name: Install cargo-binstall (Linux Packages)
+        uses: cargo-bins/cargo-binstall@main
+
       - name: Install cargo-deb & cargo-generate-rpm
-        run: cargo install cargo-deb cargo-generate-rpm
+        run: cargo binstall -y cargo-deb cargo-generate-rpm
 
       - name: Build .deb Package
         run: |
