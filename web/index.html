@@ -452,30 +452,39 @@
     function populateThemeSelects(filter = "") {
       const q = filter.trim().toLowerCase();
       const filtered = q ? allThemes.filter(t => t.includes(q)) : allThemes;
+      const visible = filtered.slice(0, 150);
 
       const curPrim = primaryTheme.value;
       const curSec = secondaryTheme.value;
+      const visibleSet = new Set(visible);
+      if (curPrim && curPrim !== "random" && curPrim !== "random:2" && !visibleSet.has(curPrim) && allThemes.includes(curPrim)) {
+        visible.unshift(curPrim);
+        visibleSet.add(curPrim);
+      }
+      if (curSec && !visibleSet.has(curSec) && allThemes.includes(curSec)) {
+        visible.unshift(curSec);
+        visibleSet.add(curSec);
+      }
+
+      const optsHtml = visible.map(name => `<option value="${name}">${name}</option>`).join("");
+      const moreNotice = filtered.length > visible.length
+        ? `<option value="" disabled>── Showing ${visible.length} of ${filtered.length.toLocaleString()} matches (type to filter) ──</option>`
+        : "";
 
       primaryTheme.innerHTML = `
         <option value="random">random (Any Theme)</option>
         <option value="random:2">random:2 (Dual Theme Mashup)</option>
+        ${optsHtml}
+        ${moreNotice}
       `;
-      secondaryTheme.innerHTML = `<option value="">None (Single Primary Theme)</option>`;
+      secondaryTheme.innerHTML = `<option value="">None (Single Primary Theme)</option>${optsHtml}${moreNotice}`;
 
-      for (const name of filtered) {
-        const opt1 = document.createElement("option");
-        opt1.value = name;
-        opt1.textContent = name;
-        primaryTheme.appendChild(opt1);
-
-        const opt2 = document.createElement("option");
-        opt2.value = name;
-        opt2.textContent = name;
-        secondaryTheme.appendChild(opt2);
+      if (curPrim && (curPrim === "random" || curPrim === "random:2" || visibleSet.has(curPrim))) {
+        primaryTheme.value = curPrim;
       }
-
-      if ([...primaryTheme.options].some(o => o.value === curPrim)) primaryTheme.value = curPrim;
-      if ([...secondaryTheme.options].some(o => o.value === curSec)) secondaryTheme.value = curSec;
+      if (curSec && visibleSet.has(curSec)) {
+        secondaryTheme.value = curSec;
+      }
     }
 
     function buildThemeSpec() {
@@ -536,7 +545,12 @@
 
         const findBestMatch = (target) => {
           if (!target) return "";
-          if ([...primaryTheme.options].some(o => o.value === target)) return target;
+          const exact = allThemes.includes(target) ? target : (allThemes.find(t => t.includes(target)) || "");
+          if (exact && ![...primaryTheme.options].some(o => o.value === exact)) {
+            primaryTheme.insertAdjacentHTML("beforeend", `<option value="${exact}">${exact}</option>`);
+            secondaryTheme.insertAdjacentHTML("beforeend", `<option value="${exact}">${exact}</option>`);
+          }
+          if (exact) return exact;
           const partial = [...primaryTheme.options].find(o => o.value.includes(target));
           return partial ? partial.value : "random";
         };
@@ -977,10 +991,14 @@
       statusBadge.textContent = `Wasm Ready (Core ${allThemes.length} themes · ${bootMs}ms — loading full pack...)`;
       fetchGzipBytes("./pkg/dataset.bin.gz").then((fullBytes) => {
         init_wasm_dataset(fullBytes);
-        const prevSelection = themeSelect.value;
+        const pSel = document.getElementById("primaryTheme");
+        const sSel = document.getElementById("secondaryTheme");
+        const prevPrim = pSel ? pSel.value : "";
+        const prevSec = sSel ? sSel.value : "";
         allThemes = JSON.parse(list_wasm_themes());
         populateThemeSelects();
-        if (prevSelection) themeSelect.value = prevSelection;
+        if (pSel && prevPrim) pSel.value = prevPrim;
+        if (sSel && prevSec) sSel.value = prevSec;
         const totalMs = Math.round(performance.now() - t0);
         statusBadge.textContent = `Wasm Ready (${allThemes.length.toLocaleString()} themes · core ${bootMs}ms / full ${totalMs}ms)`;
       }).catch((err) => {
